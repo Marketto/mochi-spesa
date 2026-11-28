@@ -41,16 +41,18 @@
       '<button id="rs-a" style="' + b + ';background:#ff9cc6;color:#2a1f2e">' + T.a + '</button><small>' + T.ah + "</small>" +
       '<button id="rs-b" style="' + b + ';background:#4a3a52;color:#fff">' + T.b + '</button><small>' + T.bh + "</small>" +
       '<details style="margin-top:18px"><summary>' + T.e + '</summary><pre id="rs-e" style="white-space:pre-wrap;font-size:13px;background:#0003;padding:10px;border-radius:10px"></pre>' +
-      '<button id="rs-c" style="' + b + ';background:#4a3a52;color:#fff">' + T.c + "</button></details>";
+      '<button id="rs-c" style="' + b + ';background:#4a3a52;color:#fff">' + T.c + "</button>" +
+      '<button id="rs-d" style="' + b + ';background:#4a3a52;color:#fff">' + (it ? "Accendi il debug e ricarica" : "Turn on debug and reload") + "</button></details>";
     document.body.appendChild(d);
     var sw = navigator.serviceWorker && navigator.serviceWorker.controller;
-    var info = (errs.length ? errs.join("\n") : "timeout") + "\n" + T.m + ": " + used() + "\nSW: " + (sw ? "sì" : "no") + " · stato pagina: " + document.readyState + " · lingua: " + (document.documentElement.lang || "?") + "\n" + navigator.userAgent;
+    var info = (errs.length ? errs.join("\n") : "timeout") + (window.__mlogText ? "\n\n--- registro ---\n" + window.__mlogText() : "") + "\n" + T.m + ": " + used() + "\nSW: " + (sw ? "sì" : "no") + " · stato pagina: " + document.readyState + " · lingua: " + (document.documentElement.lang || "?") + "\n" + navigator.userAgent;
     d.querySelector("#rs-e").textContent = info;
     // nomi delle cache: dicono quale versione è installata
     if (window.caches) caches.keys().then(function (ks) { info += "\ncache: " + ks.join(", "); d.querySelector("#rs-e").textContent = info; }).catch(function () {});
     d.querySelector("#rs-a").onclick = cleanReload;
     d.querySelector("#rs-b").onclick = setAside;
     d.querySelector("#rs-c").onclick = function (e) { navigator.clipboard.writeText(info).then(function () { e.target.textContent = T.ok; }); };
+    d.querySelector("#rs-d").onclick = function () { try { localStorage.setItem("mochi.debug", "1"); } catch (e) {} location.reload(); };
     d.querySelector("#rs-a").focus();
   }
   // dal primo disegno, non da «load»: se una risorsa resta appesa «load» non arriva mai

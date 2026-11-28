@@ -19,6 +19,7 @@ import { away, AWAY_KEY, fillCountry, usaPosizione } from "./ui/location.js";
 import { scheduleSync, sync, syncSet } from "./ui/sync.js";
 import { setHooks } from "./ui/core.js";
 setHooks({ render: () => render(), scheduleSync: () => scheduleSync() }); // core.js non dipende da app.js
+window.__mlog?.("moduli caricati");
 
 
 // ---------- RENDER ----------
@@ -309,7 +310,9 @@ export function renderInstall() {
     history.replaceState(null, "", dbx.redirectUri() + "#imp");
     if (setup?.l && Object.hasOwn(LANGS, setup.l) && !me().lang) setMe({ lang: setup.l });
   }
+  window.__mlog?.("lingua: " + detect(me().lang));
   await setLang(detect(me().lang));
+  window.__mlog?.("testi pronti");
   // il link può arrivare da chiunque: si chiede conferma mostrando dove verrebbe salvata la lista
   if (setup) {
     const cfg = { appKey: String(setup.k || ""), path: normPath(setup.p) }; // appKey vuota se la chiave è già nel sito
@@ -322,7 +325,9 @@ export function renderInstall() {
   try { if (await dbx.handleRedirect()) { toast(t("dbx.connected"), "cloud-ok"); mochi.mood("happy", 2500); mochi.say(frase("connesso")); } }
   catch (e) { toast(e.message, "warn"); }
 
+  window.__mlog?.("Dropbox " + (dbx.isConnected() ? "collegato" : "non collegato"));
   fillSettings(); renderOnboard(); render(); renderBestHow(); fillCountry().catch(() => {});
+  window.__mlog?.("avvio riuscito");
   window.__mochiOk = true; // avvio riuscito: il salvagente (js/rescue.js) non serve
   pricedb.all().then(() => pricedb.prune()).then(() => { renderDb(); renderOfferte(); }).catch(() => {});
   selectTab(tabs.find(x => "#" + x.id.slice(2) === location.hash) || tabs[0], false);
