@@ -1,13 +1,25 @@
 // Service worker: l'app funziona anche offline (al supermercato senza campo!).
-const CACHE = "mochi-spesa-v35";
+const CACHE = "mochi-spesa-v36";
 const SHELL = [
   "./", "index.html", "css/style.css", "css/icons.css", "css/fonts.css", "fonts/mochi-icons.woff2", "manifest.webmanifest",
   "js/app.js", "js/rescue.js", "js/ui/core.js", "js/ui/pantry.js", "js/ui/prices.js", "js/ui/onboarding.js", "js/ui/settings.js", "js/ui/sync.js", "js/ui/location.js", "js/i18n.js", "js/version.js", "locales/en.json", "js/mascot.js", "js/store.js", "js/categories.js", "js/dropbox.js", "js/ai/index.js", "js/ai/providers.js", "js/ai/keys.js", "js/ai/adapters.js", "js/ai/router.js", "js/ai/tasks.js", "js/geo.js", "js/voice.js", "js/pantry.js", "js/importer.js", "js/openprices.js", "js/flyer.js", "js/chains.js", "js/pricedb.js", "js/shops.js", "js/amazon.js", "js/best.js", "js/serp.js", "js/bridge.js", "js/util.js", "js/theme.js", "js/theme-boot.js", "js/tour.js",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
 ];
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); // «reload»: niente copie vecchie dalla cache HTTP
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))) // «reload»: niente copie vecchie dalla cache HTTP
+    .then(keepExtras).then(() => self.skipWaiting()));
 });
+// Lingue, caratteri e config.js non sono nella SHELL (sarebbero troppi): si copiano dalla versione precedente,
+// così dopo un aggiornamento l'app parte subito anche senza rete; poi si rinnovano in background.
+async function keepExtras() {
+  const c = await caches.open(CACHE), have = new Set((await c.keys()).map(r => r.url));
+  for (const k of await caches.keys()) {
+    if (k === CACHE || k === "mochi-share") continue;
+    const old = await caches.open(k);
+    for (const req of await old.keys()) if (!have.has(req.url)) { const r = await old.match(req); if (r) { await c.put(req, r); have.add(req.url); } }
+  }
+}
+const SHELL_URLS = new Set(SHELL.map(u => new URL(u, self.location).href));
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== "mochi-share").map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
@@ -44,7 +56,11 @@ self.addEventListener("fetch", e => {
     // file dell'app già nella cache di questa versione: subito, senza aspettare la rete (con campo debole o in roaming
     // la rete può non rispondere per minuti e l'app restava sulla schermata iniziale)
     // vale anche per la pagina: le versioni nuove arrivano con un sw.js nuovo (CACHE diversa), non da qui
-    if (cached) return cached;
+    if (cached) {
+      // lingue, caratteri, config.js: subito dalla cache, aggiornati in background per la prossima volta
+      if (!SHELL_URLS.has(new URL(req.url).origin + new URL(req.url).pathname)) e.waitUntil(fromNet(req, 30000).catch(() => {}));
+      return cached;
+    }
     try { return await fromNet(req, cached ? 3000 : 20000); }
     catch { return cached || (req.mode === "navigate" ? (await caches.match("index.html")) || Response.error() : Response.error()); }
   })());

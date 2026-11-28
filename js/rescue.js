@@ -43,12 +43,16 @@
       '<details style="margin-top:18px"><summary>' + T.e + '</summary><pre id="rs-e" style="white-space:pre-wrap;font-size:13px;background:#0003;padding:10px;border-radius:10px"></pre>' +
       '<button id="rs-c" style="' + b + ';background:#4a3a52;color:#fff">' + T.c + "</button></details>";
     document.body.appendChild(d);
-    var info = (errs.length ? errs.join("\n") : "timeout") + "\n" + T.m + ": " + used() + "\n" + navigator.userAgent;
+    var sw = navigator.serviceWorker && navigator.serviceWorker.controller;
+    var info = (errs.length ? errs.join("\n") : "timeout") + "\n" + T.m + ": " + used() + "\nSW: " + (sw ? "sì" : "no") + " · stato pagina: " + document.readyState + " · lingua: " + (document.documentElement.lang || "?") + "\n" + navigator.userAgent;
     d.querySelector("#rs-e").textContent = info;
+    // nomi delle cache: dicono quale versione è installata
+    if (window.caches) caches.keys().then(function (ks) { info += "\ncache: " + ks.join(", "); d.querySelector("#rs-e").textContent = info; }).catch(function () {});
     d.querySelector("#rs-a").onclick = cleanReload;
     d.querySelector("#rs-b").onclick = setAside;
     d.querySelector("#rs-c").onclick = function (e) { navigator.clipboard.writeText(info).then(function () { e.target.textContent = T.ok; }); };
     d.querySelector("#rs-a").focus();
   }
-  addEventListener("load", function () { setTimeout(show, 9000); });
+  // dal primo disegno, non da «load»: se una risorsa resta appesa «load» non arriva mai
+  if (document.readyState === "loading") addEventListener("DOMContentLoaded", function () { setTimeout(show, 12000); }); else setTimeout(show, 12000);
 })();

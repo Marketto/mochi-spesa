@@ -18,7 +18,11 @@ let cur = "en", dict = {}, fallback = {};
 const cache = {};
 
 async function load(code) {
-  if (!cache[code]) cache[code] = fetch(new URL(`../locales/${code}.json`, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  // al massimo 6 s: con la rete bloccata si parte con l'inglese (in cache) invece di restare senza testi
+  if (!cache[code]) cache[code] = Promise.race([
+    fetch(new URL(`../locales/${code}.json`, import.meta.url)).then(r => r.ok ? r.json() : {}),
+    new Promise((_, ko) => setTimeout(() => ko(new Error("timeout")), 6000)),
+  ]).catch(() => { delete cache[code]; return {}; });
   return cache[code];
 }
 
