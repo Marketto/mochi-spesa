@@ -393,8 +393,11 @@ export async function takeShare() {
     $("#best-q").value = sh.q || sh.url; findBest(sh.q || sh.url, sh.url);
   }
 }
-takeShare().catch(() => {});
-{ const lb = lsGet(BEST_KEY, null); if (lb && lb.q) { $("#best-q").value = lb.q; renderBest(lb); } }
+/** Da chiamare in start(), dopo le traduzioni: ultima ricerca e contenuti condivisi da altre app. */
+export function initPrices() {
+  const lb = lsGet(BEST_KEY, null); if (lb && lb.q) { $("#best-q").value = lb.q; renderBest(lb); }
+  takeShare().catch(() => {});
+}
 
 // ---------- DOVE CONVIENE? ----------
 export const prefOf = (prodotto, negozio) => live(state.preferenze).find(p => pantry.sameProduct(p.prodotto, prodotto) && pantry.norm(p.negozio) === pantry.norm(negozio));

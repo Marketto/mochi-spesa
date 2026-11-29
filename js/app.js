@@ -11,7 +11,7 @@ import { amazonSearch } from "./amazon.js";
 import { $, DBX_CFG_KEY, amzLink, amzOn, amzSaved, applyAnim, confetti, confirmDlg, connectDropbox, curSymbol, esc, hadState, ic, lsGet, lsSet, me, mochi, money, mutate, paese, perUnit, quando, safeUrl, seen, selectTab, setMe, sparkles, state, tabs, toast } from "./ui/core.js";
 import { WIZ, openNews, openWizard, policyOk, startTour } from "./ui/onboarding.js";
 import { OP_CREDIT, addToList, checkHome, checkKapibo, editQty, placeName, renderPantry, shortDate, takenFromStore } from "./ui/pantry.js";
-import { renderBestHow, renderDb, renderFlyerBest, renderPrefs } from "./ui/prices.js";
+import { initPrices, renderBestHow, renderDb, renderFlyerBest, renderPrefs } from "./ui/prices.js";
 import * as pricedb from "./pricedb.js";
 import * as flyer from "./flyer.js";
 import { fillSettings, normPath, settingsDirty } from "./ui/settings.js";
@@ -326,7 +326,7 @@ export function renderInstall() {
   catch (e) { toast(e.message, "warn"); }
 
   window.__mlog?.("Dropbox " + (dbx.isConnected() ? "collegato" : "non collegato"));
-  fillSettings(); renderOnboard(); render(); renderBestHow(); fillCountry().catch(() => {});
+  fillSettings(); renderOnboard(); render(); renderBestHow(); initPrices(); fillCountry().catch(() => {});
   window.__mlog?.("avvio riuscito");
   window.__mochiOk = true; // avvio riuscito: il salvagente (js/rescue.js) non serve
   pricedb.all().then(() => pricedb.prune()).then(() => { renderDb(); renderOfferte(); }).catch(() => {});

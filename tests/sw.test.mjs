@@ -37,3 +37,13 @@ test("js/ui/core.js non importa gli altri moduli UI (si caricherebbero prima del
   assert.ok(!/from "\.\/(pantry|prices|onboarding|settings|sync|location)\.js"/.test(src));
   assert.ok(!/from "\.\.\/app\.js"/.test(src), "core.js non deve importare da app.js (ciclo: errori «before initialization» sui telefoni)");
 });
+
+test("moduli UI: al primo livello solo dichiarazioni e ascoltatori (il resto va in start(), dopo le traduzioni)", async () => {
+  const { readdirSync } = await import("node:fs");
+  const ok = /^(import |export |const |let |var |function |async function |class |\/\/|\}|\]|\)|\s|$|\$\(.*\)\??\.addEventListener|document\.(querySelectorAll\(.*\)\.forEach\(.*addEventListener|addEventListener)|window\.addEventListener|addEventListener|bridge\.listen|setInterval\(|for \(const \w+ of document\.querySelectorAll|tabs\.forEach|for \(const it of Object\.values\(state\.items\)\)|try \{ LOCAL_CFG|window\.__mlog|\*|\/\*)/;
+  for (const f of readdirSync(new URL("js/ui/", root))) {
+    readFileSync(new URL("js/ui/" + f, root), "utf8").split("\n").forEach((l, i) => {
+      if (/^[^\s]/.test(l)) assert.match(l, ok, `${f}:${i + 1} codice di primo livello: ${l.slice(0, 80)}`);
+    });
+  }
+});

@@ -417,7 +417,7 @@ export const OP_CREDIT = () => `<p class="hint op-credit">${ic("info")} ${esc(t(
 
 // prezzi dai volantini salvati, come opzioni per "Dove conviene?"
 export const oggiISO = () => new Date().toISOString().slice(0, 10);
-export const shortDate = d => new Date(d + "T12:00").toLocaleDateString(locale(), { day: "numeric", month: "short" });
+export function shortDate(d) { return new Date(d + "T12:00").toLocaleDateString(locale(), { day: "numeric", month: "short" }); }
 export function savedOptions(nome) {
   const db = pricedb.recent(nome).map(x => ({ negozio: x.negozio || "?", prezzo: x.prezzo, prezzoUnit: x.prezzoUnit, offerta: !!(x.validoFino && x.validoFino >= oggiISO()),
     validoFino: x.validoFino ? shortDate(x.validoFino) : null, fonte: x.fonte || "", nota: `${t("fl.note", { date: shortDate(x.data) })} – ${x.nome}` }));
