@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Vispirms Dropbox kopīgo mapi {folder} ar to, ko gribi pievienot (Dropbox vietnē vai lietotnē): saite viena pati nedod piekļuvi sarakstam.",
   "dbx.shareText": "Mūsu iepirkumu saraksts Mochi Spesa. Vispirms Dropbox pieņem mapi {folder}, ko ar tevi kopīgoju, tad atver šo saiti:",
   "dbx.connectNow": "Iestatījumi saglabāti. Tagad pieslēdzies Dropbox ar savu kontu: mapei {folder} jau jābūt ar tevi kopīgotai un pieņemtai.",
-  "sync.notShared": "Saraksta faila nav tavā Dropbox. Palūdz kopīgot ar tevi mapi {folder}, pieņem to Dropbox un mēģini vēlreiz."
+  "sync.notShared": "Saraksta faila nav tavā Dropbox. Palūdz kopīgot ar tevi mapi {folder}, pieņem to Dropbox un mēģini vēlreiz.",
+  "fam.title": "Uzaicināt ģimeni",
+  "fam.hint": "Mochi Dropbox kopīgos mapi {folder} ar šo cilvēku, tad tu nosūtīsi saiti.",
+  "fam.email": "Viņa Dropbox konta e-pasts",
+  "fam.contacts": "Izvēlēties no kontaktiem",
+  "fam.send": "Uzaicināt",
+  "fam.linkOnly": "Tikai saite",
+  "fam.working": "Kopīgoju mapi Dropbox…",
+  "fam.scope": "Dropbox prasa vēl vienu atļauju kopīgošanai: apstiprini to, un turpināsim no šejienes.",
+  "fam.noScope": "Šai Dropbox lietotnei nav kopīgošanas atļauju. App Console › Permissions ieslēdz sharing.read un sharing.write.",
+  "fam.root": "Saraksts ir Dropbox saknes mapē: pārvieto to mapē (piem., /Spesa), lai to kopīgotu.",
+  "fam.fail": "Kopīgošana neizdevās ({why}).",
+  "fam.done": "Uzaicinājums nosūtīts uz {email}. Tagad nosūti Mochi saiti.",
+  "fam.sendLink": "Sūtīt saiti",
+  "fam.badEmail": "Nederīgs e-pasts.",
+  "fam.shareText": "Mūsu iepirkumu saraksts Mochi Spesa: atver saiti un savieno Dropbox.",
+  "fam.connectNow": "Iestatījumi saglabāti. Tagad pieslēdzies Dropbox ar savu kontu: Mochi pats pievienos kopīgoto mapi.",
+  "fam.joined": "Pievienota kopīgotā mape: {folder}"
 }

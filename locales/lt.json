@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Pirmiausia Dropbox bendrink aplanką {folder} su tuo, kurį nori pridėti (Dropbox svetainėje ar programėlėje): vien nuoroda neduoda prieigos prie sąrašo.",
   "dbx.shareText": "Mūsų pirkinių sąrašas Mochi Spesa. Pirmiausia Dropbox priimk aplanką {folder}, kurį su tavimi bendrinau, tada atidaryk šią nuorodą:",
   "dbx.connectNow": "Nustatymai išsaugoti. Dabar prisijunk prie Dropbox savo paskyra: aplankas {folder} jau turi būti su tavimi bendrinamas ir priimtas.",
-  "sync.notShared": "Sąrašo failo nėra tavo Dropbox. Paprašyk bendrinti su tavimi aplanką {folder}, priimk jį Dropbox ir bandyk dar kartą."
+  "sync.notShared": "Sąrašo failo nėra tavo Dropbox. Paprašyk bendrinti su tavimi aplanką {folder}, priimk jį Dropbox ir bandyk dar kartą.",
+  "fam.title": "Pakviesti šeimą",
+  "fam.hint": "Mochi Dropbox bendrins aplanką {folder} su šiuo žmogumi, tada nusiųsi nuorodą.",
+  "fam.email": "Jo Dropbox paskyros el. paštas",
+  "fam.contacts": "Pasirinkti iš kontaktų",
+  "fam.send": "Pakviesti",
+  "fam.linkOnly": "Tik nuoroda",
+  "fam.working": "Bendrinu aplanką Dropbox…",
+  "fam.scope": "Dropbox prašo dar vieno leidimo bendrinti: patvirtink ir tęsime nuo čia.",
+  "fam.noScope": "Ši Dropbox programa neturi bendrinimo leidimų. App Console › Permissions įjunk sharing.read ir sharing.write.",
+  "fam.root": "Sąrašas yra Dropbox šakniniame aplanke: perkelk jį į aplanką (pvz., /Spesa), kad galėtum bendrinti.",
+  "fam.fail": "Bendrinti nepavyko ({why}).",
+  "fam.done": "Kvietimas išsiųstas {email}. Dabar nusiųsk Mochi nuorodą.",
+  "fam.sendLink": "Siųsti nuorodą",
+  "fam.badEmail": "Neteisingas el. paštas.",
+  "fam.shareText": "Mūsų pirkinių sąrašas Mochi Spesa: atidaryk nuorodą ir prijunk Dropbox.",
+  "fam.connectNow": "Nustatymai išsaugoti. Dabar prisijunk prie Dropbox savo paskyra: Mochi pats pridės bendrinamą aplanką.",
+  "fam.joined": "Pridėtas bendrinamas aplankas: {folder}"
 }

@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Mai întâi partajează pe Dropbox dosarul {folder} cu cine vrei să adaugi (pe site-ul sau în aplicația Dropbox): doar linkul nu dă acces la listă.",
   "dbx.shareText": "Lista noastră de cumpărături în Mochi Spesa. Mai întâi acceptă pe Dropbox dosarul {folder} pe care ți l-am partajat, apoi deschide acest link:",
   "dbx.connectNow": "Setări salvate. Acum conectează-te la Dropbox cu contul tău: dosarul {folder} trebuie să fie deja partajat cu tine și acceptat.",
-  "sync.notShared": "Fișierul listei nu e în Dropboxul tău. Cere să ți se partajeze dosarul {folder}, acceptă-l pe Dropbox și încearcă din nou."
+  "sync.notShared": "Fișierul listei nu e în Dropboxul tău. Cere să ți se partajeze dosarul {folder}, acceptă-l pe Dropbox și încearcă din nou.",
+  "fam.title": "Invită familia",
+  "fam.hint": "Mochi partajează pe Dropbox dosarul {folder} cu această persoană, apoi îi trimiți linkul.",
+  "fam.email": "Emailul contului ei Dropbox",
+  "fam.contacts": "Alege din contacte",
+  "fam.send": "Invită",
+  "fam.linkOnly": "Doar linkul",
+  "fam.working": "Se partajează dosarul pe Dropbox…",
+  "fam.scope": "Dropbox cere încă o permisiune pentru partajare: confirm-o și continuăm de aici.",
+  "fam.noScope": "Această aplicație Dropbox nu are permisiuni de partajare. În App Console › Permissions activează sharing.read și sharing.write.",
+  "fam.root": "Lista e în dosarul principal Dropbox: mut-o într-un dosar (ex. /Spesa) ca s-o poți partaja.",
+  "fam.fail": "Partajarea nu a reușit ({why}).",
+  "fam.done": "Invitație trimisă la {email}. Acum trimite linkul Mochi.",
+  "fam.sendLink": "Trimite linkul",
+  "fam.badEmail": "Email invalid.",
+  "fam.shareText": "Lista noastră de cumpărături în Mochi Spesa: deschide linkul și conectează Dropbox.",
+  "fam.connectNow": "Setări salvate. Acum conectează-te la Dropbox cu contul tău: Mochi va adăuga singur dosarul partajat.",
+  "fam.joined": "Dosar partajat adăugat: {folder}"
 }

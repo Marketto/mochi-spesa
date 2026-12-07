@@ -611,5 +611,22 @@
   "dbx.shareFirst": "먼저 Dropbox에서 {folder} 폴더를 추가할 사람과 공유하세요(Dropbox 웹사이트나 앱에서). 링크만으로는 목록에 접근할 수 없어요.",
   "dbx.shareText": "Mochi Spesa의 우리 장보기 목록이에요. 먼저 Dropbox에서 내가 공유한 {folder} 폴더를 수락한 뒤 이 링크를 여세요:",
   "dbx.connectNow": "설정을 저장했어요. 이제 본인 계정으로 Dropbox에 로그인하세요. {folder} 폴더가 이미 공유되어 수락된 상태여야 해요.",
-  "sync.notShared": "목록 파일이 Dropbox에 없어요. {folder} 폴더를 공유해 달라고 요청하고 Dropbox에서 수락한 뒤 다시 시도하세요."
+  "sync.notShared": "목록 파일이 Dropbox에 없어요. {folder} 폴더를 공유해 달라고 요청하고 Dropbox에서 수락한 뒤 다시 시도하세요.",
+  "fam.title": "가족 초대",
+  "fam.hint": "Mochi가 Dropbox의 {folder} 폴더를 이 사람과 공유하고, 그다음 링크를 보내요.",
+  "fam.email": "상대의 Dropbox 계정 이메일",
+  "fam.contacts": "연락처에서 선택",
+  "fam.send": "초대",
+  "fam.linkOnly": "링크만",
+  "fam.working": "Dropbox에서 폴더를 공유하는 중…",
+  "fam.scope": "공유하려면 Dropbox 권한이 하나 더 필요해요. 확인하면 여기서 이어서 진행해요.",
+  "fam.noScope": "이 Dropbox 앱에는 공유 권한이 없어요. App Console › Permissions에서 sharing.read와 sharing.write를 켜세요.",
+  "fam.root": "목록이 Dropbox 최상위 폴더에 있어요. 공유하려면 폴더(예: /Spesa)로 옮기세요.",
+  "fam.fail": "공유하지 못했어요({why}).",
+  "fam.done": "{email}에게 초대를 보냈어요. 이제 Mochi 링크를 보내세요.",
+  "fam.sendLink": "링크 보내기",
+  "fam.badEmail": "이메일이 올바르지 않아요.",
+  "fam.shareText": "Mochi Spesa의 우리 장보기 목록이에요. 링크를 열고 Dropbox를 연결하세요.",
+  "fam.connectNow": "설정을 저장했어요. 이제 본인 계정으로 Dropbox에 로그인하세요. 공유 폴더는 Mochi가 알아서 추가해요.",
+  "fam.joined": "공유 폴더 추가됨: {folder}"
 }

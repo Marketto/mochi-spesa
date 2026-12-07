@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Najprije na Dropboxu podijeli mapu {folder} s osobom koju želiš dodati (na web-stranici ili u aplikaciji Dropbox): sama poveznica ne daje pristup popisu.",
   "dbx.shareText": "Naš popis za kupnju u Mochi Spesi. Najprije na Dropboxu prihvati mapu {folder} koju sam podijelio s tobom, zatim otvori ovu poveznicu:",
   "dbx.connectNow": "Postavke spremljene. Sad se prijavi na Dropbox svojim računom: mapa {folder} već mora biti podijeljena s tobom i prihvaćena.",
-  "sync.notShared": "Datoteka popisa nije u tvom Dropboxu. Zatraži da s tobom podijele mapu {folder}, prihvati je na Dropboxu i pokušaj ponovno."
+  "sync.notShared": "Datoteka popisa nije u tvom Dropboxu. Zatraži da s tobom podijele mapu {folder}, prihvati je na Dropboxu i pokušaj ponovno.",
+  "fam.title": "Pozovi obitelj",
+  "fam.hint": "Mochi dijeli na Dropboxu mapu {folder} s ovom osobom, a zatim joj pošalješ poveznicu.",
+  "fam.email": "E-pošta njezina Dropbox računa",
+  "fam.contacts": "Odaberi iz kontakata",
+  "fam.send": "Pozovi",
+  "fam.linkOnly": "Samo poveznica",
+  "fam.working": "Dijelim mapu na Dropboxu…",
+  "fam.scope": "Dropbox traži još jedno dopuštenje za dijeljenje: potvrdi ga i nastavljamo odavde.",
+  "fam.noScope": "Ova Dropbox aplikacija nema dopuštenja za dijeljenje. U App Console › Permissions uključi sharing.read i sharing.write.",
+  "fam.root": "Popis je u korijenskoj mapi Dropboxa: premjesti ga u mapu (npr. /Spesa) da ga možeš dijeliti.",
+  "fam.fail": "Dijeljenje nije uspjelo ({why}).",
+  "fam.done": "Pozivnica poslana na {email}. Sad pošalji poveznicu na Mochi.",
+  "fam.sendLink": "Pošalji poveznicu",
+  "fam.badEmail": "Neispravna e-pošta.",
+  "fam.shareText": "Naš popis za kupnju u Mochi Spesi: otvori poveznicu i poveži Dropbox.",
+  "fam.connectNow": "Postavke spremljene. Sad se prijavi na Dropbox svojim računom: Mochi će sam dodati dijeljenu mapu.",
+  "fam.joined": "Dodana dijeljena mapa: {folder}"
 }

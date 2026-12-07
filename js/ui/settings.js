@@ -11,7 +11,7 @@ import * as geo from "../geo.js";
 import * as chains from "../chains.js";
 import * as shops from "../shops.js";
 import * as serp from "../serp.js";
-import { $, applyAnim, BUILT_KEY, confirmDlg, CUR_BY_COUNTRY, CURRENCIES, DBX_CFG_KEY, dbxCfg, esc, folderOf, ic, LOCAL_CFG, lsGet, lsSet, me, mochi, mutate, okProxy, PROXY, save, setMe, setState, state, toast } from "./core.js";
+import { $, applyAnim, BUILT_KEY, confirmDlg, sheet, CUR_BY_COUNTRY, CURRENCIES, DBX_CFG_KEY, dbxCfg, esc, folderOf, ic, LOCAL_CFG, lsGet, lsSet, me, mochi, mutate, okProxy, PROXY, save, setMe, setState, state, toast } from "./core.js";
 import { openLegal, openNews, openWizard } from "./onboarding.js";
 import { kapMode } from "./pantry.js";
 import { renderBestHow, renderDb } from "./prices.js";
@@ -258,20 +258,71 @@ $("#dbx-off").addEventListener("click", async () => {
   if (!(await confirmDlg(t("dbx.disconnectConfirm"), t("dbx.disconnect"), "disconnect"))) return;
   dbx.disconnect(); fillSettings(); renderOnboard(); syncSet("local", "sync.local"); toast(t("dbx.disconnected"), "disconnect");
 });
-$("#dbx-share").addEventListener("click", async () => {
-  const c = { k: BUILT_KEY ? "" : $("#dbx-key").value.trim(), p: normPath($("#dbx-path").value), l: lang() };
-  if (!BUILT_KEY && !c.k) { $("#dbx-adv").open = true; $("#dbx-msg").textContent = t("dbx.needKey"); return; }
-  const link = dbx.redirectUri() + "#setup=" + btoa(unescape(encodeURIComponent(JSON.stringify(c)))); // solo app key, percorso e lingua: mai token
-  const folder = folderOf(c.p);
-  // il link da solo non dà accesso: la cartella va condivisa su Dropbox
-  $("#dbx-msg").textContent = t("dbx.shareFirst", { folder });
+// ---------- INVITA IN FAMIGLIA ----------
+// Link: solo app key, percorso, lingua e id della cartella condivisa (mai token).
+const famLink = (c, sf) => dbx.redirectUri() + "#setup=" + btoa(unescape(encodeURIComponent(JSON.stringify(sf ? { ...c, f: sf } : c))));
+async function sendLink(link, folder) {
   // menu «Condividi» del telefono (WhatsApp, Telegram…); se manca, si copia
   if (navigator.share) {
-    try { await navigator.share({ title: "Mochi Spesa", text: t("dbx.shareText", { folder }), url: link }); return; }
+    try { await navigator.share({ title: "Mochi Spesa", text: folder ? t("dbx.shareText", { folder }) : t("fam.shareText"), url: link }); return; }
     catch (e) { if (e.name === "AbortError") return; }
   }
   try { await navigator.clipboard.writeText(link); $("#dbx-msg").textContent = t("dbx.copied"); toast(t("dbx.copiedShort"), "copy"); }
   catch { $("#dbx-msg").innerHTML = `${esc(t("dbx.copyThis"))} <input readonly dir="ltr" value="${esc(link)}" aria-label="${esc(t("dbx.share"))}">`; }
+}
+const shareCfg = () => ({ k: BUILT_KEY ? "" : $("#dbx-key").value.trim() || dbxCfg().appKey, p: normPath($("#dbx-path").value || dbxCfg().path), l: lang() });
+const PENDING = "mochi.famPending";
+const okEmail = e => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+
+/** Condivide la cartella su Dropbox con l'email e poi propone di mandare il link. */
+async function invite(c, email) {
+  const folder = folderOf(c.p);
+  if (folder === "/") { $("#dbx-msg").textContent = t("fam.root"); toast(t("fam.root"), "warn"); return; }
+  toast(t("fam.working"), "cloud");
+  let sf;
+  try { sf = await dbx.shareFolder(folder); await dbx.inviteMember(sf, email); }
+  catch (e) {
+    if (e.code === "scope") { // permesso di condivisione non ancora dato: si chiede e si riprende dopo
+      try { sessionStorage.setItem(PENDING, JSON.stringify({ email })); } catch {}
+      toast(t("fam.scope"), "cloud"); await dbx.startAuth(c.k || BUILT_KEY || dbxCfg().appKey, dbx.SHARE_SCOPE); return;
+    }
+    const why = e.summary || e.message || "";
+    $("#dbx-msg").textContent = t("fam.fail", { why }); toast(t("fam.fail", { why }), "warn"); return;
+  }
+  $("#dbx-msg").textContent = t("fam.done", { email });
+  if (await confirmDlg(t("fam.done", { email }), t("fam.sendLink"), "send-love")) await sendLink(famLink(c, sf));
+}
+/** Dopo il ritorno da Dropbox con il permesso in più: riprende l'invito lasciato a metà. */
+export async function resumeInvite() {
+  let p = null; try { p = JSON.parse(sessionStorage.getItem(PENDING)); sessionStorage.removeItem(PENDING); } catch {}
+  if (p?.email && dbx.isConnected()) await invite(shareCfg(), p.email);
+}
+
+$("#dbx-share").addEventListener("click", async () => {
+  const c = shareCfg();
+  if (!BUILT_KEY && !c.k) { $("#dbx-adv").open = true; $("#dbx-msg").textContent = t("dbx.needKey"); return; }
+  const folder = folderOf(c.p);
+  if (!dbx.isConnected()) { $("#dbx-msg").textContent = t("dbx.shareFirst", { folder }); return sendLink(famLink(c), folder); }
+  const contacts = "contacts" in navigator && "select" in navigator.contacts;
+  const r = await sheet({
+    title: t("fam.title"), icon: "send-love",
+    body: `<p class="hint">${esc(t("fam.hint", { folder }))}</p>
+      <label for="fam-e">${esc(t("fam.email"))}</label><input id="fam-e" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" dir="ltr">
+      ${contacts ? `<button class="btn ghost" type="button" id="fam-c">${ic("user")} <span>${esc(t("fam.contacts"))}</span></button>` : ""}`,
+    buttons: [{ value: "invite", label: t("fam.send"), icon: "send-love", primary: true }, { value: "link", label: t("fam.linkOnly"), icon: "copy" }, { value: "", label: t("common.cancel"), icon: "close" }],
+    onOpen: d => {
+      const b = d.querySelector("#fam-c"); if (!b) return;
+      b.onclick = async () => {
+        try { const [x] = await navigator.contacts.select(["email"], { multiple: false }); const e = x?.email?.[0]; if (e) d.querySelector("#fam-e").value = e; }
+        catch { /* selezione annullata */ }
+      };
+    },
+  });
+  if (r.value === "link") { $("#dbx-msg").textContent = t("dbx.shareFirst", { folder }); return sendLink(famLink(c), folder); }
+  if (r.value !== "invite") return;
+  const email = String(r.form.get("email") || "").trim();
+  if (!okEmail(email)) { $("#dbx-msg").textContent = t("fam.badEmail"); toast(t("fam.badEmail"), "warn"); return; }
+  await invite(c, email);
 });
 $("#open-legal").addEventListener("click", () => openLegal());
 $("#open-news").addEventListener("click", () => openNews(CHANGELOG, false));

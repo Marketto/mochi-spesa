@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Roinn an fillteán {folder} ar Dropbox ar dtús leis an duine is mian leat a chur leis (ar shuíomh nó aip Dropbox): ní thugann an nasc amháin rochtain ar an liosta.",
   "dbx.shareText": "Ár liosta siopadóireachta ar Mochi Spesa. Glac ar dtús ar Dropbox leis an bhfillteán {folder} a roinn mé leat, ansin oscail an nasc seo:",
   "dbx.connectNow": "Socruithe sábháilte. Logáil isteach anois ar Dropbox le do chuntas féin: caithfidh an fillteán {folder} a bheith roinnte leat cheana agus glactha.",
-  "sync.notShared": "Níl comhad an liosta i do Dropbox. Iarr go roinnfí an fillteán {folder} leat, glac leis ar Dropbox agus bain triail eile as."
+  "sync.notShared": "Níl comhad an liosta i do Dropbox. Iarr go roinnfí an fillteán {folder} leat, glac leis ar Dropbox agus bain triail eile as.",
+  "fam.title": "Tabhair cuireadh don teaghlach",
+  "fam.hint": "Roinnfidh Mochi an fillteán {folder} ar Dropbox leis an duine seo, ansin seolfaidh tú an nasc.",
+  "fam.email": "Ríomhphost a chuntais Dropbox",
+  "fam.contacts": "Roghnaigh ó na teagmhálaithe",
+  "fam.send": "Tabhair cuireadh",
+  "fam.linkOnly": "Nasc amháin",
+  "fam.working": "Ag roinnt an fhillteáin ar Dropbox…",
+  "fam.scope": "Teastaíonn cead amháin eile ó Dropbox le roinnt: deimhnigh é agus leanfaimid ar aghaidh as seo.",
+  "fam.noScope": "Níl ceadanna roinnte ag an aip Dropbox seo. In App Console › Permissions cuir sharing.read agus sharing.write ar siúl.",
+  "fam.root": "Tá an liosta i bhfréamhfhillteán Dropbox: bog go fillteán é (m.sh. /Spesa) chun é a roinnt.",
+  "fam.fail": "Theip ar an roinnt ({why}).",
+  "fam.done": "Cuireadh seolta chuig {email}. Seol nasc Mochi anois.",
+  "fam.sendLink": "Seol an nasc",
+  "fam.badEmail": "Ríomhphost neamhbhailí.",
+  "fam.shareText": "Ár liosta siopadóireachta ar Mochi Spesa: oscail an nasc agus ceangail Dropbox.",
+  "fam.connectNow": "Socruithe sábháilte. Logáil isteach anois ar Dropbox le do chuntas: cuirfidh Mochi an fillteán roinnte leis féin.",
+  "fam.joined": "Fillteán roinnte curtha leis: {folder}"
 }

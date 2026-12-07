@@ -58,7 +58,7 @@ Il deploy controlla che non finiscano nel sito `config.local.js` o chiavi API.
 
 1. Vai su <https://www.dropbox.com/developers/apps> → **Create app**.
    - *Scoped access* → *Full Dropbox* → un nome qualsiasi (es. `mochi-spesa-famiglia`).
-2. Nella scheda **Permissions** spunta `files.metadata.read`, `files.content.read` e `files.content.write`, poi tocca **Submit**.
+2. Nella scheda **Permissions** spunta `files.metadata.read`, `files.content.read` e `files.content.write`; per «Invita in famiglia» anche `sharing.read` e `sharing.write`. Poi tocca **Submit**.
 3. Nella scheda **Settings**:
    - in **OAuth 2 → Redirect URIs** aggiungi l'indirizzo esatto dell'app, es. `https://<utente>.github.io/mochi-spesa/`
    - in **Allow public clients (Implicit Grant & PKCE)** scegli **Allow**

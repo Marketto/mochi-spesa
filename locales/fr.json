@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Partage d'abord sur Dropbox le dossier {folder} avec la personne à ajouter (site ou app Dropbox) : le lien seul ne donne pas accès à la liste.",
   "dbx.shareText": "Notre liste de courses sur Mochi Spesa. Accepte d'abord sur Dropbox le dossier {folder} que je t'ai partagé, puis ouvre ce lien :",
   "dbx.connectNow": "Configuration enregistrée. Connecte-toi maintenant à Dropbox avec ton compte : le dossier {folder} doit déjà être partagé avec toi et accepté.",
-  "sync.notShared": "Le fichier de la liste n'est pas dans ton Dropbox. Demande qu'on te partage le dossier {folder}, accepte-le sur Dropbox et réessaie."
+  "sync.notShared": "Le fichier de la liste n'est pas dans ton Dropbox. Demande qu'on te partage le dossier {folder}, accepte-le sur Dropbox et réessaie.",
+  "fam.title": "Inviter la famille",
+  "fam.hint": "Mochi partage sur Dropbox le dossier {folder} avec cette personne, puis tu lui envoies le lien.",
+  "fam.email": "E-mail de son compte Dropbox",
+  "fam.contacts": "Choisir dans les contacts",
+  "fam.send": "Inviter",
+  "fam.linkOnly": "Lien seul",
+  "fam.working": "Partage du dossier sur Dropbox…",
+  "fam.scope": "Dropbox demande une autorisation de plus pour partager : confirme-la et on reprend ici.",
+  "fam.noScope": "Cette app Dropbox n'a pas les autorisations de partage. Dans App Console › Permissions, active sharing.read et sharing.write.",
+  "fam.root": "La liste est dans le dossier racine de Dropbox : déplace-la dans un dossier (ex. /Spesa) pour pouvoir la partager.",
+  "fam.fail": "Échec du partage ({why}).",
+  "fam.done": "Invitation envoyée à {email}. Envoie maintenant le lien Mochi.",
+  "fam.sendLink": "Envoyer le lien",
+  "fam.badEmail": "E-mail non valide.",
+  "fam.shareText": "Notre liste de courses sur Mochi Spesa : ouvre le lien et connecte Dropbox.",
+  "fam.connectNow": "Configuration enregistrée. Connecte-toi maintenant à Dropbox avec ton compte : Mochi ajoutera tout seul le dossier partagé.",
+  "fam.joined": "Dossier partagé ajouté : {folder}"
 }

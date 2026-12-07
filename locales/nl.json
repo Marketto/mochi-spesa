@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Deel eerst op Dropbox de map {folder} met wie je wilt toevoegen (via de website of app van Dropbox): de link alleen geeft geen toegang tot de lijst.",
   "dbx.shareText": "Onze boodschappenlijst in Mochi Spesa. Accepteer eerst op Dropbox de map {folder} die ik met je heb gedeeld, open dan deze link:",
   "dbx.connectNow": "Instellingen opgeslagen. Log nu in bij Dropbox met je eigen account: de map {folder} moet al met je gedeeld en geaccepteerd zijn.",
-  "sync.notShared": "Het lijstbestand staat niet in jouw Dropbox. Vraag of de map {folder} met je gedeeld wordt, accepteer hem op Dropbox en probeer opnieuw."
+  "sync.notShared": "Het lijstbestand staat niet in jouw Dropbox. Vraag of de map {folder} met je gedeeld wordt, accepteer hem op Dropbox en probeer opnieuw.",
+  "fam.title": "Familie uitnodigen",
+  "fam.hint": "Mochi deelt op Dropbox de map {folder} met deze persoon, daarna stuur je de link.",
+  "fam.email": "E-mail van diens Dropbox-account",
+  "fam.contacts": "Kiezen uit contacten",
+  "fam.send": "Uitnodigen",
+  "fam.linkOnly": "Alleen link",
+  "fam.working": "Map delen op Dropbox…",
+  "fam.scope": "Dropbox vraagt nog een toestemming om te delen: bevestig die en we gaan hier verder.",
+  "fam.noScope": "Deze Dropbox-app heeft geen deelrechten. Zet in App Console › Permissions sharing.read en sharing.write aan.",
+  "fam.root": "De lijst staat in de hoofdmap van Dropbox: zet hem in een map (bv. /Spesa) om te kunnen delen.",
+  "fam.fail": "Delen mislukt ({why}).",
+  "fam.done": "Uitnodiging verstuurd naar {email}. Stuur nu de Mochi-link.",
+  "fam.sendLink": "Link sturen",
+  "fam.badEmail": "Ongeldig e-mailadres.",
+  "fam.shareText": "Onze boodschappenlijst in Mochi Spesa: open de link en koppel Dropbox.",
+  "fam.connectNow": "Instellingen opgeslagen. Log nu in bij Dropbox met je eigen account: Mochi voegt de gedeelde map zelf toe.",
+  "fam.joined": "Gedeelde map toegevoegd: {folder}"
 }

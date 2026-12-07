@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Előbb oszd meg a Dropboxon a(z) {folder} mappát azzal, akit hozzá akarsz adni (a Dropbox webhelyén vagy appjában): a link önmagában nem ad hozzáférést a listához.",
   "dbx.shareText": "A bevásárlólistánk a Mochi Spesában. Előbb fogadd el a Dropboxon a(z) {folder} mappát, amit megosztottam veled, aztán nyisd meg ezt a linket:",
   "dbx.connectNow": "Beállítások mentve. Most jelentkezz be a Dropboxba a saját fiókoddal: a(z) {folder} mappának már megosztva és elfogadva kell lennie.",
-  "sync.notShared": "A lista fájlja nincs a Dropboxodban. Kérd meg, hogy osszák meg veled a(z) {folder} mappát, fogadd el a Dropboxon, és próbáld újra."
+  "sync.notShared": "A lista fájlja nincs a Dropboxodban. Kérd meg, hogy osszák meg veled a(z) {folder} mappát, fogadd el a Dropboxon, és próbáld újra.",
+  "fam.title": "Család meghívása",
+  "fam.hint": "A Mochi megosztja a Dropboxon a(z) {folder} mappát ezzel a személlyel, aztán elküldöd neki a linket.",
+  "fam.email": "A Dropbox-fiókja e-mail-címe",
+  "fam.contacts": "Választás a névjegyekből",
+  "fam.send": "Meghívás",
+  "fam.linkOnly": "Csak link",
+  "fam.working": "Mappa megosztása a Dropboxon…",
+  "fam.scope": "A Dropbox még egy engedélyt kér a megosztáshoz: erősítsd meg, és innen folytatjuk.",
+  "fam.noScope": "Ennek a Dropbox-appnak nincs megosztási engedélye. Az App Console › Permissions alatt kapcsold be a sharing.read és sharing.write engedélyt.",
+  "fam.root": "A lista a Dropbox gyökérmappájában van: tedd át egy mappába (pl. /Spesa), hogy megoszthasd.",
+  "fam.fail": "A megosztás nem sikerült ({why}).",
+  "fam.done": "Meghívó elküldve ide: {email}. Most küldd el a Mochi linkjét.",
+  "fam.sendLink": "Link küldése",
+  "fam.badEmail": "Érvénytelen e-mail.",
+  "fam.shareText": "A bevásárlólistánk a Mochi Spesában: nyisd meg a linket, és kapcsold össze a Dropboxot.",
+  "fam.connectNow": "Beállítások mentve. Most jelentkezz be a Dropboxba a saját fiókoddal: a Mochi magától hozzáadja a megosztott mappát.",
+  "fam.joined": "Megosztott mappa hozzáadva: {folder}"
 }

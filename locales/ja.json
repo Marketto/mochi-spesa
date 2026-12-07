@@ -611,5 +611,22 @@
   "dbx.shareFirst": "まず Dropbox でフォルダー {folder} を追加したい人と共有してください（Dropbox のサイトかアプリで）。リンクだけではリストにアクセスできません。",
   "dbx.shareText": "Mochi Spesa の買い物リストです。まず Dropbox で共有したフォルダー {folder} を承認してから、このリンクを開いてね：",
   "dbx.connectNow": "設定を保存しました。次にご自分のアカウントで Dropbox にログインしてください。フォルダー {folder} が共有され、承認済みである必要があります。",
-  "sync.notShared": "リストのファイルがあなたの Dropbox にありません。フォルダー {folder} を共有してもらい、Dropbox で承認してからもう一度お試しください。"
+  "sync.notShared": "リストのファイルがあなたの Dropbox にありません。フォルダー {folder} を共有してもらい、Dropbox で承認してからもう一度お試しください。",
+  "fam.title": "家族を招待",
+  "fam.hint": "Mochi が Dropbox のフォルダー {folder} をこの人と共有し、そのあとリンクを送ります。",
+  "fam.email": "相手の Dropbox アカウントのメール",
+  "fam.contacts": "連絡先から選ぶ",
+  "fam.send": "招待",
+  "fam.linkOnly": "リンクのみ",
+  "fam.working": "Dropbox でフォルダーを共有しています…",
+  "fam.scope": "共有には Dropbox の追加の許可が必要です。許可するとここから続きます。",
+  "fam.noScope": "この Dropbox アプリには共有の権限がありません。App Console › Permissions で sharing.read と sharing.write を有効にしてください。",
+  "fam.root": "リストが Dropbox のルートにあります。共有するにはフォルダー（例: /Spesa）に移動してください。",
+  "fam.fail": "共有できませんでした（{why}）。",
+  "fam.done": "{email} に招待を送りました。次に Mochi のリンクを送ってください。",
+  "fam.sendLink": "リンクを送る",
+  "fam.badEmail": "メールアドレスが正しくありません。",
+  "fam.shareText": "Mochi Spesa の買い物リストです。リンクを開いて Dropbox を連携してね。",
+  "fam.connectNow": "設定を保存しました。次にご自分のアカウントで Dropbox にログインしてください。共有フォルダーは Mochi が自動で追加します。",
+  "fam.joined": "共有フォルダーを追加しました: {folder}"
 }

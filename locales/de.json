@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Teile zuerst in Dropbox den Ordner {folder} mit der Person, die du hinzufügen willst (Dropbox-Website oder -App): der Link allein gibt keinen Zugriff auf die Liste.",
   "dbx.shareText": "Unsere Einkaufsliste in Mochi Spesa. Nimm zuerst in Dropbox den Ordner {folder} an, den ich mit dir geteilt habe, dann öffne diesen Link:",
   "dbx.connectNow": "Einstellungen gespeichert. Melde dich jetzt mit deinem Konto bei Dropbox an: der Ordner {folder} muss schon mit dir geteilt und angenommen sein.",
-  "sync.notShared": "Die Listendatei ist nicht in deinem Dropbox. Bitte darum, dass der Ordner {folder} mit dir geteilt wird, nimm ihn in Dropbox an und versuch es erneut."
+  "sync.notShared": "Die Listendatei ist nicht in deinem Dropbox. Bitte darum, dass der Ordner {folder} mit dir geteilt wird, nimm ihn in Dropbox an und versuch es erneut.",
+  "fam.title": "Familie einladen",
+  "fam.hint": "Mochi teilt in Dropbox den Ordner {folder} mit dieser Person, dann schickst du ihr den Link.",
+  "fam.email": "E-Mail ihres Dropbox-Kontos",
+  "fam.contacts": "Aus Kontakten wählen",
+  "fam.send": "Einladen",
+  "fam.linkOnly": "Nur Link",
+  "fam.working": "Ordner wird in Dropbox geteilt…",
+  "fam.scope": "Dropbox braucht eine weitere Berechtigung zum Teilen: bestätige sie, dann geht es hier weiter.",
+  "fam.noScope": "Diese Dropbox-App hat keine Freigabe-Berechtigungen. Aktiviere in App Console › Permissions sharing.read und sharing.write.",
+  "fam.root": "Die Liste liegt im Hauptordner von Dropbox: verschiebe sie in einen Ordner (z. B. /Spesa), um sie zu teilen.",
+  "fam.fail": "Teilen fehlgeschlagen ({why}).",
+  "fam.done": "Einladung an {email} gesendet. Schick jetzt den Mochi-Link.",
+  "fam.sendLink": "Link senden",
+  "fam.badEmail": "Ungültige E-Mail.",
+  "fam.shareText": "Unsere Einkaufsliste in Mochi Spesa: öffne den Link und verbinde Dropbox.",
+  "fam.connectNow": "Einstellungen gespeichert. Melde dich jetzt mit deinem Konto bei Dropbox an: Mochi fügt den geteilten Ordner selbst hinzu.",
+  "fam.joined": "Geteilter Ordner hinzugefügt: {folder}"
 }

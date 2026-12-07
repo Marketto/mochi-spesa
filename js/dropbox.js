@@ -12,7 +12,11 @@ export const disconnect = () => { const d = read(); delete d.refresh_token; dele
 
 const b64url = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 
-export async function startAuth(appKey) {
+// Permessi base; quelli di condivisione si chiedono solo quando servono (invito o cartella ricevuta),
+// così chi non li ha attivati nella propria app Dropbox può comunque sincronizzare.
+const BASE_SCOPE = "files.metadata.read files.content.read files.content.write";
+export const SHARE_SCOPE = "sharing.read sharing.write";
+export async function startAuth(appKey, extra = "") {
   const verifier = b64url(crypto.getRandomValues(new Uint8Array(48)));
   const challenge = b64url(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier)));
   const state = b64url(crypto.getRandomValues(new Uint8Array(16)));
@@ -21,7 +25,7 @@ export async function startAuth(appKey) {
   Object.entries({
     client_id: appKey, response_type: "code", code_challenge: challenge, code_challenge_method: "S256",
     token_access_type: "offline", redirect_uri: redirectUri(), state,
-    scope: "files.metadata.read files.content.read files.content.write",
+    scope: extra ? BASE_SCOPE + " " + extra : BASE_SCOPE,
   }).forEach(([k, v]) => u.searchParams.set(k, v));
   location.assign(u.toString());
 }
@@ -32,7 +36,7 @@ export async function handleRedirect() {
   const code = p.get("code"), state = p.get("state");
   if (!code && !p.get("error")) return false;
   history.replaceState(null, "", redirectUri() + location.hash);
-  if (!code) throw new Error(t("dbx.cancelled"));
+  if (!code) throw Object.assign(new Error(t(/scope/.test(p.get("error") + p.get("error_description")) ? "fam.noScope" : "dbx.cancelled")), { code: p.get("error") || "" });
   let saved; try { saved = JSON.parse(sessionStorage.getItem("mochi.pkce")); } catch {}
   sessionStorage.removeItem("mochi.pkce");
   if (!saved || saved.state !== state) throw new Error(t("dbx.invalid"));
@@ -68,6 +72,9 @@ async function call(url, headers, body) {
   for (let i = 0; i < 2; i++) {
     const r = await fetch(url, { method: "POST", headers: { Authorization: "Bearer " + await token(), ...headers }, body });
     if (r.status !== 401) return r;
+    // permesso mancante (es. condivisione): non è un token scaduto, non si scollega
+    let why = ""; try { why = (await r.clone().json()).error_summary || ""; } catch {}
+    if (/missing_scope/.test(why)) throw Object.assign(new Error("missing_scope"), { code: "scope" });
     if (i === 0) write({ ...read(), access_token: "", exp: 0 });
   }
   disconnect(); throw Object.assign(new Error(t("sync.reconnect")), { code: "auth" });
@@ -106,4 +113,44 @@ export async function upload(path, data, rev) {
   }
   if (!r.ok) throw new Error(t("sync.retry"));
   return (await r.json()).rev;
+}
+
+// ---------- CONDIVISIONE DELLA CARTELLA (famiglia) ----------
+const jcall = async (ep, body) => {
+  const r = await call("https://api.dropboxapi.com/2/" + ep, { "Content-Type": "application/json" }, JSON.stringify(body));
+  let j = {}; try { j = await r.json(); } catch {}
+  if (!r.ok) throw Object.assign(new Error(j.error_summary || "HTTP " + r.status), { code: "api", summary: j.error_summary || "" });
+  return j;
+};
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+/** Condivide la cartella (se non lo è già) e restituisce lo shared_folder_id. */
+export async function shareFolder(folder) {
+  const meta = await jcall("files/get_metadata", { path: folder });
+  if (meta.shared_folder_id) return meta.shared_folder_id;
+  if (meta.sharing_info?.shared_folder_id) return meta.sharing_info.shared_folder_id;
+  let j = await jcall("sharing/share_folder", { path: folder, force_async: false });
+  const job = j[".tag"] === "async_job_id" ? j.async_job_id : null;
+  for (let i = 0; job && j[".tag"] !== "complete"; i++) {
+    if (j[".tag"] === "failed" || i > 20) throw Object.assign(new Error("share failed"), { code: "api", summary: JSON.stringify(j.failed || "timeout") });
+    await wait(1500);
+    j = await jcall("sharing/check_share_job_status", { async_job_id: job });
+  }
+  return j.shared_folder_id;
+}
+
+/** Invita una persona (modifica permessa). Dropbox le manda anche un'email. */
+export async function inviteMember(sharedFolderId, email) {
+  await jcall("sharing/add_folder_member", {
+    shared_folder_id: sharedFolderId, quiet: false,
+    members: [{ member: { ".tag": "email", email }, access_level: { ".tag": "editor" } }],
+  });
+}
+
+/** Aggiunge al proprio Dropbox una cartella ricevuta e ne restituisce il percorso (può essere «Spesa (1)»). */
+export async function mountShared(sharedFolderId) {
+  const m = await jcall("sharing/get_folder_metadata", { shared_folder_id: sharedFolderId });
+  if (m.path_display || m.path_lower) return m.path_display || m.path_lower;
+  const r = await jcall("sharing/mount_folder", { shared_folder_id: sharedFolderId });
+  return r.path_display || r.path_lower;
 }

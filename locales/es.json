@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Primero comparte en Dropbox la carpeta {folder} con quien quieras añadir (desde la web o la app de Dropbox): el enlace solo no da acceso a la lista.",
   "dbx.shareText": "Nuestra lista de la compra en Mochi Spesa. Primero acepta en Dropbox la carpeta {folder} que te he compartido y luego abre este enlace:",
   "dbx.connectNow": "Configuración guardada. Ahora entra en Dropbox con tu cuenta: la carpeta {folder} ya debe estar compartida contigo y aceptada.",
-  "sync.notShared": "El archivo de la lista no está en tu Dropbox. Pide que compartan contigo la carpeta {folder}, acéptala en Dropbox y vuelve a intentarlo."
+  "sync.notShared": "El archivo de la lista no está en tu Dropbox. Pide que compartan contigo la carpeta {folder}, acéptala en Dropbox y vuelve a intentarlo.",
+  "fam.title": "Invitar a la familia",
+  "fam.hint": "Mochi comparte en Dropbox la carpeta {folder} con esta persona y luego le envías el enlace.",
+  "fam.email": "Email de su cuenta de Dropbox",
+  "fam.contacts": "Elegir de los contactos",
+  "fam.send": "Invitar",
+  "fam.linkOnly": "Solo enlace",
+  "fam.working": "Compartiendo la carpeta en Dropbox…",
+  "fam.scope": "Dropbox pide un permiso más para compartir: confírmalo y seguimos desde aquí.",
+  "fam.noScope": "Esta app de Dropbox no tiene permisos para compartir. En App Console › Permissions activa sharing.read y sharing.write.",
+  "fam.root": "La lista está en la carpeta principal de Dropbox: muévela a una carpeta (p. ej. /Spesa) para poder compartirla.",
+  "fam.fail": "No se pudo compartir ({why}).",
+  "fam.done": "Invitación enviada a {email}. Ahora envía el enlace de Mochi.",
+  "fam.sendLink": "Enviar el enlace",
+  "fam.badEmail": "Email no válido.",
+  "fam.shareText": "Nuestra lista de la compra en Mochi Spesa: abre el enlace y conecta Dropbox.",
+  "fam.connectNow": "Configuración guardada. Ahora entra en Dropbox con tu cuenta: Mochi añadirá solo la carpeta compartida.",
+  "fam.joined": "Carpeta compartida añadida: {folder}"
 }

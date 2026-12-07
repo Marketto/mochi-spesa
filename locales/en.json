@@ -611,5 +611,22 @@
   "dbx.shareFirst": "First share the {folder} folder on Dropbox with whoever you want to add (on the Dropbox website or app): the link alone doesn't give access to the list.",
   "dbx.shareText": "Our shopping list on Mochi Spesa. First accept the {folder} folder I shared with you on Dropbox, then open this link:",
   "dbx.connectNow": "Settings saved. Now sign in to Dropbox with your account: the {folder} folder must already be shared with you and accepted.",
-  "sync.notShared": "The list file isn't in your Dropbox. Ask for the {folder} folder to be shared with you, accept it on Dropbox and try again."
+  "sync.notShared": "The list file isn't in your Dropbox. Ask for the {folder} folder to be shared with you, accept it on Dropbox and try again.",
+  "fam.title": "Invite family",
+  "fam.hint": "Mochi shares the {folder} folder on Dropbox with this person, then you send them the link.",
+  "fam.email": "Their Dropbox account email",
+  "fam.contacts": "Pick from contacts",
+  "fam.send": "Invite",
+  "fam.linkOnly": "Link only",
+  "fam.working": "Sharing the folder on Dropbox…",
+  "fam.scope": "Dropbox needs one more permission to share: confirm it and we'll pick up from here.",
+  "fam.noScope": "This Dropbox app has no sharing permissions. In App Console › Permissions enable sharing.read and sharing.write.",
+  "fam.root": "The list is in the Dropbox root folder: move it into a folder (e.g. /Spesa) to share it.",
+  "fam.fail": "Sharing failed ({why}).",
+  "fam.done": "Invite sent to {email}. Now send the Mochi link.",
+  "fam.sendLink": "Send the link",
+  "fam.badEmail": "Invalid email.",
+  "fam.shareText": "Our shopping list on Mochi Spesa: open the link and connect Dropbox.",
+  "fam.connectNow": "Settings saved. Now sign in to Dropbox with your account: Mochi will add the shared folder by itself.",
+  "fam.joined": "Shared folder added: {folder}"
 }

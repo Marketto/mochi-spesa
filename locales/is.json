@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Deildu fyrst möppunni {folder} á Dropbox með þeim sem þú vilt bæta við (á vef eða í appi Dropbox): tengillinn einn veitir ekki aðgang að listanum.",
   "dbx.shareText": "Innkaupalistinn okkar í Mochi Spesa. Samþykktu fyrst á Dropbox möppuna {folder} sem ég deildi með þér og opnaðu svo þennan tengil:",
   "dbx.connectNow": "Stillingar vistaðar. Skráðu þig nú inn á Dropbox með þínum reikningi: möppunni {folder} þarf þegar að vera deilt með þér og hún samþykkt.",
-  "sync.notShared": "Listaskráin er ekki í Dropbox hjá þér. Biddu um að möppunni {folder} sé deilt með þér, samþykktu hana á Dropbox og reyndu aftur."
+  "sync.notShared": "Listaskráin er ekki í Dropbox hjá þér. Biddu um að möppunni {folder} sé deilt með þér, samþykktu hana á Dropbox og reyndu aftur.",
+  "fam.title": "Bjóða fjölskyldunni",
+  "fam.hint": "Mochi deilir möppunni {folder} á Dropbox með þessum aðila og svo sendirðu tengilinn.",
+  "fam.email": "Netfang Dropbox-reiknings viðkomandi",
+  "fam.contacts": "Velja úr tengiliðum",
+  "fam.send": "Bjóða",
+  "fam.linkOnly": "Bara tengill",
+  "fam.working": "Deili möppunni á Dropbox…",
+  "fam.scope": "Dropbox þarf eina heimild í viðbót til að deila: staðfestu hana og við höldum áfram héðan.",
+  "fam.noScope": "Þetta Dropbox-forrit hefur engar deiliheimildir. Kveiktu á sharing.read og sharing.write í App Console › Permissions.",
+  "fam.root": "Listinn er í rótarmöppu Dropbox: færðu hann í möppu (t.d. /Spesa) til að geta deilt honum.",
+  "fam.fail": "Ekki tókst að deila ({why}).",
+  "fam.done": "Boð sent á {email}. Sendu nú Mochi-tengilinn.",
+  "fam.sendLink": "Senda tengilinn",
+  "fam.badEmail": "Ógilt netfang.",
+  "fam.shareText": "Innkaupalistinn okkar í Mochi Spesa: opnaðu tengilinn og tengdu Dropbox.",
+  "fam.connectNow": "Stillingar vistaðar. Skráðu þig nú inn á Dropbox með þínum reikningi: Mochi bætir sameiginlegu möppunni við sjálft.",
+  "fam.joined": "Sameiginlegri möppu bætt við: {folder}"
 }

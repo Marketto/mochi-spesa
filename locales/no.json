@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Del først mappen {folder} på Dropbox med den du vil legge til (på Dropbox-nettstedet eller i appen): lenken alene gir ikke tilgang til listen.",
   "dbx.shareText": "Handlelisten vår i Mochi Spesa. Godta først på Dropbox mappen {folder} som jeg har delt med deg, og åpne så denne lenken:",
   "dbx.connectNow": "Innstillingene er lagret. Logg nå inn på Dropbox med din konto: mappen {folder} må allerede være delt med deg og godtatt.",
-  "sync.notShared": "Listefilen er ikke i Dropboxen din. Be om å få mappen {folder} delt med deg, godta den på Dropbox og prøv igjen."
+  "sync.notShared": "Listefilen er ikke i Dropboxen din. Be om å få mappen {folder} delt med deg, godta den på Dropbox og prøv igjen.",
+  "fam.title": "Inviter familien",
+  "fam.hint": "Mochi deler mappen {folder} på Dropbox med denne personen, så sender du lenken.",
+  "fam.email": "E-post til personens Dropbox-konto",
+  "fam.contacts": "Velg fra kontakter",
+  "fam.send": "Inviter",
+  "fam.linkOnly": "Bare lenke",
+  "fam.working": "Deler mappen på Dropbox…",
+  "fam.scope": "Dropbox trenger én tillatelse til for å dele: bekreft den, så fortsetter vi herfra.",
+  "fam.noScope": "Denne Dropbox-appen har ikke delingstillatelser. Slå på sharing.read og sharing.write i App Console › Permissions.",
+  "fam.root": "Listen ligger i rotmappen på Dropbox: flytt den til en mappe (f.eks. /Spesa) for å kunne dele den.",
+  "fam.fail": "Deling mislyktes ({why}).",
+  "fam.done": "Invitasjon sendt til {email}. Send nå Mochi-lenken.",
+  "fam.sendLink": "Send lenken",
+  "fam.badEmail": "Ugyldig e-post.",
+  "fam.shareText": "Handlelisten vår i Mochi Spesa: åpne lenken og koble til Dropbox.",
+  "fam.connectNow": "Innstillingene er lagret. Logg nå inn på Dropbox med din konto: Mochi legger til den delte mappen selv.",
+  "fam.joined": "Delt mappe lagt til: {folder}"
 }

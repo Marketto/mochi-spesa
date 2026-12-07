@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Prvo na Dropboxu podijeli folder {folder} s osobom koju želiš dodati (na web-stranici ili u aplikaciji Dropbox): sam link ne daje pristup spisku.",
   "dbx.shareText": "Naš spisak za kupovinu u Mochi Spesi. Prvo na Dropboxu prihvati folder {folder} koji sam podijelio s tobom, pa otvori ovaj link:",
   "dbx.connectNow": "Postavke sačuvane. Sad se prijavi na Dropbox svojim računom: folder {folder} već mora biti podijeljen s tobom i prihvaćen.",
-  "sync.notShared": "Datoteka spiska nije u tvom Dropboxu. Zatraži da s tobom podijele folder {folder}, prihvati ga na Dropboxu i pokušaj ponovo."
+  "sync.notShared": "Datoteka spiska nije u tvom Dropboxu. Zatraži da s tobom podijele folder {folder}, prihvati ga na Dropboxu i pokušaj ponovo.",
+  "fam.title": "Pozovi porodicu",
+  "fam.hint": "Mochi na Dropboxu dijeli folder {folder} s ovom osobom, pa joj pošalješ link.",
+  "fam.email": "E-mail njenog Dropbox računa",
+  "fam.contacts": "Izaberi iz kontakata",
+  "fam.send": "Pozovi",
+  "fam.linkOnly": "Samo link",
+  "fam.working": "Dijelim folder na Dropboxu…",
+  "fam.scope": "Dropbox traži još jednu dozvolu za dijeljenje: potvrdi je i nastavljamo odavde.",
+  "fam.noScope": "Ova Dropbox aplikacija nema dozvole za dijeljenje. U App Console › Permissions uključi sharing.read i sharing.write.",
+  "fam.root": "Spisak je u glavnom folderu Dropboxa: premjesti ga u folder (npr. /Spesa) da ga možeš dijeliti.",
+  "fam.fail": "Dijeljenje nije uspjelo ({why}).",
+  "fam.done": "Pozivnica poslana na {email}. Sad pošalji link za Mochi.",
+  "fam.sendLink": "Pošalji link",
+  "fam.badEmail": "Neispravan e-mail.",
+  "fam.shareText": "Naš spisak za kupovinu u Mochi Spesi: otvori link i poveži Dropbox.",
+  "fam.connectNow": "Postavke sačuvane. Sad se prijavi na Dropbox svojim računom: Mochi će sam dodati dijeljeni folder.",
+  "fam.joined": "Dodan dijeljeni folder: {folder}"
 }

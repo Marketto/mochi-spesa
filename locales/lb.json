@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Deel als éischt op Dropbox den Dossier {folder} mat deem, deen s du derbäisetze wëlls (um Site oder an der App vun Dropbox): de Link eleng gëtt keen Accès op d'Lëscht.",
   "dbx.shareText": "Eis Akafslëscht am Mochi Spesa. Akzeptéier als éischt op Dropbox den Dossier {folder}, deen ech mat dir gedeelt hunn, a maach dann dëse Link op:",
   "dbx.connectNow": "Astellunge gespäichert. Mell dech elo mat dengem eegene Kont bei Dropbox un: den Dossier {folder} muss scho mat dir gedeelt an akzeptéiert sinn.",
-  "sync.notShared": "De Fichier vun der Lëscht ass net an dengem Dropbox. Fro, datt den Dossier {folder} mat dir gedeelt gëtt, akzeptéier en op Dropbox a probéier nach eng Kéier."
+  "sync.notShared": "De Fichier vun der Lëscht ass net an dengem Dropbox. Fro, datt den Dossier {folder} mat dir gedeelt gëtt, akzeptéier en op Dropbox a probéier nach eng Kéier.",
+  "fam.title": "Famill invitéieren",
+  "fam.hint": "Mochi deelt op Dropbox den Dossier {folder} mat dëser Persoun, duerno schécks du hir de Link.",
+  "fam.email": "E-Mail vun hirem Dropbox-Kont",
+  "fam.contacts": "Aus de Kontakter wielen",
+  "fam.send": "Invitéieren",
+  "fam.linkOnly": "Nëmme Link",
+  "fam.working": "Dossier gëtt op Dropbox gedeelt…",
+  "fam.scope": "Dropbox brauch nach eng Autorisatioun fir ze deelen: confirméier se an et geet hei weider.",
+  "fam.noScope": "Dës Dropbox-App huet keng Autorisatioune fir ze deelen. Aktivéier an App Console › Permissions sharing.read a sharing.write.",
+  "fam.root": "D'Lëscht ass am Haaptdossier vun Dropbox: réck se an en Dossier (z. B. /Spesa), fir se ze deelen.",
+  "fam.fail": "Deelen huet net geklappt ({why}).",
+  "fam.done": "Invitatioun un {email} geschéckt. Schéck elo de Mochi-Link.",
+  "fam.sendLink": "Link schécken",
+  "fam.badEmail": "Ongëlteg E-Mail.",
+  "fam.shareText": "Eis Akafslëscht am Mochi Spesa: maach de Link op a verbann Dropbox.",
+  "fam.connectNow": "Astellunge gespäichert. Mell dech elo mat dengem Kont bei Dropbox un: Mochi setzt de gedeelten Dossier eleng derbäi.",
+  "fam.joined": "Gedeelten Dossier derbäigesat: {folder}"
 }

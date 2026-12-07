@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Önce Dropbox'ta {folder} klasörünü eklemek istediğin kişiyle paylaş (Dropbox sitesinden veya uygulamasından): bağlantı tek başına listeye erişim vermez.",
   "dbx.shareText": "Mochi Spesa'daki alışveriş listemiz. Önce Dropbox'ta seninle paylaştığım {folder} klasörünü kabul et, sonra bu bağlantıyı aç:",
   "dbx.connectNow": "Ayarlar kaydedildi. Şimdi kendi hesabınla Dropbox'a giriş yap: {folder} klasörü seninle paylaşılmış ve kabul edilmiş olmalı.",
-  "sync.notShared": "Liste dosyası Dropbox'ında yok. {folder} klasörünün seninle paylaşılmasını iste, Dropbox'ta kabul et ve yeniden dene."
+  "sync.notShared": "Liste dosyası Dropbox'ında yok. {folder} klasörünün seninle paylaşılmasını iste, Dropbox'ta kabul et ve yeniden dene.",
+  "fam.title": "Aileyi davet et",
+  "fam.hint": "Mochi Dropbox'ta {folder} klasörünü bu kişiyle paylaşır, sonra ona bağlantıyı gönderirsin.",
+  "fam.email": "Kişinin Dropbox hesabının e-postası",
+  "fam.contacts": "Kişilerden seç",
+  "fam.send": "Davet et",
+  "fam.linkOnly": "Yalnızca bağlantı",
+  "fam.working": "Klasör Dropbox'ta paylaşılıyor…",
+  "fam.scope": "Dropbox paylaşmak için bir izin daha istiyor: onayla, buradan devam edelim.",
+  "fam.noScope": "Bu Dropbox uygulamasının paylaşım izni yok. App Console › Permissions bölümünde sharing.read ve sharing.write'ı aç.",
+  "fam.root": "Liste Dropbox'ın ana klasöründe: paylaşabilmek için bir klasöre taşı (ör. /Spesa).",
+  "fam.fail": "Paylaşım başarısız ({why}).",
+  "fam.done": "Davet {email} adresine gönderildi. Şimdi Mochi bağlantısını gönder.",
+  "fam.sendLink": "Bağlantıyı gönder",
+  "fam.badEmail": "Geçersiz e-posta.",
+  "fam.shareText": "Mochi Spesa'daki alışveriş listemiz: bağlantıyı aç ve Dropbox'ı bağla.",
+  "fam.connectNow": "Ayarlar kaydedildi. Şimdi kendi hesabınla Dropbox'a giriş yap: Mochi paylaşılan klasörü kendisi ekleyecek.",
+  "fam.joined": "Paylaşılan klasör eklendi: {folder}"
 }

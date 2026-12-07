@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Primeiro partilha no Dropbox a pasta {folder} com quem queres adicionar (no site ou na app Dropbox): o link sozinho não dá acesso à lista.",
   "dbx.shareText": "A nossa lista de compras no Mochi Spesa. Primeiro aceita no Dropbox a pasta {folder} que partilhei contigo, depois abre este link:",
   "dbx.connectNow": "Configuração guardada. Agora entra no Dropbox com a tua conta: a pasta {folder} já deve estar partilhada contigo e aceite.",
-  "sync.notShared": "O ficheiro da lista não está no teu Dropbox. Pede que partilhem contigo a pasta {folder}, aceita-a no Dropbox e tenta de novo."
+  "sync.notShared": "O ficheiro da lista não está no teu Dropbox. Pede que partilhem contigo a pasta {folder}, aceita-a no Dropbox e tenta de novo.",
+  "fam.title": "Convidar a família",
+  "fam.hint": "O Mochi partilha no Dropbox a pasta {folder} com esta pessoa e depois envias-lhe o link.",
+  "fam.email": "Email da conta Dropbox dela",
+  "fam.contacts": "Escolher dos contactos",
+  "fam.send": "Convidar",
+  "fam.linkOnly": "Só o link",
+  "fam.working": "A partilhar a pasta no Dropbox…",
+  "fam.scope": "O Dropbox pede mais uma permissão para partilhar: confirma e continuamos daqui.",
+  "fam.noScope": "Esta app Dropbox não tem permissões de partilha. Em App Console › Permissions ativa sharing.read e sharing.write.",
+  "fam.root": "A lista está na pasta principal do Dropbox: move-a para uma pasta (ex. /Spesa) para a poder partilhar.",
+  "fam.fail": "Não foi possível partilhar ({why}).",
+  "fam.done": "Convite enviado para {email}. Agora envia o link do Mochi.",
+  "fam.sendLink": "Enviar o link",
+  "fam.badEmail": "Email inválido.",
+  "fam.shareText": "A nossa lista de compras no Mochi Spesa: abre o link e liga o Dropbox.",
+  "fam.connectNow": "Configuração guardada. Agora entra no Dropbox com a tua conta: o Mochi adiciona sozinho a pasta partilhada.",
+  "fam.joined": "Pasta partilhada adicionada: {folder}"
 }

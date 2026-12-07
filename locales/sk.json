@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Najprv na Dropboxe zdieľaj priečinok {folder} s tým, koho chceš pridať (na webe alebo v aplikácii Dropbox): samotný odkaz k zoznamu prístup nedá.",
   "dbx.shareText": "Náš nákupný zoznam v Mochi Spesa. Najprv na Dropboxe prijmi priečinok {folder}, ktorý som ti zdieľal, a potom otvor tento odkaz:",
   "dbx.connectNow": "Nastavenia uložené. Teraz sa prihlás do Dropboxu svojím účtom: priečinok {folder} už musí byť s tebou zdieľaný a prijatý.",
-  "sync.notShared": "Súbor zoznamu nie je v tvojom Dropboxe. Požiadaj o zdieľanie priečinka {folder}, prijmi ho na Dropboxe a skús znova."
+  "sync.notShared": "Súbor zoznamu nie je v tvojom Dropboxe. Požiadaj o zdieľanie priečinka {folder}, prijmi ho na Dropboxe a skús znova.",
+  "fam.title": "Pozvať rodinu",
+  "fam.hint": "Mochi zdieľa na Dropboxe priečinok {folder} s touto osobou a potom jej pošleš odkaz.",
+  "fam.email": "E-mail jej účtu Dropbox",
+  "fam.contacts": "Vybrať z kontaktov",
+  "fam.send": "Pozvať",
+  "fam.linkOnly": "Len odkaz",
+  "fam.working": "Zdieľam priečinok na Dropboxe…",
+  "fam.scope": "Dropbox potrebuje na zdieľanie ešte jedno povolenie: potvrď ho a pokračujeme odtiaľto.",
+  "fam.noScope": "Táto aplikácia Dropbox nemá povolenia na zdieľanie. V App Console › Permissions zapni sharing.read a sharing.write.",
+  "fam.root": "Zoznam je v koreňovom priečinku Dropboxu: presuň ho do priečinka (napr. /Spesa), aby si ho mohol zdieľať.",
+  "fam.fail": "Zdieľanie zlyhalo ({why}).",
+  "fam.done": "Pozvánka odoslaná na {email}. Teraz pošli odkaz na Mochi.",
+  "fam.sendLink": "Poslať odkaz",
+  "fam.badEmail": "Neplatný e-mail.",
+  "fam.shareText": "Náš nákupný zoznam v Mochi Spesa: otvor odkaz a pripoj Dropbox.",
+  "fam.connectNow": "Nastavenia uložené. Teraz sa prihlás do Dropboxu svojím účtom: Mochi zdieľaný priečinok pridá sám.",
+  "fam.joined": "Zdieľaný priečinok pridaný: {folder}"
 }

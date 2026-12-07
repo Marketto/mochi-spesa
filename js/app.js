@@ -14,7 +14,7 @@ import { OP_CREDIT, addToList, checkHome, checkKapibo, editQty, placeName, rende
 import { initPrices, renderBestHow, renderDb, renderFlyerBest, renderPrefs } from "./ui/prices.js";
 import * as pricedb from "./pricedb.js";
 import * as flyer from "./flyer.js";
-import { fillSettings, normPath, settingsDirty } from "./ui/settings.js";
+import { fillSettings, normPath, resumeInvite, settingsDirty } from "./ui/settings.js";
 import { away, AWAY_KEY, fillCountry, usaPosizione } from "./ui/location.js";
 import { scheduleSync, sync, syncSet } from "./ui/sync.js";
 import { setHooks } from "./ui/core.js";
@@ -315,19 +315,20 @@ export function renderInstall() {
   window.__mlog?.("testi pronti");
   // il link può arrivare da chiunque: si chiede conferma mostrando dove verrebbe salvata la lista
   if (setup) {
-    const cfg = { appKey: String(setup.k || ""), path: normPath(setup.p) }; // appKey vuota se la chiave è già nel sito
+    const cfg = { appKey: String(setup.k || ""), path: normPath(setup.p), ...(typeof setup.f === "string" && /^[\w:-]{1,40}$/.test(setup.f) ? { sf: setup.f } : {}) }; // appKey vuota se la chiave è già nel sito
     const cur = lsGet(DBX_CFG_KEY, null);
     const same = cur && cur.path === cfg.path && (cur.appKey || "") === cfg.appKey;
     if (!same && await confirmDlg(t("dbx.setupConfirm", { path: cfg.path, key: cfg.appKey ? "…" + cfg.appKey.slice(-4) : t("dbx.setupKeyBuilt") }), t("dbx.setupUse"), "cloud-ok")) {
       // arrivato da un link: se il file non c'è nel suo Dropbox non se ne crea uno nuovo (sarebbe una lista vuota a parte)
       lsSet(DBX_CFG_KEY, { ...cfg, fromLink: true });
-      if (!dbx.isConnected() && await confirmDlg(t("dbx.connectNow", { folder: folderOf(cfg.path) }), t("dbx.connect"), "cloud")) {
-        toast(t("dbx.redirecting"), "cloud"); await dbx.startAuth(cfg.appKey || BUILT_KEY); return;
+      // con la cartella condivisa serve anche il permesso di condivisione, per aggiungerla da sola al suo Dropbox
+      if ((cfg.sf || !dbx.isConnected()) && await confirmDlg(t(cfg.sf ? "fam.connectNow" : "dbx.connectNow", { folder: folderOf(cfg.path) }), t("dbx.connect"), "cloud")) {
+        toast(t("dbx.redirecting"), "cloud"); await dbx.startAuth(cfg.appKey || BUILT_KEY, cfg.sf ? dbx.SHARE_SCOPE : ""); return;
       }
       toast(t("dbx.configReceived"), "send-love");
     }
   }
-  try { if (await dbx.handleRedirect()) { toast(t("dbx.connected"), "cloud-ok"); mochi.mood("happy", 2500); mochi.say(frase("connesso")); } }
+  try { if (await dbx.handleRedirect()) { toast(t("dbx.connected"), "cloud-ok"); mochi.mood("happy", 2500); mochi.say(frase("connesso")); resumeInvite().catch(e => toast(e.message, "warn")); } }
   catch (e) { toast(e.message, "warn"); }
 
   window.__mlog?.("Dropbox " + (dbx.isConnected() ? "collegato" : "non collegato"));

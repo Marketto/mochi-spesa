@@ -28,8 +28,18 @@ export async function sync() {
   if (!navigator.onLine) { syncSet("err", "sync.offline"); return; }
   if (syncing) { syncAgain = true; return; }
   syncing = true; syncSet("busy", "sync.busy");
-  const path = dbxCfg().path;
+  let path = dbxCfg().path;
   try {
+    // link della famiglia con cartella condivisa: la si aggiunge al proprio Dropbox (può diventare «Spesa (1)»)
+    const c0 = lsGet(DBX_CFG_KEY, null);
+    if (c0?.sf) {
+      try {
+        const dir = await dbx.mountShared(c0.sf);
+        path = dir.replace(/\/$/, "") + "/" + path.split("/").pop();
+        const { sf, ...rest } = c0; lsSet(DBX_CFG_KEY, { ...rest, path });
+        toast(t("fam.joined", { folder: dir }), "cloud-ok");
+      } catch (e) { window.__mlog?.("mount: " + (e.summary || e.message)); }
+    }
     let done = false;
     // nessuna modifica qui e file uguale all'ultima volta: niente da scaricare
     if (!localChanged && rev && await dbx.currentRev(path) === rev) {

@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Jaga esmalt Dropboxis kausta {folder} sellega, keda tahad lisada (Dropboxi veebis või rakenduses): link üksi nimekirjale ligipääsu ei anna.",
   "dbx.shareText": "Meie ostunimekiri Mochi Spesas. Võta esmalt Dropboxis vastu kaust {folder}, mida sinuga jagasin, ja ava siis see link:",
   "dbx.connectNow": "Seaded salvestatud. Logi nüüd oma kontoga Dropboxi sisse: kaust {folder} peab olema sinuga juba jagatud ja vastu võetud.",
-  "sync.notShared": "Nimekirja faili pole sinu Dropboxis. Palu, et kaust {folder} sinuga jagataks, võta see Dropboxis vastu ja proovi uuesti."
+  "sync.notShared": "Nimekirja faili pole sinu Dropboxis. Palu, et kaust {folder} sinuga jagataks, võta see Dropboxis vastu ja proovi uuesti.",
+  "fam.title": "Kutsu pere",
+  "fam.hint": "Mochi jagab Dropboxis kausta {folder} selle inimesega, siis saadad talle lingi.",
+  "fam.email": "Tema Dropboxi konto e-post",
+  "fam.contacts": "Vali kontaktidest",
+  "fam.send": "Kutsu",
+  "fam.linkOnly": "Ainult link",
+  "fam.working": "Jagan kausta Dropboxis…",
+  "fam.scope": "Dropbox vajab jagamiseks veel ühte luba: kinnita see ja jätkame siit.",
+  "fam.noScope": "Sellel Dropboxi rakendusel pole jagamisõigusi. Lülita App Console › Permissions all sisse sharing.read ja sharing.write.",
+  "fam.root": "Nimekiri on Dropboxi juurkaustas: tõsta see kausta (nt /Spesa), et seda jagada.",
+  "fam.fail": "Jagamine ebaõnnestus ({why}).",
+  "fam.done": "Kutse saadetud aadressile {email}. Nüüd saada Mochi link.",
+  "fam.sendLink": "Saada link",
+  "fam.badEmail": "Vigane e-post.",
+  "fam.shareText": "Meie ostunimekiri Mochi Spesas: ava link ja ühenda Dropbox.",
+  "fam.connectNow": "Seaded salvestatud. Logi nüüd oma kontoga Dropboxi sisse: Mochi lisab jagatud kausta ise.",
+  "fam.joined": "Jagatud kaust lisatud: {folder}"
 }

@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Nejdřív na Dropboxu nasdílej složku {folder} tomu, koho chceš přidat (na webu nebo v aplikaci Dropbox): samotný odkaz k seznamu přístup nedá.",
   "dbx.shareText": "Náš nákupní seznam v Mochi Spesa. Nejdřív na Dropboxu přijmi složku {folder}, kterou jsem ti nasdílel, a pak otevři tento odkaz:",
   "dbx.connectNow": "Nastavení uloženo. Teď se přihlas do Dropboxu svým účtem: složka {folder} už musí být s tebou sdílená a přijatá.",
-  "sync.notShared": "Soubor seznamu není ve tvém Dropboxu. Požádej o sdílení složky {folder}, přijmi ji na Dropboxu a zkus to znovu."
+  "sync.notShared": "Soubor seznamu není ve tvém Dropboxu. Požádej o sdílení složky {folder}, přijmi ji na Dropboxu a zkus to znovu.",
+  "fam.title": "Pozvat rodinu",
+  "fam.hint": "Mochi nasdílí na Dropboxu složku {folder} této osobě a pak jí pošleš odkaz.",
+  "fam.email": "E-mail jejího účtu Dropbox",
+  "fam.contacts": "Vybrat z kontaktů",
+  "fam.send": "Pozvat",
+  "fam.linkOnly": "Jen odkaz",
+  "fam.working": "Sdílím složku na Dropboxu…",
+  "fam.scope": "Dropbox potřebuje ke sdílení ještě jedno oprávnění: potvrď ho a pokračujeme odsud.",
+  "fam.noScope": "Tato aplikace Dropbox nemá oprávnění ke sdílení. V App Console › Permissions zapni sharing.read a sharing.write.",
+  "fam.root": "Seznam je v kořenové složce Dropboxu: přesuň ho do složky (např. /Spesa), abys ho mohl sdílet.",
+  "fam.fail": "Sdílení se nezdařilo ({why}).",
+  "fam.done": "Pozvánka odeslána na {email}. Teď pošli odkaz na Mochi.",
+  "fam.sendLink": "Poslat odkaz",
+  "fam.badEmail": "Neplatný e-mail.",
+  "fam.shareText": "Náš nákupní seznam v Mochi Spesa: otevři odkaz a připoj Dropbox.",
+  "fam.connectNow": "Nastavení uloženo. Teď se přihlas do Dropboxu svým účtem: Mochi sdílenou složku přidá sám.",
+  "fam.joined": "Sdílená složka přidána: {folder}"
 }

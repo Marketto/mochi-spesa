@@ -611,5 +611,22 @@
   "dbx.shareFirst": "L-ewwel aqsam fuq Dropbox il-folder {folder} ma' min trid iżżid (mis-sit jew l-app ta' Dropbox): il-link waħdu ma jagħtix aċċess għal-lista.",
   "dbx.shareText": "Il-lista tax-xiri tagħna fuq Mochi Spesa. L-ewwel aċċetta fuq Dropbox il-folder {folder} li qsamt miegħek, imbagħad iftaħ dan il-link:",
   "dbx.connectNow": "Settings salvati. Issa idħol f'Dropbox bil-kont tiegħek: il-folder {folder} irid ikun diġà maqsum miegħek u aċċettat.",
-  "sync.notShared": "Il-fajl tal-lista mhux fid-Dropbox tiegħek. Itlob li jaqsmu miegħek il-folder {folder}, aċċettah fuq Dropbox u erġa' pprova."
+  "sync.notShared": "Il-fajl tal-lista mhux fid-Dropbox tiegħek. Itlob li jaqsmu miegħek il-folder {folder}, aċċettah fuq Dropbox u erġa' pprova.",
+  "fam.title": "Stieden lill-familja",
+  "fam.hint": "Mochi jaqsam fuq Dropbox il-folder {folder} ma' din il-persuna, imbagħad tibgħatilha l-link.",
+  "fam.email": "Email tal-kont Dropbox tagħha",
+  "fam.contacts": "Agħżel mill-kuntatti",
+  "fam.send": "Stieden",
+  "fam.linkOnly": "Link biss",
+  "fam.working": "Qed naqsam il-folder fuq Dropbox…",
+  "fam.scope": "Dropbox jitlob permess ieħor biex taqsam: ikkonfermah u nkomplu minn hawn.",
+  "fam.noScope": "Din l-app ta' Dropbox m'għandhiex permessi ta' qsim. F'App Console › Permissions ixgħel sharing.read u sharing.write.",
+  "fam.root": "Il-lista qiegħda fil-folder prinċipali ta' Dropbox: ressaqha f'folder (eż. /Spesa) biex tkun tista' taqsamha.",
+  "fam.fail": "Il-qsim ma rnexxiex ({why}).",
+  "fam.done": "Stedina mibgħuta lil {email}. Issa ibgħat il-link ta' Mochi.",
+  "fam.sendLink": "Ibgħat il-link",
+  "fam.badEmail": "Email mhux validu.",
+  "fam.shareText": "Il-lista tax-xiri tagħna fuq Mochi Spesa: iftaħ il-link u qabbad Dropbox.",
+  "fam.connectNow": "Settings salvati. Issa idħol f'Dropbox bil-kont tiegħek: Mochi jżid waħdu l-folder maqsum.",
+  "fam.joined": "Folder maqsum miżjud: {folder}"
 }

@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Së pari ndaje në Dropbox dosjen {folder} me atë që do të shtosh (në faqen ose aplikacionin Dropbox): vetëm lidhja nuk jep qasje në listë.",
   "dbx.shareText": "Lista jonë e pazarit në Mochi Spesa. Së pari prano në Dropbox dosjen {folder} që ndava me ty, pastaj hap këtë lidhje:",
   "dbx.connectNow": "Cilësimet u ruajtën. Tani hyr në Dropbox me llogarinë tënde: dosja {folder} duhet të jetë ndarë me ty dhe e pranuar.",
-  "sync.notShared": "Skedari i listës nuk është në Dropbox-in tënd. Kërko që të ndajnë me ty dosjen {folder}, pranoje në Dropbox dhe provo përsëri."
+  "sync.notShared": "Skedari i listës nuk është në Dropbox-in tënd. Kërko që të ndajnë me ty dosjen {folder}, pranoje në Dropbox dhe provo përsëri.",
+  "fam.title": "Fto familjen",
+  "fam.hint": "Mochi ndan në Dropbox dosjen {folder} me këtë person, pastaj i dërgon lidhjen.",
+  "fam.email": "Email-i i llogarisë së tij Dropbox",
+  "fam.contacts": "Zgjidh nga kontaktet",
+  "fam.send": "Fto",
+  "fam.linkOnly": "Vetëm lidhja",
+  "fam.working": "Po ndaj dosjen në Dropbox…",
+  "fam.scope": "Dropbox kërkon edhe një leje për ndarjen: konfirmoje dhe vazhdojmë nga këtu.",
+  "fam.noScope": "Ky aplikacion Dropbox nuk ka leje ndarjeje. Te App Console › Permissions aktivizo sharing.read dhe sharing.write.",
+  "fam.root": "Lista është në dosjen kryesore të Dropbox: zhvendose në një dosje (p.sh. /Spesa) që ta ndash.",
+  "fam.fail": "Ndarja dështoi ({why}).",
+  "fam.done": "Ftesa u dërgua te {email}. Tani dërgo lidhjen e Mochi.",
+  "fam.sendLink": "Dërgo lidhjen",
+  "fam.badEmail": "Email i pavlefshëm.",
+  "fam.shareText": "Lista jonë e pazarit në Mochi Spesa: hap lidhjen dhe lidh Dropbox.",
+  "fam.connectNow": "Cilësimet u ruajtën. Tani hyr në Dropbox me llogarinë tënde: Mochi do ta shtojë vetë dosjen e ndarë.",
+  "fam.joined": "Dosja e ndarë u shtua: {folder}"
 }

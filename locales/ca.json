@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Primer comparteix a Dropbox la carpeta {folder} amb qui vulguis afegir (des del web o l'app de Dropbox): l'enllaç sol no dona accés a la llista.",
   "dbx.shareText": "La nostra llista de la compra a Mochi Spesa. Primer accepta a Dropbox la carpeta {folder} que t'he compartit i després obre aquest enllaç:",
   "dbx.connectNow": "Configuració desada. Ara entra a Dropbox amb el teu compte: la carpeta {folder} ja ha d'estar compartida amb tu i acceptada.",
-  "sync.notShared": "El fitxer de la llista no és al teu Dropbox. Demana que comparteixin amb tu la carpeta {folder}, accepta-la a Dropbox i torna-ho a provar."
+  "sync.notShared": "El fitxer de la llista no és al teu Dropbox. Demana que comparteixin amb tu la carpeta {folder}, accepta-la a Dropbox i torna-ho a provar.",
+  "fam.title": "Convida la família",
+  "fam.hint": "Mochi comparteix a Dropbox la carpeta {folder} amb aquesta persona i després li envies l'enllaç.",
+  "fam.email": "Correu del seu compte de Dropbox",
+  "fam.contacts": "Tria dels contactes",
+  "fam.send": "Convida",
+  "fam.linkOnly": "Només l'enllaç",
+  "fam.working": "Compartint la carpeta a Dropbox…",
+  "fam.scope": "Dropbox demana un permís més per compartir: confirma'l i continuem des d'aquí.",
+  "fam.noScope": "Aquesta app de Dropbox no té permisos per compartir. A App Console › Permissions activa sharing.read i sharing.write.",
+  "fam.root": "La llista és a la carpeta principal de Dropbox: mou-la a una carpeta (p. ex. /Spesa) per poder-la compartir.",
+  "fam.fail": "No s'ha pogut compartir ({why}).",
+  "fam.done": "Invitació enviada a {email}. Ara envia l'enllaç de Mochi.",
+  "fam.sendLink": "Envia l'enllaç",
+  "fam.badEmail": "Correu no vàlid.",
+  "fam.shareText": "La nostra llista de la compra a Mochi Spesa: obre l'enllaç i connecta Dropbox.",
+  "fam.connectNow": "Configuració desada. Ara entra a Dropbox amb el teu compte: Mochi afegirà sol la carpeta compartida.",
+  "fam.joined": "Carpeta compartida afegida: {folder}"
 }

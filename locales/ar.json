@@ -611,5 +611,22 @@
   "dbx.shareFirst": "شارك أولًا على Dropbox المجلد {folder} مع من تريد إضافته (من موقع Dropbox أو تطبيقه): الرابط وحده لا يتيح الوصول إلى القائمة.",
   "dbx.shareText": "قائمة مشترياتنا على Mochi Spesa. اقبل أولًا على Dropbox المجلد {folder} الذي شاركته معك، ثم افتح هذا الرابط:",
   "dbx.connectNow": "تم حفظ الإعدادات. سجّل الآن الدخول إلى Dropbox بحسابك: يجب أن يكون المجلد {folder} قد شُورك معك وقبلته.",
-  "sync.notShared": "ملف القائمة غير موجود في Dropbox الخاص بك. اطلب مشاركة المجلد {folder} معك، واقبله على Dropbox ثم حاول مجددًا."
+  "sync.notShared": "ملف القائمة غير موجود في Dropbox الخاص بك. اطلب مشاركة المجلد {folder} معك، واقبله على Dropbox ثم حاول مجددًا.",
+  "fam.title": "ادعُ العائلة",
+  "fam.hint": "يشارك Mochi على Dropbox المجلد {folder} مع هذا الشخص، ثم ترسل له الرابط.",
+  "fam.email": "البريد الإلكتروني لحسابه على Dropbox",
+  "fam.contacts": "اختر من جهات الاتصال",
+  "fam.send": "ادعُ",
+  "fam.linkOnly": "الرابط فقط",
+  "fam.working": "جارٍ مشاركة المجلد على Dropbox…",
+  "fam.scope": "يطلب Dropbox إذنًا إضافيًا للمشاركة: أكّده وسنكمل من هنا.",
+  "fam.noScope": "تطبيق Dropbox هذا لا يملك أذونات المشاركة. فعّل sharing.read وsharing.write في App Console › Permissions.",
+  "fam.root": "القائمة في المجلد الرئيسي لـ Dropbox: انقلها إلى مجلد (مثل /Spesa) لتتمكن من مشاركتها.",
+  "fam.fail": "تعذّرت المشاركة ({why}).",
+  "fam.done": "أُرسلت الدعوة إلى {email}. أرسل الآن رابط Mochi.",
+  "fam.sendLink": "أرسل الرابط",
+  "fam.badEmail": "بريد إلكتروني غير صالح.",
+  "fam.shareText": "قائمة مشترياتنا على Mochi Spesa: افتح الرابط واربط Dropbox.",
+  "fam.connectNow": "تم حفظ الإعدادات. سجّل الآن الدخول إلى Dropbox بحسابك: سيضيف Mochi المجلد المشترك تلقائيًا.",
+  "fam.joined": "أُضيف المجلد المشترك: {folder}"
 }

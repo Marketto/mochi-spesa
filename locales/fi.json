@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Jaa ensin Dropboxissa kansio {folder} sille, jonka haluat lisätä (Dropboxin sivustolla tai sovelluksessa): pelkkä linkki ei anna pääsyä listaan.",
   "dbx.shareText": "Ostoslistamme Mochi Spesassa. Hyväksy ensin Dropboxissa kansio {folder}, jonka jaoin sinulle, ja avaa sitten tämä linkki:",
   "dbx.connectNow": "Asetukset tallennettu. Kirjaudu nyt Dropboxiin omalla tililläsi: kansion {folder} täytyy olla jo jaettu sinulle ja hyväksytty.",
-  "sync.notShared": "Listan tiedosto ei ole Dropboxissasi. Pyydä jakamaan kansio {folder} sinulle, hyväksy se Dropboxissa ja yritä uudelleen."
+  "sync.notShared": "Listan tiedosto ei ole Dropboxissasi. Pyydä jakamaan kansio {folder} sinulle, hyväksy se Dropboxissa ja yritä uudelleen.",
+  "fam.title": "Kutsu perhe",
+  "fam.hint": "Mochi jakaa Dropboxissa kansion {folder} tälle henkilölle, sitten lähetät linkin.",
+  "fam.email": "Hänen Dropbox-tilinsä sähköposti",
+  "fam.contacts": "Valitse yhteystiedoista",
+  "fam.send": "Kutsu",
+  "fam.linkOnly": "Pelkkä linkki",
+  "fam.working": "Jaetaan kansiota Dropboxissa…",
+  "fam.scope": "Dropbox tarvitsee jakamiseen yhden luvan lisää: vahvista se, niin jatketaan tästä.",
+  "fam.noScope": "Tällä Dropbox-sovelluksella ei ole jako-oikeuksia. Ota App Console › Permissions -kohdassa käyttöön sharing.read ja sharing.write.",
+  "fam.root": "Lista on Dropboxin juurikansiossa: siirrä se kansioon (esim. /Spesa), jotta voit jakaa sen.",
+  "fam.fail": "Jakaminen epäonnistui ({why}).",
+  "fam.done": "Kutsu lähetetty osoitteeseen {email}. Lähetä nyt Mochin linkki.",
+  "fam.sendLink": "Lähetä linkki",
+  "fam.badEmail": "Virheellinen sähköposti.",
+  "fam.shareText": "Ostoslistamme Mochi Spesassa: avaa linkki ja yhdistä Dropbox.",
+  "fam.connectNow": "Asetukset tallennettu. Kirjaudu nyt Dropboxiin omalla tililläsi: Mochi lisää jaetun kansion itse.",
+  "fam.joined": "Jaettu kansio lisätty: {folder}"
 }

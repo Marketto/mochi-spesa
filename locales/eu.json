@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Lehenik partekatu Dropboxen {folder} karpeta gehitu nahi duzunarekin (Dropboxen webgunean edo aplikazioan): estekak berak ez du zerrendarako sarbiderik ematen.",
   "dbx.shareText": "Gure erosketa-zerrenda Mochi Spesan. Lehenik onartu Dropboxen partekatu dizudan {folder} karpeta, eta gero ireki esteka hau:",
   "dbx.connectNow": "Ezarpenak gordeta. Orain hasi saioa Dropboxen zure kontuarekin: {folder} karpetak zurekin partekatuta eta onartuta egon behar du.",
-  "sync.notShared": "Zerrendaren fitxategia ez dago zure Dropboxen. Eskatu {folder} karpeta zurekin partekatzeko, onartu Dropboxen eta saiatu berriro."
+  "sync.notShared": "Zerrendaren fitxategia ez dago zure Dropboxen. Eskatu {folder} karpeta zurekin partekatzeko, onartu Dropboxen eta saiatu berriro.",
+  "fam.title": "Gonbidatu familia",
+  "fam.hint": "Mochik Dropboxen {folder} karpeta partekatuko du pertsona honekin, eta gero esteka bidaliko diozu.",
+  "fam.email": "Bere Dropbox kontuaren posta",
+  "fam.contacts": "Aukeratu kontaktuetatik",
+  "fam.send": "Gonbidatu",
+  "fam.linkOnly": "Esteka soilik",
+  "fam.working": "Karpeta Dropboxen partekatzen…",
+  "fam.scope": "Dropboxek baimen bat gehiago behar du partekatzeko: berretsi eta hemendik jarraituko dugu.",
+  "fam.noScope": "Dropbox aplikazio honek ez du partekatzeko baimenik. App Console › Permissions atalean aktibatu sharing.read eta sharing.write.",
+  "fam.root": "Zerrenda Dropboxen karpeta nagusian dago: eraman karpeta batera (adib. /Spesa) partekatu ahal izateko.",
+  "fam.fail": "Ezin izan da partekatu ({why}).",
+  "fam.done": "Gonbidapena bidali da {email} helbidera. Orain bidali Mochiren esteka.",
+  "fam.sendLink": "Bidali esteka",
+  "fam.badEmail": "Posta baliogabea.",
+  "fam.shareText": "Gure erosketa-zerrenda Mochi Spesan: ireki esteka eta konektatu Dropbox.",
+  "fam.connectNow": "Ezarpenak gordeta. Orain hasi saioa Dropboxen zure kontuarekin: Mochik berak gehituko du partekatutako karpeta.",
+  "fam.joined": "Partekatutako karpeta gehituta: {folder}"
 }

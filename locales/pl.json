@@ -611,5 +611,22 @@
   "dbx.shareFirst": "Najpierw udostępnij na Dropboxie folder {folder} osobie, którą chcesz dodać (na stronie lub w aplikacji Dropbox): sam link nie daje dostępu do listy.",
   "dbx.shareText": "Nasza lista zakupów w Mochi Spesa. Najpierw zaakceptuj na Dropboxie folder {folder}, który ci udostępniłem, a potem otwórz ten link:",
   "dbx.connectNow": "Ustawienia zapisane. Teraz zaloguj się do Dropboxa na swoje konto: folder {folder} musi już być ci udostępniony i zaakceptowany.",
-  "sync.notShared": "Pliku listy nie ma na twoim Dropboxie. Poproś o udostępnienie folderu {folder}, zaakceptuj go na Dropboxie i spróbuj ponownie."
+  "sync.notShared": "Pliku listy nie ma na twoim Dropboxie. Poproś o udostępnienie folderu {folder}, zaakceptuj go na Dropboxie i spróbuj ponownie.",
+  "fam.title": "Zaproś rodzinę",
+  "fam.hint": "Mochi udostępni na Dropboxie folder {folder} tej osobie, a potem wyślesz jej link.",
+  "fam.email": "E-mail jej konta Dropbox",
+  "fam.contacts": "Wybierz z kontaktów",
+  "fam.send": "Zaproś",
+  "fam.linkOnly": "Tylko link",
+  "fam.working": "Udostępniam folder na Dropboxie…",
+  "fam.scope": "Dropbox prosi o dodatkowe uprawnienie do udostępniania: potwierdź, a wrócimy tutaj.",
+  "fam.noScope": "Ta aplikacja Dropbox nie ma uprawnień do udostępniania. W App Console › Permissions włącz sharing.read i sharing.write.",
+  "fam.root": "Lista jest w głównym folderze Dropboxa: przenieś ją do folderu (np. /Spesa), aby ją udostępnić.",
+  "fam.fail": "Udostępnianie nie powiodło się ({why}).",
+  "fam.done": "Zaproszenie wysłane do {email}. Teraz wyślij link do Mochi.",
+  "fam.sendLink": "Wyślij link",
+  "fam.badEmail": "Nieprawidłowy e-mail.",
+  "fam.shareText": "Nasza lista zakupów w Mochi Spesa: otwórz link i połącz Dropbox.",
+  "fam.connectNow": "Ustawienia zapisane. Teraz zaloguj się do Dropboxa na swoje konto: Mochi sam doda udostępniony folder.",
+  "fam.joined": "Dodano udostępniony folder: {folder}"
 }

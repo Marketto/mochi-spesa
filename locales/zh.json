@@ -611,5 +611,22 @@
   "dbx.shareFirst": "请先在 Dropbox 上把文件夹 {folder} 共享给要添加的人（在 Dropbox 网站或应用中）：只有链接无法访问清单。",
   "dbx.shareText": "我们在 Mochi Spesa 上的购物清单。请先在 Dropbox 接受我共享给你的文件夹 {folder}，然后打开这个链接：",
   "dbx.connectNow": "设置已保存。现在用你自己的账户登录 Dropbox：文件夹 {folder} 必须已共享给你并已接受。",
-  "sync.notShared": "你的 Dropbox 中没有清单文件。请对方把文件夹 {folder} 共享给你，在 Dropbox 中接受后重试。"
+  "sync.notShared": "你的 Dropbox 中没有清单文件。请对方把文件夹 {folder} 共享给你，在 Dropbox 中接受后重试。",
+  "fam.title": "邀请家人",
+  "fam.hint": "Mochi 会在 Dropbox 上把文件夹 {folder} 共享给此人，然后你发送链接。",
+  "fam.email": "对方 Dropbox 账户的邮箱",
+  "fam.contacts": "从联系人中选择",
+  "fam.send": "邀请",
+  "fam.linkOnly": "仅链接",
+  "fam.working": "正在 Dropbox 上共享文件夹…",
+  "fam.scope": "Dropbox 需要额外的共享权限：确认后会从这里继续。",
+  "fam.noScope": "此 Dropbox 应用没有共享权限。请在 App Console › Permissions 中启用 sharing.read 和 sharing.write。",
+  "fam.root": "清单在 Dropbox 根目录：请移到一个文件夹（如 /Spesa）后再共享。",
+  "fam.fail": "共享失败（{why}）。",
+  "fam.done": "已向 {email} 发送邀请。现在发送 Mochi 链接。",
+  "fam.sendLink": "发送链接",
+  "fam.badEmail": "邮箱无效。",
+  "fam.shareText": "我们在 Mochi Spesa 上的购物清单：打开链接并连接 Dropbox。",
+  "fam.connectNow": "设置已保存。现在用你自己的账户登录 Dropbox：Mochi 会自动添加共享文件夹。",
+  "fam.joined": "已添加共享文件夹：{folder}"
 }
