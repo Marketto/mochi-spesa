@@ -13,7 +13,14 @@ export const CATS = [
   ["pantry", "cat-pantry", /pasta|spaghett|penne|\briso\b|farin|zucchero|\bsale\b|\bolio\b|aceto|passata|pelati|legum|ceci|fagiol|lenticch|cereali|marmellat|nutella|miele|sugo|brodo|lievito|spezie|\bpepe\b|\brice\b|flour|sugar|\bsalt\b|\boil\b|vinegar|beans|lentil|cereal|\bjam\b|honey|sauce|stock|yeast|spice/i],
 ];
 export const OTHER = ["other", "cat-other"];
-export const catOf = n => (CATS.find(c => c[2].test(n)) || OTHER)[0];
+// Categorie scelte a mano dall'utente: valgono per le prossime aggiunte dello stesso prodotto.
+const MEM_KEY = "mochi.catmem";
+const norm = n => String(n || "").toLowerCase().replace(/\s+/g, " ").trim();
+function mem() { try { return JSON.parse(globalThis.localStorage?.getItem(MEM_KEY)) || {}; } catch { return {}; } }
+export function rememberCat(nome, cat) {
+  try { const m = mem(); m[norm(nome)] = cat; globalThis.localStorage?.setItem(MEM_KEY, JSON.stringify(m)); } catch { /* storage non disponibile */ }
+}
+export const catOf = n => mem()[norm(n)] || (CATS.find(c => c[2].test(n)) || OTHER)[0];
 export const iconOf = id => (CATS.find(c => c[0] === id) || OTHER)[1];
 export const ORDER = [...CATS.map(c => c[0]), OTHER[0]];
 

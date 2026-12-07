@@ -1,6 +1,6 @@
 // Dispensa: luoghi, «metti via la spesa», Kapibo e scheda dispensa.
 import { frase } from "../mascot.js";
-import { catOf, catId, iconOf, ORDER, parseAdd } from "../categories.js";
+import { catOf, catId, iconOf, ORDER, parseAdd, rememberCat } from "../categories.js";
 import { live, uid } from "../store.js";
 import { t, locale } from "../i18n.js";
 import * as geo from "../geo.js";
@@ -67,16 +67,19 @@ export async function takenFromStore(it) {
   }
 }
 
-/** Tasto quantità sulla voce della lista. */
+/** Matita / quantità sulla voce della lista: nome, quantità e categoria. */
 export async function editQty(id) {
   const it = state.items[id]; if (!it) return;
+  const cur = catId(it.cat);
   const r = await sheet({
-    title: t("list.qtyTitle", { name: it.nome }), icon: "edit",
-    body: `<label for="sq">${esc(t("list.qty"))}</label>
+    title: t("pantry.edit", { name: it.nome }), icon: "edit",
+    body: `<label for="sn">${esc(t("pantry.name"))}</label><input id="sn" name="nome" value="${esc(it.nome)}" maxlength="120">
+      <label for="sq">${esc(t("list.qty"))}</label>
       <div class="stepper"><button class="btn ghost round" type="button" data-step="-1" aria-label="${esc(t("list.less"))}">${ic("minus")}</button>
       <input id="sq" name="qta" value="${esc(it.qta || "")}" placeholder="1" inputmode="text" maxlength="30">
       <button class="btn ghost round" type="button" data-step="1" aria-label="${esc(t("list.more"))}">${ic("add")}</button></div>
-      <div class="chips quick">${["1", "2", "3", "6", "500 g", "1 kg", "1 l"].map(q => `<button class="chip-btn" type="button" data-set="${q}">${q}</button>`).join("")}</div>`,
+      <div class="chips quick">${["1", "2", "3", "6", "500 g", "1 kg", "1 l"].map(q => `<button class="chip-btn" type="button" data-set="${q}">${q}</button>`).join("")}</div>
+      <label for="sc">${esc(t("pantry.category"))}</label><select id="sc" name="cat">${ORDER.map(c => `<option value="${c}"${cur === c ? " selected" : ""}>${esc(t("cat." + c))}</option>`).join("")}</select>`,
     buttons: [{ value: "ok", label: t("common.save"), icon: "save", primary: true }, { value: "", label: t("common.cancel"), icon: "close" }],
     onOpen: d => {
       d.querySelectorAll("[data-step]").forEach(b => b.onclick = () => { const i = d.querySelector("#sq"); i.value = pantry.stepQty(i.value, +b.dataset.step); });
@@ -85,7 +88,10 @@ export async function editQty(id) {
   });
   if (r.value !== "ok") return;
   const qta = String(r.form.get("qta") || "").trim();
-  mutate((s, now) => { s.items[id] = { ...s.items[id], qta, updatedAt: now }; });
+  const nome = String(r.form.get("nome") || "").trim() || it.nome;
+  const cat = catId(r.form.get("cat"));
+  if (cat !== cur) rememberCat(nome, cat);
+  mutate((s, now) => { s.items[id] = { ...s.items[id], nome, qta, cat, updatedAt: now }; });
   document.querySelector(`[data-fk="q${CSS.escape(id)}"]`)?.focus();
 }
 
