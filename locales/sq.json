@@ -122,10 +122,10 @@
   "dbx.connect": "Lidh Dropbox",
   "dbx.reconnect": "Rilidh Dropbox",
   "dbx.disconnect": "Shkëput",
-  "dbx.share": "Kopjo lidhjen për familjen",
+  "dbx.share": "Dërgoji lidhjen familjes",
   "dbx.needKey": "Fut së pari çelësin e aplikacionit Dropbox.",
   "dbx.redirecting": "Po të çoj te Dropbox për autorizim…",
-  "dbx.copied": "Lidhja u kopjua! Dërgoja familjes: kur ta hapin gjithçka do të jetë gati, mjafton të prekin «Lidh Dropbox».",
+  "dbx.copied": "Lidhja u kopjua! Dërgoja familjes bashkë me dosjen e ndarë në Dropbox.",
   "dbx.copiedShort": "Lidhja u kopjua",
   "dbx.copyThis": "Kopjo këtë lidhje:",
   "dbx.disconnectConfirm": "Të shkëputet Dropbox nga ky telefon? Lista mbetet e ruajtur këtu.",
@@ -607,5 +607,9 @@
   "new.backup": "Eksporto dhe importo listën në një skedar.",
   "new.updates": "Nëse aplikacioni mbetet i hapur, Mochi të njofton kur ka version të ri.",
   "new.currency": "Çmimet e ruajtura në shtëpi mbeten në monedhën tënde; larg shtëpisë kërkimet përdorin atë vendase.",
-  "legal.p19": "Për pyetje ose sinjalizime hap një issue në GitHub: github.com/Marketto/mochi-spesa/issues. Issue-t janë publike: mos shkruaj të dhëna personale."
+  "legal.p19": "Për pyetje ose sinjalizime hap një issue në GitHub: github.com/Marketto/mochi-spesa/issues. Issue-t janë publike: mos shkruaj të dhëna personale.",
+  "dbx.shareFirst": "Së pari ndaje në Dropbox dosjen {folder} me atë që do të shtosh (në faqen ose aplikacionin Dropbox): vetëm lidhja nuk jep qasje në listë.",
+  "dbx.shareText": "Lista jonë e pazarit në Mochi Spesa. Së pari prano në Dropbox dosjen {folder} që ndava me ty, pastaj hap këtë lidhje:",
+  "dbx.connectNow": "Cilësimet u ruajtën. Tani hyr në Dropbox me llogarinë tënde: dosja {folder} duhet të jetë ndarë me ty dhe e pranuar.",
+  "sync.notShared": "Skedari i listës nuk është në Dropbox-in tënd. Kërko që të ndajnë me ty dosjen {folder}, pranoje në Dropbox dhe provo përsëri."
 }

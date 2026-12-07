@@ -122,10 +122,10 @@
   "dbx.connect": "Dropbox csatlakoztatása",
   "dbx.reconnect": "Dropbox újracsatlakoztatása",
   "dbx.disconnect": "Leválasztás",
-  "dbx.share": "Link másolása a családnak",
+  "dbx.share": "Link küldése a családnak",
   "dbx.needKey": "Először add meg a Dropbox alkalmazáskulcsot.",
   "dbx.redirecting": "Átirányítás a Dropboxra engedélyezéshez…",
-  "dbx.copied": "Link másolva! Küldd el a családnak: megnyitáskor minden kész, csak a „Dropbox csatlakoztatása” gombra kell koppintani.",
+  "dbx.copied": "Link másolva! Küldd el a családnak a Dropboxon megosztott mappával együtt.",
   "dbx.copiedShort": "Link másolva",
   "dbx.copyThis": "Másold ki ezt a linket:",
   "dbx.disconnectConfirm": "Leválasztod a Dropboxot erről a telefonról? A lista itt mentve marad.",
@@ -607,5 +607,9 @@
   "new.backup": "Lista exportálása és importálása fájlba.",
   "new.updates": "Ha nyitva marad az app, Mochi szól, ha új verzió van.",
   "new.currency": "Az otthon mentett árak a saját pénznemedben maradnak; úton a keresések a helyit használják.",
-  "legal.p19": "Kérdésekhez vagy bejelentésekhez nyiss issue-t a GitHubon: github.com/Marketto/mochi-spesa/issues. Az issue-k nyilvánosak: ne írj személyes adatot."
+  "legal.p19": "Kérdésekhez vagy bejelentésekhez nyiss issue-t a GitHubon: github.com/Marketto/mochi-spesa/issues. Az issue-k nyilvánosak: ne írj személyes adatot.",
+  "dbx.shareFirst": "Előbb oszd meg a Dropboxon a(z) {folder} mappát azzal, akit hozzá akarsz adni (a Dropbox webhelyén vagy appjában): a link önmagában nem ad hozzáférést a listához.",
+  "dbx.shareText": "A bevásárlólistánk a Mochi Spesában. Előbb fogadd el a Dropboxon a(z) {folder} mappát, amit megosztottam veled, aztán nyisd meg ezt a linket:",
+  "dbx.connectNow": "Beállítások mentve. Most jelentkezz be a Dropboxba a saját fiókoddal: a(z) {folder} mappának már megosztva és elfogadva kell lennie.",
+  "sync.notShared": "A lista fájlja nincs a Dropboxodban. Kérd meg, hogy osszák meg veled a(z) {folder} mappát, fogadd el a Dropboxon, és próbáld újra."
 }

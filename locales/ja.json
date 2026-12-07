@@ -122,10 +122,10 @@
   "dbx.connect": "Dropbox に接続",
   "dbx.reconnect": "Dropbox に再接続",
   "dbx.disconnect": "接続を解除",
-  "dbx.share": "家族用リンクをコピー",
+  "dbx.share": "家族にリンクを送る",
   "dbx.needKey": "先に Dropbox のアプリキーを入力してね。",
   "dbx.redirecting": "認証のため Dropbox に移動します…",
-  "dbx.copied": "リンクをコピーしました！家族に送ってね。開くと準備完了で、「Dropbox に接続」をタップするだけです。",
+  "dbx.copied": "リンクをコピーしました！Dropbox で共有したフォルダーと一緒に家族へ送ってください。",
   "dbx.copiedShort": "リンクをコピーしました",
   "dbx.copyThis": "このリンクをコピーしてね：",
   "dbx.disconnectConfirm": "この端末の Dropbox 接続を解除しますか？リストはこの端末に残ります。",
@@ -607,5 +607,9 @@
   "new.backup": "リストをファイルで書き出し・読み込み。",
   "new.updates": "アプリを開いたままでも、新しいバージョンが出るとモチが知らせます。",
   "new.currency": "自宅で保存した価格はあなたの通貨のまま。外出先の検索は現地の通貨を使います。",
-  "legal.p19": "質問や報告は GitHub の issue へ：github.com/Marketto/mochi-spesa/issues。issue は公開されるので個人情報は書かないでください。"
+  "legal.p19": "質問や報告は GitHub の issue へ：github.com/Marketto/mochi-spesa/issues。issue は公開されるので個人情報は書かないでください。",
+  "dbx.shareFirst": "まず Dropbox でフォルダー {folder} を追加したい人と共有してください（Dropbox のサイトかアプリで）。リンクだけではリストにアクセスできません。",
+  "dbx.shareText": "Mochi Spesa の買い物リストです。まず Dropbox で共有したフォルダー {folder} を承認してから、このリンクを開いてね：",
+  "dbx.connectNow": "設定を保存しました。次にご自分のアカウントで Dropbox にログインしてください。フォルダー {folder} が共有され、承認済みである必要があります。",
+  "sync.notShared": "リストのファイルがあなたの Dropbox にありません。フォルダー {folder} を共有してもらい、Dropbox で承認してからもう一度お試しください。"
 }

@@ -122,10 +122,10 @@
   "dbx.connect": "Připojit Dropbox",
   "dbx.reconnect": "Znovu připojit Dropbox",
   "dbx.disconnect": "Odpojit",
-  "dbx.share": "Kopírovat odkaz pro rodinu",
+  "dbx.share": "Poslat odkaz rodině",
   "dbx.needKey": "Nejdřív zadej klíč aplikace Dropbox.",
   "dbx.redirecting": "Přesměrovávám na Dropbox k autorizaci…",
-  "dbx.copied": "Odkaz zkopírován! Pošli ho rodině: po otevření bude vše připravené, stačí klepnout na „Připojit Dropbox“.",
+  "dbx.copied": "Odkaz zkopírován! Pošli ho rodině spolu se složkou sdílenou na Dropboxu.",
   "dbx.copiedShort": "Odkaz zkopírován",
   "dbx.copyThis": "Zkopíruj tento odkaz:",
   "dbx.disconnectConfirm": "Odpojit Dropbox v tomto telefonu? Seznam zůstane uložený tady.",
@@ -607,5 +607,9 @@
   "new.backup": "Export a import seznamu do souboru.",
   "new.updates": "Když necháš aplikaci otevřenou, Mochi dá vědět o nové verzi.",
   "new.currency": "Ceny uložené doma zůstávají v tvé měně; mimo domov vyhledávání používá místní.",
-  "legal.p19": "Dotazy nebo hlášení: založ issue na GitHubu: github.com/Marketto/mochi-spesa/issues. Issues jsou veřejné: nepiš osobní údaje."
+  "legal.p19": "Dotazy nebo hlášení: založ issue na GitHubu: github.com/Marketto/mochi-spesa/issues. Issues jsou veřejné: nepiš osobní údaje.",
+  "dbx.shareFirst": "Nejdřív na Dropboxu nasdílej složku {folder} tomu, koho chceš přidat (na webu nebo v aplikaci Dropbox): samotný odkaz k seznamu přístup nedá.",
+  "dbx.shareText": "Náš nákupní seznam v Mochi Spesa. Nejdřív na Dropboxu přijmi složku {folder}, kterou jsem ti nasdílel, a pak otevři tento odkaz:",
+  "dbx.connectNow": "Nastavení uloženo. Teď se přihlas do Dropboxu svým účtem: složka {folder} už musí být s tebou sdílená a přijatá.",
+  "sync.notShared": "Soubor seznamu není ve tvém Dropboxu. Požádej o sdílení složky {folder}, přijmi ji na Dropboxu a zkus to znovu."
 }

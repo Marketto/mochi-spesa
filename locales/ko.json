@@ -122,10 +122,10 @@
   "dbx.connect": "Dropbox 연결",
   "dbx.reconnect": "Dropbox 다시 연결",
   "dbx.disconnect": "연결 해제",
-  "dbx.share": "가족용 링크 복사",
+  "dbx.share": "가족에게 링크 보내기",
   "dbx.needKey": "먼저 Dropbox 앱 키를 입력하세요.",
   "dbx.redirecting": "승인을 위해 Dropbox로 이동해요…",
-  "dbx.copied": "링크를 복사했어요! 가족에게 보내 주세요. 열면 모든 준비가 끝나 있고, “Dropbox 연결”만 누르면 돼요.",
+  "dbx.copied": "링크를 복사했어요! Dropbox에서 공유한 폴더와 함께 가족에게 보내세요.",
   "dbx.copiedShort": "링크를 복사했어요",
   "dbx.copyThis": "이 링크를 복사하세요:",
   "dbx.disconnectConfirm": "이 휴대폰에서 Dropbox 연결을 해제할까요? 목록은 여기에 그대로 남아요.",
@@ -607,5 +607,9 @@
   "new.backup": "목록을 파일로 내보내고 가져오기.",
   "new.updates": "앱을 열어 두어도 새 버전이 나오면 모찌가 알려 줘요.",
   "new.currency": "집에서 저장한 가격은 당신의 통화로, 외출 중 검색은 현지 통화를 사용해요.",
-  "legal.p19": "질문이나 신고는 GitHub issue로: github.com/Marketto/mochi-spesa/issues. issue는 공개되므로 개인정보를 쓰지 마세요."
+  "legal.p19": "질문이나 신고는 GitHub issue로: github.com/Marketto/mochi-spesa/issues. issue는 공개되므로 개인정보를 쓰지 마세요.",
+  "dbx.shareFirst": "먼저 Dropbox에서 {folder} 폴더를 추가할 사람과 공유하세요(Dropbox 웹사이트나 앱에서). 링크만으로는 목록에 접근할 수 없어요.",
+  "dbx.shareText": "Mochi Spesa의 우리 장보기 목록이에요. 먼저 Dropbox에서 내가 공유한 {folder} 폴더를 수락한 뒤 이 링크를 여세요:",
+  "dbx.connectNow": "설정을 저장했어요. 이제 본인 계정으로 Dropbox에 로그인하세요. {folder} 폴더가 이미 공유되어 수락된 상태여야 해요.",
+  "sync.notShared": "목록 파일이 Dropbox에 없어요. {folder} 폴더를 공유해 달라고 요청하고 Dropbox에서 수락한 뒤 다시 시도하세요."
 }

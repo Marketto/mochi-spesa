@@ -122,10 +122,10 @@
   "dbx.connect": "Konektatu Dropbox",
   "dbx.reconnect": "Konektatu berriro Dropbox",
   "dbx.disconnect": "Deskonektatu",
-  "dbx.share": "Kopiatu esteka familiarentzat",
+  "dbx.share": "Bidali esteka familiari",
   "dbx.needKey": "Lehenik sartu Dropbox aplikazioaren gakoa.",
   "dbx.redirecting": "Dropboxera eramaten zaitut baimentzeko…",
-  "dbx.copied": "Esteka kopiatuta! Bidali familiari: irekitzean dena prest egongo da, «Konektatu Dropbox» ukitu besterik ez dute egin behar.",
+  "dbx.copied": "Esteka kopiatuta! Bidali familiari Dropboxen partekatutako karpetarekin batera.",
   "dbx.copiedShort": "Esteka kopiatuta",
   "dbx.copyThis": "Kopiatu esteka hau:",
   "dbx.disconnectConfirm": "Dropbox telefono honetatik deskonektatu? Zerrenda hemen gordeta geratzen da.",
@@ -607,5 +607,9 @@
   "new.backup": "Esportatu eta inportatu zerrenda fitxategi batean.",
   "new.updates": "Aplikazioa irekita geratzen bada, Mochik bertsio berria dagoenean abisatzen dizu.",
   "new.currency": "Etxean gordetako prezioak zure monetan geratzen dira; etxetik kanpo bilaketek tokiko moneta erabiltzen dute.",
-  "legal.p19": "Galderak edo jakinarazpenak egiteko ireki issue bat GitHuben: github.com/Marketto/mochi-spesa/issues. Issueak publikoak dira: ez idatzi datu pertsonalik."
+  "legal.p19": "Galderak edo jakinarazpenak egiteko ireki issue bat GitHuben: github.com/Marketto/mochi-spesa/issues. Issueak publikoak dira: ez idatzi datu pertsonalik.",
+  "dbx.shareFirst": "Lehenik partekatu Dropboxen {folder} karpeta gehitu nahi duzunarekin (Dropboxen webgunean edo aplikazioan): estekak berak ez du zerrendarako sarbiderik ematen.",
+  "dbx.shareText": "Gure erosketa-zerrenda Mochi Spesan. Lehenik onartu Dropboxen partekatu dizudan {folder} karpeta, eta gero ireki esteka hau:",
+  "dbx.connectNow": "Ezarpenak gordeta. Orain hasi saioa Dropboxen zure kontuarekin: {folder} karpetak zurekin partekatuta eta onartuta egon behar du.",
+  "sync.notShared": "Zerrendaren fitxategia ez dago zure Dropboxen. Eskatu {folder} karpeta zurekin partekatzeko, onartu Dropboxen eta saiatu berriro."
 }

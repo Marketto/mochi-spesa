@@ -122,10 +122,10 @@
   "dbx.connect": "Qabbad Dropbox",
   "dbx.reconnect": "Erġa' qabbad Dropbox",
   "dbx.disconnect": "Skonnettja",
-  "dbx.share": "Ikkopja l-link għall-familja",
+  "dbx.share": "Ibgħat il-link lill-familja",
   "dbx.needKey": "L-ewwel daħħal iċ-ċavetta tal-app ta' Dropbox.",
   "dbx.redirecting": "Qed nieħdok għal Dropbox biex tawtorizza…",
-  "dbx.copied": "Link ikkupjat! Ibagħtu lill-familja: meta jiftħuh kollox lest, għandhom biss jagħfsu “Qabbad Dropbox”.",
+  "dbx.copied": "Link ikkupjat! Ibgħatu lill-familja flimkien mal-folder maqsum fuq Dropbox.",
   "dbx.copiedShort": "Link ikkupjat",
   "dbx.copyThis": "Ikkopja dan il-link:",
   "dbx.disconnectConfirm": "Tiskonnettja Dropbox minn dan il-mowbajl? Il-lista tibqa' ssejvjata hawn.",
@@ -607,5 +607,9 @@
   "new.backup": "Esporta u importa l-lista f'fajl.",
   "new.updates": "Jekk l-app tibqa' miftuħa, Mochi javżak meta jkun hemm verżjoni ġdida.",
   "new.currency": "Il-prezzijiet salvati d-dar jibqgħu fil-munita tiegħek; barra d-dar it-tfittxijiet jużaw dik lokali.",
-  "legal.p19": "Għal mistoqsijiet jew rapporti iftaħ issue fuq GitHub: github.com/Marketto/mochi-spesa/issues. L-issues huma pubbliċi: tiktibx data personali."
+  "legal.p19": "Għal mistoqsijiet jew rapporti iftaħ issue fuq GitHub: github.com/Marketto/mochi-spesa/issues. L-issues huma pubbliċi: tiktibx data personali.",
+  "dbx.shareFirst": "L-ewwel aqsam fuq Dropbox il-folder {folder} ma' min trid iżżid (mis-sit jew l-app ta' Dropbox): il-link waħdu ma jagħtix aċċess għal-lista.",
+  "dbx.shareText": "Il-lista tax-xiri tagħna fuq Mochi Spesa. L-ewwel aċċetta fuq Dropbox il-folder {folder} li qsamt miegħek, imbagħad iftaħ dan il-link:",
+  "dbx.connectNow": "Settings salvati. Issa idħol f'Dropbox bil-kont tiegħek: il-folder {folder} irid ikun diġà maqsum miegħek u aċċettat.",
+  "sync.notShared": "Il-fajl tal-lista mhux fid-Dropbox tiegħek. Itlob li jaqsmu miegħek il-folder {folder}, aċċettah fuq Dropbox u erġa' pprova."
 }

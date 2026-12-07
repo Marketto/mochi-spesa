@@ -122,10 +122,10 @@
   "dbx.connect": "Koble til Dropbox",
   "dbx.reconnect": "Koble til Dropbox på nytt",
   "dbx.disconnect": "Koble fra",
-  "dbx.share": "Kopier lenke til familien",
+  "dbx.share": "Send lenke til familien",
   "dbx.needKey": "Skriv inn Dropbox-appnøkkelen først.",
   "dbx.redirecting": "Sender deg til Dropbox for godkjenning…",
-  "dbx.copied": "Lenken er kopiert! Send den til familien: når de åpner den er alt klart, de trykker bare «Koble til Dropbox».",
+  "dbx.copied": "Lenken er kopiert! Send den til familien sammen med mappen som er delt på Dropbox.",
   "dbx.copiedShort": "Lenke kopiert",
   "dbx.copyThis": "Kopier denne lenken:",
   "dbx.disconnectConfirm": "Koble Dropbox fra denne telefonen? Listen blir lagret her.",
@@ -607,5 +607,9 @@
   "new.backup": "Eksporter og importer listen som fil.",
   "new.updates": "Hvis appen står åpen, sier Mochi fra når det kommer en ny versjon.",
   "new.currency": "Priser lagret hjemme blir i din valuta; borte bruker søk den lokale.",
-  "legal.p19": "For spørsmål eller feilmeldinger, åpne en issue på GitHub: github.com/Marketto/mochi-spesa/issues. Issues er offentlige: ikke skriv personopplysninger."
+  "legal.p19": "For spørsmål eller feilmeldinger, åpne en issue på GitHub: github.com/Marketto/mochi-spesa/issues. Issues er offentlige: ikke skriv personopplysninger.",
+  "dbx.shareFirst": "Del først mappen {folder} på Dropbox med den du vil legge til (på Dropbox-nettstedet eller i appen): lenken alene gir ikke tilgang til listen.",
+  "dbx.shareText": "Handlelisten vår i Mochi Spesa. Godta først på Dropbox mappen {folder} som jeg har delt med deg, og åpne så denne lenken:",
+  "dbx.connectNow": "Innstillingene er lagret. Logg nå inn på Dropbox med din konto: mappen {folder} må allerede være delt med deg og godtatt.",
+  "sync.notShared": "Listefilen er ikke i Dropboxen din. Be om å få mappen {folder} delt med deg, godta den på Dropbox og prøv igjen."
 }

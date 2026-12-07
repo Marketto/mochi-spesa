@@ -8,7 +8,7 @@ import * as dbx from "./dropbox.js";
 import * as ai from "./ai/index.js";
 import * as voice from "./voice.js";
 import { amazonSearch } from "./amazon.js";
-import { $, DBX_CFG_KEY, amzLink, amzOn, amzSaved, applyAnim, confetti, confirmDlg, connectDropbox, curSymbol, esc, hadState, ic, lsGet, lsSet, me, mochi, money, mutate, paese, perUnit, quando, safeUrl, seen, selectTab, setMe, sparkles, state, tabs, toast } from "./ui/core.js";
+import { $, amzLink, amzOn, amzSaved, applyAnim, BUILT_KEY, confetti, confirmDlg, connectDropbox, curSymbol, DBX_CFG_KEY, esc, folderOf, hadState, ic, lsGet, lsSet, me, mochi, money, mutate, paese, perUnit, quando, safeUrl, seen, selectTab, setMe, sparkles, state, tabs, toast } from "./ui/core.js";
 import { WIZ, openNews, openWizard, policyOk, startTour } from "./ui/onboarding.js";
 import { OP_CREDIT, addToList, checkHome, checkKapibo, editQty, placeName, renderPantry, shortDate, takenFromStore } from "./ui/pantry.js";
 import { initPrices, renderBestHow, renderDb, renderFlyerBest, renderPrefs } from "./ui/prices.js";
@@ -319,7 +319,12 @@ export function renderInstall() {
     const cur = lsGet(DBX_CFG_KEY, null);
     const same = cur && cur.path === cfg.path && (cur.appKey || "") === cfg.appKey;
     if (!same && await confirmDlg(t("dbx.setupConfirm", { path: cfg.path, key: cfg.appKey ? "…" + cfg.appKey.slice(-4) : t("dbx.setupKeyBuilt") }), t("dbx.setupUse"), "cloud-ok")) {
-      lsSet(DBX_CFG_KEY, cfg); toast(t("dbx.configReceived"), "send-love");
+      // arrivato da un link: se il file non c'è nel suo Dropbox non se ne crea uno nuovo (sarebbe una lista vuota a parte)
+      lsSet(DBX_CFG_KEY, { ...cfg, fromLink: true });
+      if (!dbx.isConnected() && await confirmDlg(t("dbx.connectNow", { folder: folderOf(cfg.path) }), t("dbx.connect"), "cloud")) {
+        toast(t("dbx.redirecting"), "cloud"); await dbx.startAuth(cfg.appKey || BUILT_KEY); return;
+      }
+      toast(t("dbx.configReceived"), "send-love");
     }
   }
   try { if (await dbx.handleRedirect()) { toast(t("dbx.connected"), "cloud-ok"); mochi.mood("happy", 2500); mochi.say(frase("connesso")); } }

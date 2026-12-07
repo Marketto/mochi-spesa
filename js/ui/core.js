@@ -13,6 +13,8 @@ import { amazonSearch, isAmazon } from "../amazon.js";
 var hooks = { render() {}, scheduleSync() {} };
 export function setHooks(h) { Object.assign(hooks, h); }
 /** Posizione «fuori casa» se attiva: { lat, lon, nome, paese }, altrimenti null. */
+/** Cartella che contiene il file condiviso (quella da condividere su Dropbox). */
+export function folderOf(p) { return p.replace(/\/[^/]*$/, "") || "/"; }
 export function away() { try { return JSON.parse(localStorage.getItem("mochi.away")) || null; } catch { return null; } }
 
 // ---------- utilità ----------

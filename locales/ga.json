@@ -122,10 +122,10 @@
   "dbx.connect": "Ceangail Dropbox",
   "dbx.reconnect": "Ceangail Dropbox arís",
   "dbx.disconnect": "Dícheangail",
-  "dbx.share": "Cóipeáil nasc don teaghlach",
+  "dbx.share": "Seol nasc chuig an teaghlach",
   "dbx.needKey": "Cuir isteach eochair aipe Dropbox ar dtús.",
   "dbx.redirecting": "Do do sheoladh chuig Dropbox chun údarú…",
-  "dbx.copied": "Nasc cóipeáilte! Seol chuig an teaghlach é: nuair a osclaíonn siad é beidh gach rud réidh, níl le déanamh ach “Ceangail Dropbox” a thapáil.",
+  "dbx.copied": "Nasc cóipeáilte! Seol chuig an teaghlach é mar aon leis an bhfillteán roinnte ar Dropbox.",
   "dbx.copiedShort": "Nasc cóipeáilte",
   "dbx.copyThis": "Cóipeáil an nasc seo:",
   "dbx.disconnectConfirm": "Dropbox a dhícheangal ón bhfón seo? Fanfaidh an liosta sábháilte anseo.",
@@ -607,5 +607,9 @@
   "new.backup": "Easpórtáil agus iompórtáil an liosta mar chomhad.",
   "new.updates": "Má fhanann an aip oscailte, inseoidh Mochi duit nuair a bhíonn leagan nua ann.",
   "new.currency": "Fanann praghsanna a shábháiltear sa bhaile i d'airgeadra; ar shiúl ón mbaile úsáideann cuardaigh an t-airgeadra áitiúil.",
-  "legal.p19": "Le haghaidh ceisteanna nó tuairiscí oscail issue ar GitHub: github.com/Marketto/mochi-spesa/issues. Tá issues poiblí: ná scríobh sonraí pearsanta."
+  "legal.p19": "Le haghaidh ceisteanna nó tuairiscí oscail issue ar GitHub: github.com/Marketto/mochi-spesa/issues. Tá issues poiblí: ná scríobh sonraí pearsanta.",
+  "dbx.shareFirst": "Roinn an fillteán {folder} ar Dropbox ar dtús leis an duine is mian leat a chur leis (ar shuíomh nó aip Dropbox): ní thugann an nasc amháin rochtain ar an liosta.",
+  "dbx.shareText": "Ár liosta siopadóireachta ar Mochi Spesa. Glac ar dtús ar Dropbox leis an bhfillteán {folder} a roinn mé leat, ansin oscail an nasc seo:",
+  "dbx.connectNow": "Socruithe sábháilte. Logáil isteach anois ar Dropbox le do chuntas féin: caithfidh an fillteán {folder} a bheith roinnte leat cheana agus glactha.",
+  "sync.notShared": "Níl comhad an liosta i do Dropbox. Iarr go roinnfí an fillteán {folder} leat, glac leis ar Dropbox agus bain triail eile as."
 }

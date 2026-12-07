@@ -122,10 +122,10 @@
   "dbx.connect": "Yhdistä Dropbox",
   "dbx.reconnect": "Yhdistä Dropbox uudelleen",
   "dbx.disconnect": "Katkaise yhteys",
-  "dbx.share": "Kopioi linkki perheelle",
+  "dbx.share": "Lähetä linkki perheelle",
   "dbx.needKey": "Anna ensin Dropbox-sovellusavain.",
   "dbx.redirecting": "Siirrytään Dropboxiin valtuutusta varten…",
-  "dbx.copied": "Linkki kopioitu! Lähetä se perheelle: avattaessa kaikki on valmiina, riittää kun napauttaa ”Yhdistä Dropbox”.",
+  "dbx.copied": "Linkki kopioitu! Lähetä se perheelle yhdessä Dropboxissa jaetun kansion kanssa.",
   "dbx.copiedShort": "Linkki kopioitu",
   "dbx.copyThis": "Kopioi tämä linkki:",
   "dbx.disconnectConfirm": "Katkaistaanko Dropbox-yhteys tästä puhelimesta? Lista säilyy tallennettuna täällä.",
@@ -607,5 +607,9 @@
   "new.backup": "Listan vienti ja tuonti tiedostona.",
   "new.updates": "Jos sovellus on auki, Mochi kertoo uudesta versiosta.",
   "new.currency": "Kotona tallennetut hinnat pysyvät omassa valuutassasi; muualla haut käyttävät paikallista.",
-  "legal.p19": "Kysymykset ja ilmoitukset: avaa issue GitHubissa: github.com/Marketto/mochi-spesa/issues. Issuet ovat julkisia: älä kirjoita henkilötietoja."
+  "legal.p19": "Kysymykset ja ilmoitukset: avaa issue GitHubissa: github.com/Marketto/mochi-spesa/issues. Issuet ovat julkisia: älä kirjoita henkilötietoja.",
+  "dbx.shareFirst": "Jaa ensin Dropboxissa kansio {folder} sille, jonka haluat lisätä (Dropboxin sivustolla tai sovelluksessa): pelkkä linkki ei anna pääsyä listaan.",
+  "dbx.shareText": "Ostoslistamme Mochi Spesassa. Hyväksy ensin Dropboxissa kansio {folder}, jonka jaoin sinulle, ja avaa sitten tämä linkki:",
+  "dbx.connectNow": "Asetukset tallennettu. Kirjaudu nyt Dropboxiin omalla tililläsi: kansion {folder} täytyy olla jo jaettu sinulle ja hyväksytty.",
+  "sync.notShared": "Listan tiedosto ei ole Dropboxissasi. Pyydä jakamaan kansio {folder} sinulle, hyväksy se Dropboxissa ja yritä uudelleen."
 }

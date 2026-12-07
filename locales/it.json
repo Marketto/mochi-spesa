@@ -122,10 +122,10 @@
   "dbx.connect": "Collega Dropbox",
   "dbx.reconnect": "Ricollega Dropbox",
   "dbx.disconnect": "Scollega",
-  "dbx.share": "Copia link per la famiglia",
+  "dbx.share": "Invia link alla famiglia",
   "dbx.needKey": "Prima inserisci l'app key di Dropbox.",
   "dbx.redirecting": "Ti porto su Dropbox per autorizzare…",
-  "dbx.copied": "Link copiato! Mandalo alla famiglia: aprendolo trova tutto pronto e deve solo toccare “Collega Dropbox”.",
+  "dbx.copied": "Link copiato! Mandalo alla famiglia insieme alla cartella condivisa su Dropbox.",
   "dbx.copiedShort": "Link copiato",
   "dbx.copyThis": "Copia questo link:",
   "dbx.disconnectConfirm": "Scollegare Dropbox da questo telefono? La lista resta salvata qui.",
@@ -607,5 +607,9 @@
   "new.backup": "Esporta e importa la lista in un file.",
   "new.updates": "Se l'app resta aperta, Mochi ti avvisa quando c'è una nuova versione.",
   "new.currency": "I prezzi salvati a casa restano nella tua valuta; fuori casa le ricerche usano quella del posto.",
-  "legal.p19": "Per domande o segnalazioni apri una issue su GitHub: github.com/Marketto/mochi-spesa/issues. Le issue sono pubbliche: non scrivere dati personali."
+  "legal.p19": "Per domande o segnalazioni apri una issue su GitHub: github.com/Marketto/mochi-spesa/issues. Le issue sono pubbliche: non scrivere dati personali.",
+  "dbx.shareFirst": "Prima condividi su Dropbox la cartella {folder} con chi vuoi aggiungere (dal sito o dall'app Dropbox): il link da solo non dà accesso alla lista.",
+  "dbx.shareText": "La nostra lista della spesa su Mochi Spesa. Prima accetta su Dropbox la cartella {folder} che ti ho condiviso, poi apri questo link:",
+  "dbx.connectNow": "Configurazione salvata. Ora accedi a Dropbox con il tuo account: la cartella {folder} deve essere già condivisa con te e accettata.",
+  "sync.notShared": "Il file della lista non è nel tuo Dropbox. Chiedi di condividere con te la cartella {folder}, accettala su Dropbox e riprova."
 }

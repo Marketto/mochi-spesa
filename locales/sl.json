@@ -122,10 +122,10 @@
   "dbx.connect": "Poveži Dropbox",
   "dbx.reconnect": "Znova poveži Dropbox",
   "dbx.disconnect": "Prekini povezavo",
-  "dbx.share": "Kopiraj povezavo za družino",
+  "dbx.share": "Pošlji povezavo družini",
   "dbx.needKey": "Najprej vpiši ključ aplikacije Dropbox.",
   "dbx.redirecting": "Preusmerjam na Dropbox za odobritev…",
-  "dbx.copied": "Povezava kopirana! Pošlji jo družini: ob odprtju bo vse pripravljeno, le tapniti morajo „Poveži Dropbox“.",
+  "dbx.copied": "Povezava kopirana! Pošlji jo družini skupaj z mapo, deljeno na Dropboxu.",
   "dbx.copiedShort": "Povezava kopirana",
   "dbx.copyThis": "Kopiraj to povezavo:",
   "dbx.disconnectConfirm": "Prekinem povezavo z Dropboxom na tem telefonu? Seznam ostane shranjen tukaj.",
@@ -607,5 +607,9 @@
   "new.backup": "Izvoz in uvoz seznama v datoteko.",
   "new.updates": "Če aplikacija ostane odprta, te Mochi obvesti o novi različici.",
   "new.currency": "Cene, shranjene doma, ostanejo v tvoji valuti; zdoma iskanja uporabljajo lokalno.",
-  "legal.p19": "Za vprašanja ali prijave odpri issue na GitHubu: github.com/Marketto/mochi-spesa/issues. Issueji so javni: ne piši osebnih podatkov."
+  "legal.p19": "Za vprašanja ali prijave odpri issue na GitHubu: github.com/Marketto/mochi-spesa/issues. Issueji so javni: ne piši osebnih podatkov.",
+  "dbx.shareFirst": "Najprej na Dropboxu deli mapo {folder} s tistim, ki ga želiš dodati (na spletni strani ali v aplikaciji Dropbox): sama povezava ne da dostopa do seznama.",
+  "dbx.shareText": "Naš nakupovalni seznam v Mochi Spesa. Najprej na Dropboxu sprejmi mapo {folder}, ki sem jo delil s tabo, nato odpri to povezavo:",
+  "dbx.connectNow": "Nastavitve shranjene. Zdaj se prijavi v Dropbox s svojim računom: mapa {folder} mora biti že deljena s tabo in sprejeta.",
+  "sync.notShared": "Datoteke seznama ni v tvojem Dropboxu. Prosi, da s tabo delijo mapo {folder}, sprejmi jo na Dropboxu in poskusi znova."
 }

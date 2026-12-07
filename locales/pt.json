@@ -122,10 +122,10 @@
   "dbx.connect": "Ligar o Dropbox",
   "dbx.reconnect": "Voltar a ligar o Dropbox",
   "dbx.disconnect": "Desligar",
-  "dbx.share": "Copiar link para a família",
+  "dbx.share": "Enviar link à família",
   "dbx.needKey": "Primeiro introduz a app key do Dropbox.",
   "dbx.redirecting": "Vou levar-te ao Dropbox para autorizar…",
-  "dbx.copied": "Link copiado! Envia-o à família: ao abri-lo, está tudo pronto e basta tocar em “Ligar o Dropbox”.",
+  "dbx.copied": "Link copiado! Envia-o à família juntamente com a pasta partilhada no Dropbox.",
   "dbx.copiedShort": "Link copiado",
   "dbx.copyThis": "Copia este link:",
   "dbx.disconnectConfirm": "Desligar o Dropbox deste telemóvel? A lista continua guardada aqui.",
@@ -607,5 +607,9 @@
   "new.backup": "Exporta e importa a lista num ficheiro.",
   "new.updates": "Se a app ficar aberta, o Mochi avisa-te quando houver uma nova versão.",
   "new.currency": "Os preços guardados em casa ficam na tua moeda; fora de casa, as pesquisas usam a local.",
-  "legal.p19": "Para dúvidas ou avisos abre uma issue no GitHub: github.com/Marketto/mochi-spesa/issues. As issues são públicas: não escrevas dados pessoais."
+  "legal.p19": "Para dúvidas ou avisos abre uma issue no GitHub: github.com/Marketto/mochi-spesa/issues. As issues são públicas: não escrevas dados pessoais.",
+  "dbx.shareFirst": "Primeiro partilha no Dropbox a pasta {folder} com quem queres adicionar (no site ou na app Dropbox): o link sozinho não dá acesso à lista.",
+  "dbx.shareText": "A nossa lista de compras no Mochi Spesa. Primeiro aceita no Dropbox a pasta {folder} que partilhei contigo, depois abre este link:",
+  "dbx.connectNow": "Configuração guardada. Agora entra no Dropbox com a tua conta: a pasta {folder} já deve estar partilhada contigo e aceite.",
+  "sync.notShared": "O ficheiro da lista não está no teu Dropbox. Pede que partilhem contigo a pasta {folder}, aceita-a no Dropbox e tenta de novo."
 }

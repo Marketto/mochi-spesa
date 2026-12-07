@@ -122,10 +122,10 @@
   "dbx.connect": "Connect Dropbox",
   "dbx.reconnect": "Reconnect Dropbox",
   "dbx.disconnect": "Disconnect",
-  "dbx.share": "Copy link for your family",
+  "dbx.share": "Send link to family",
   "dbx.needKey": "Enter the Dropbox app key first.",
   "dbx.redirecting": "Taking you to Dropbox to authorise…",
-  "dbx.copied": "Link copied! Send it to your family: when they open it everything is ready, they just tap “Connect Dropbox”.",
+  "dbx.copied": "Link copied! Send it to your family along with the folder shared on Dropbox.",
   "dbx.copiedShort": "Link copied",
   "dbx.copyThis": "Copy this link:",
   "dbx.disconnectConfirm": "Disconnect Dropbox from this phone? The list stays saved here.",
@@ -607,5 +607,9 @@
   "new.backup": "Export and import the list as a file.",
   "new.updates": "If the app stays open, Mochi tells you when there's a new version.",
   "new.currency": "Prices saved at home stay in your currency; away from home, searches use the local one.",
-  "legal.p19": "For questions or reports open an issue on GitHub: github.com/Marketto/mochi-spesa/issues. Issues are public: don't write personal data."
+  "legal.p19": "For questions or reports open an issue on GitHub: github.com/Marketto/mochi-spesa/issues. Issues are public: don't write personal data.",
+  "dbx.shareFirst": "First share the {folder} folder on Dropbox with whoever you want to add (on the Dropbox website or app): the link alone doesn't give access to the list.",
+  "dbx.shareText": "Our shopping list on Mochi Spesa. First accept the {folder} folder I shared with you on Dropbox, then open this link:",
+  "dbx.connectNow": "Settings saved. Now sign in to Dropbox with your account: the {folder} folder must already be shared with you and accepted.",
+  "sync.notShared": "The list file isn't in your Dropbox. Ask for the {folder} folder to be shared with you, accept it on Dropbox and try again."
 }

@@ -122,10 +122,10 @@
   "dbx.connect": "Conectează Dropbox",
   "dbx.reconnect": "Reconectează Dropbox",
   "dbx.disconnect": "Deconectează",
-  "dbx.share": "Copiază linkul pentru familie",
+  "dbx.share": "Trimite linkul familiei",
   "dbx.needKey": "Mai întâi introdu cheia aplicației Dropbox.",
   "dbx.redirecting": "Te duc la Dropbox pentru autorizare…",
-  "dbx.copied": "Link copiat! Trimite-l familiei: când îl deschid, totul e pregătit, trebuie doar să atingă „Conectează Dropbox”.",
+  "dbx.copied": "Link copiat! Trimite-l familiei împreună cu dosarul partajat pe Dropbox.",
   "dbx.copiedShort": "Link copiat",
   "dbx.copyThis": "Copiază acest link:",
   "dbx.disconnectConfirm": "Deconectezi Dropbox de pe acest telefon? Lista rămâne salvată aici.",
@@ -607,5 +607,9 @@
   "new.backup": "Exportă și importă lista într-un fișier.",
   "new.updates": "Dacă aplicația rămâne deschisă, Mochi te anunță când există o versiune nouă.",
   "new.currency": "Prețurile salvate acasă rămân în moneda ta; în afara casei, căutările folosesc moneda locală.",
-  "legal.p19": "Pentru întrebări sau semnalări deschide un issue pe GitHub: github.com/Marketto/mochi-spesa/issues. Issue-urile sunt publice: nu scrie date personale."
+  "legal.p19": "Pentru întrebări sau semnalări deschide un issue pe GitHub: github.com/Marketto/mochi-spesa/issues. Issue-urile sunt publice: nu scrie date personale.",
+  "dbx.shareFirst": "Mai întâi partajează pe Dropbox dosarul {folder} cu cine vrei să adaugi (pe site-ul sau în aplicația Dropbox): doar linkul nu dă acces la listă.",
+  "dbx.shareText": "Lista noastră de cumpărături în Mochi Spesa. Mai întâi acceptă pe Dropbox dosarul {folder} pe care ți l-am partajat, apoi deschide acest link:",
+  "dbx.connectNow": "Setări salvate. Acum conectează-te la Dropbox cu contul tău: dosarul {folder} trebuie să fie deja partajat cu tine și acceptat.",
+  "sync.notShared": "Fișierul listei nu e în Dropboxul tău. Cere să ți se partajeze dosarul {folder}, acceptă-l pe Dropbox și încearcă din nou."
 }

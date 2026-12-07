@@ -122,10 +122,10 @@
   "dbx.connect": "اربط Dropbox",
   "dbx.reconnect": "أعد ربط Dropbox",
   "dbx.disconnect": "افصل",
-  "dbx.share": "انسخ رابطًا للعائلة",
+  "dbx.share": "أرسل الرابط إلى العائلة",
   "dbx.needKey": "أدخل أولًا مفتاح تطبيق Dropbox.",
   "dbx.redirecting": "أنقلك إلى Dropbox للتفويض…",
-  "dbx.copied": "تم نسخ الرابط! أرسله إلى العائلة: عند فتحه يكون كل شيء جاهزًا، ويكفي النقر على «اربط Dropbox».",
+  "dbx.copied": "تم نسخ الرابط! أرسله إلى العائلة مع المجلد المشترك على Dropbox.",
   "dbx.copiedShort": "تم نسخ الرابط",
   "dbx.copyThis": "انسخ هذا الرابط:",
   "dbx.disconnectConfirm": "هل تريد فصل Dropbox عن هذا الهاتف؟ تبقى القائمة محفوظة هنا.",
@@ -607,5 +607,9 @@
   "new.backup": "تصدير القائمة واستيرادها في ملف.",
   "new.updates": "إذا بقي التطبيق مفتوحًا، يخبرك موتشي بوجود إصدار جديد.",
   "new.currency": "الأسعار المحفوظة في المنزل تبقى بعملتك؛ خارج المنزل تستخدم عمليات البحث العملة المحلية.",
-  "legal.p19": "للأسئلة أو البلاغات افتح issue على GitHub: github.com/Marketto/mochi-spesa/issues. الـ issues علنية: لا تكتب بيانات شخصية."
+  "legal.p19": "للأسئلة أو البلاغات افتح issue على GitHub: github.com/Marketto/mochi-spesa/issues. الـ issues علنية: لا تكتب بيانات شخصية.",
+  "dbx.shareFirst": "شارك أولًا على Dropbox المجلد {folder} مع من تريد إضافته (من موقع Dropbox أو تطبيقه): الرابط وحده لا يتيح الوصول إلى القائمة.",
+  "dbx.shareText": "قائمة مشترياتنا على Mochi Spesa. اقبل أولًا على Dropbox المجلد {folder} الذي شاركته معك، ثم افتح هذا الرابط:",
+  "dbx.connectNow": "تم حفظ الإعدادات. سجّل الآن الدخول إلى Dropbox بحسابك: يجب أن يكون المجلد {folder} قد شُورك معك وقبلته.",
+  "sync.notShared": "ملف القائمة غير موجود في Dropbox الخاص بك. اطلب مشاركة المجلد {folder} معك، واقبله على Dropbox ثم حاول مجددًا."
 }

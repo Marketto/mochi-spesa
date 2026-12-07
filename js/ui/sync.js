@@ -4,7 +4,7 @@ import { legacyCat } from "../categories.js";
 import { merge, normalize, same, live, canWrite } from "../store.js";
 import { t, locale } from "../i18n.js";
 import * as dbx from "../dropbox.js";
-import { $, connectDropbox, dbxCfg, lsGet, lsSet, me, mochi, save, seen, setState, state, toast } from "./core.js";
+import { $, connectDropbox, DBX_CFG_KEY, dbxCfg, folderOf, lsGet, lsSet, me, mochi, save, seen, setState, state, toast } from "./core.js";
 import { fillSettings } from "./settings.js";
 import { render } from "../app.js";
 
@@ -40,6 +40,12 @@ export async function sync() {
     localChanged = false;
     for (let attempt = 0; attempt < 4 && !done; attempt++) {
       const remote = await dbx.download(path);
+      const cfg = lsGet(DBX_CFG_KEY, null);
+      if (cfg?.fromLink) {
+        // link della famiglia: il file deve già esserci (cartella condivisa); mai crearne uno vuoto
+        if (!remote) { syncSet("err", "sync.notShared", { folder: folderOf(path) }); toast(t("sync.notShared", { folder: folderOf(path) }), "warn"); return; }
+        const { fromLink, ...rest } = cfg; lsSet(DBX_CFG_KEY, rest);
+      }
       const remoteState = remote && remote.data ? normalize(remote.data) : null;
       if (remoteState) for (const it of Object.values(remoteState.items)) it.cat = legacyCat(it.cat);
       const merged = merge(state, remoteState);

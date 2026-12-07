@@ -122,10 +122,10 @@
   "dbx.connect": "Dropbox koppelen",
   "dbx.reconnect": "Dropbox opnieuw koppelen",
   "dbx.disconnect": "Ontkoppelen",
-  "dbx.share": "Link voor het gezin kopiëren",
+  "dbx.share": "Link naar familie sturen",
   "dbx.needKey": "Vul eerst de Dropbox app key in.",
   "dbx.redirecting": "Ik stuur je naar Dropbox om toestemming te geven…",
-  "dbx.copied": "Link gekopieerd! Stuur hem naar je gezin: bij openen staat alles klaar, ze hoeven alleen op “Dropbox koppelen” te tikken.",
+  "dbx.copied": "Link gekopieerd! Stuur hem naar je gezin samen met de gedeelde map op Dropbox.",
   "dbx.copiedShort": "Link gekopieerd",
   "dbx.copyThis": "Kopieer deze link:",
   "dbx.disconnectConfirm": "Dropbox loskoppelen van deze telefoon? De lijst blijft hier bewaard.",
@@ -607,5 +607,9 @@
   "new.backup": "Exporteer en importeer de lijst als bestand.",
   "new.updates": "Blijft de app open, dan meldt Mochi wanneer er een nieuwe versie is.",
   "new.currency": "Thuis opgeslagen prijzen blijven in jouw valuta; onderweg gebruiken zoekopdrachten de lokale.",
-  "legal.p19": "Voor vragen of meldingen open je een issue op GitHub: github.com/Marketto/mochi-spesa/issues. Issues zijn openbaar: schrijf geen persoonsgegevens."
+  "legal.p19": "Voor vragen of meldingen open je een issue op GitHub: github.com/Marketto/mochi-spesa/issues. Issues zijn openbaar: schrijf geen persoonsgegevens.",
+  "dbx.shareFirst": "Deel eerst op Dropbox de map {folder} met wie je wilt toevoegen (via de website of app van Dropbox): de link alleen geeft geen toegang tot de lijst.",
+  "dbx.shareText": "Onze boodschappenlijst in Mochi Spesa. Accepteer eerst op Dropbox de map {folder} die ik met je heb gedeeld, open dan deze link:",
+  "dbx.connectNow": "Instellingen opgeslagen. Log nu in bij Dropbox met je eigen account: de map {folder} moet al met je gedeeld en geaccepteerd zijn.",
+  "sync.notShared": "Het lijstbestand staat niet in jouw Dropbox. Vraag of de map {folder} met je gedeeld wordt, accepteer hem op Dropbox en probeer opnieuw."
 }

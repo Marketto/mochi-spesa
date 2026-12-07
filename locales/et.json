@@ -122,10 +122,10 @@
   "dbx.connect": "Ühenda Dropbox",
   "dbx.reconnect": "Ühenda Dropbox uuesti",
   "dbx.disconnect": "Katkesta ühendus",
-  "dbx.share": "Kopeeri link perele",
+  "dbx.share": "Saada link perele",
   "dbx.needKey": "Sisesta esmalt Dropboxi rakenduse võti.",
   "dbx.redirecting": "Suunan sind Dropboxi loa andmiseks…",
-  "dbx.copied": "Link kopeeritud! Saada see perele: avades on kõik valmis, tuleb ainult puudutada „Ühenda Dropbox”.",
+  "dbx.copied": "Link kopeeritud! Saada see perele koos Dropboxis jagatud kaustaga.",
   "dbx.copiedShort": "Link kopeeritud",
   "dbx.copyThis": "Kopeeri see link:",
   "dbx.disconnectConfirm": "Kas katkestada Dropboxi ühendus selles telefonis? Nimekiri jääb siia alles.",
@@ -607,5 +607,9 @@
   "new.backup": "Nimekirja eksport ja import failina.",
   "new.updates": "Kui rakendus jääb lahti, annab Mochi uuest versioonist teada.",
   "new.currency": "Kodus salvestatud hinnad jäävad sinu valuutasse; mujal kasutavad otsingud kohalikku.",
-  "legal.p19": "Küsimuste või teadete jaoks ava GitHubis issue: github.com/Marketto/mochi-spesa/issues. Issue'd on avalikud: ära kirjuta isikuandmeid."
+  "legal.p19": "Küsimuste või teadete jaoks ava GitHubis issue: github.com/Marketto/mochi-spesa/issues. Issue'd on avalikud: ära kirjuta isikuandmeid.",
+  "dbx.shareFirst": "Jaga esmalt Dropboxis kausta {folder} sellega, keda tahad lisada (Dropboxi veebis või rakenduses): link üksi nimekirjale ligipääsu ei anna.",
+  "dbx.shareText": "Meie ostunimekiri Mochi Spesas. Võta esmalt Dropboxis vastu kaust {folder}, mida sinuga jagasin, ja ava siis see link:",
+  "dbx.connectNow": "Seaded salvestatud. Logi nüüd oma kontoga Dropboxi sisse: kaust {folder} peab olema sinuga juba jagatud ja vastu võetud.",
+  "sync.notShared": "Nimekirja faili pole sinu Dropboxis. Palu, et kaust {folder} sinuga jagataks, võta see Dropboxis vastu ja proovi uuesti."
 }

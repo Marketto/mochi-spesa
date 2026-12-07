@@ -122,10 +122,10 @@
   "dbx.connect": "Anslut Dropbox",
   "dbx.reconnect": "Anslut Dropbox igen",
   "dbx.disconnect": "Koppla från",
-  "dbx.share": "Kopiera länk till familjen",
+  "dbx.share": "Skicka länk till familjen",
   "dbx.needKey": "Ange först Dropbox app key.",
   "dbx.redirecting": "Skickar dig till Dropbox för godkännande…",
-  "dbx.copied": "Länken kopierad! Skicka den till familjen: när de öppnar den är allt klart, de trycker bara på ”Anslut Dropbox”.",
+  "dbx.copied": "Länken kopierad! Skicka den till familjen tillsammans med mappen som delas på Dropbox.",
   "dbx.copiedShort": "Länken kopierad",
   "dbx.copyThis": "Kopiera den här länken:",
   "dbx.disconnectConfirm": "Koppla från Dropbox på den här telefonen? Listan finns kvar här.",
@@ -607,5 +607,9 @@
   "new.backup": "Exportera och importera listan som fil.",
   "new.updates": "Om appen är öppen säger Mochi till när det finns en ny version.",
   "new.currency": "Priser sparade hemma stannar i din valuta; borta använder sökningar den lokala.",
-  "legal.p19": "För frågor eller rapporter, öppna ett issue på GitHub: github.com/Marketto/mochi-spesa/issues. Issues är offentliga: skriv inga personuppgifter."
+  "legal.p19": "För frågor eller rapporter, öppna ett issue på GitHub: github.com/Marketto/mochi-spesa/issues. Issues är offentliga: skriv inga personuppgifter.",
+  "dbx.shareFirst": "Dela först mappen {folder} på Dropbox med den du vill lägga till (på Dropbox webbplats eller app): länken ensam ger ingen åtkomst till listan.",
+  "dbx.shareText": "Vår inköpslista i Mochi Spesa. Godkänn först på Dropbox mappen {folder} som jag delat med dig, öppna sedan den här länken:",
+  "dbx.connectNow": "Inställningarna sparade. Logga nu in på Dropbox med ditt konto: mappen {folder} måste redan vara delad med dig och godkänd.",
+  "sync.notShared": "Listfilen finns inte i din Dropbox. Be om att mappen {folder} delas med dig, godkänn den på Dropbox och försök igen."
 }

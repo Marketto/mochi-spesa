@@ -122,10 +122,10 @@
   "dbx.connect": "Tengja Dropbox",
   "dbx.reconnect": "Tengja Dropbox aftur",
   "dbx.disconnect": "Aftengja",
-  "dbx.share": "Afrita tengil fyrir fjölskylduna",
+  "dbx.share": "Senda fjölskyldunni tengil",
   "dbx.needKey": "Sláðu fyrst inn Dropbox-appslykilinn.",
   "dbx.redirecting": "Fer með þig á Dropbox til að heimila…",
-  "dbx.copied": "Tengill afritaður! Sendu hann fjölskyldunni: þegar þau opna hann er allt tilbúið, þau ýta bara á „Tengja Dropbox“.",
+  "dbx.copied": "Tengill afritaður! Sendu fjölskyldunni hann ásamt möppunni sem er deilt á Dropbox.",
   "dbx.copiedShort": "Tengill afritaður",
   "dbx.copyThis": "Afritaðu þennan tengil:",
   "dbx.disconnectConfirm": "Aftengja Dropbox frá þessum síma? Listinn helst vistaður hér.",
@@ -607,5 +607,9 @@
   "new.backup": "Flyttu listann út og inn sem skrá.",
   "new.updates": "Ef appið er opið lætur Mochi þig vita af nýrri útgáfu.",
   "new.currency": "Verð vistuð heima haldast í þínum gjaldmiðli; að heiman nota leitir þann staðbundna.",
-  "legal.p19": "Fyrir spurningar eða ábendingar opnaðu issue á GitHub: github.com/Marketto/mochi-spesa/issues. Issues eru opinber: ekki skrifa persónuupplýsingar."
+  "legal.p19": "Fyrir spurningar eða ábendingar opnaðu issue á GitHub: github.com/Marketto/mochi-spesa/issues. Issues eru opinber: ekki skrifa persónuupplýsingar.",
+  "dbx.shareFirst": "Deildu fyrst möppunni {folder} á Dropbox með þeim sem þú vilt bæta við (á vef eða í appi Dropbox): tengillinn einn veitir ekki aðgang að listanum.",
+  "dbx.shareText": "Innkaupalistinn okkar í Mochi Spesa. Samþykktu fyrst á Dropbox möppuna {folder} sem ég deildi með þér og opnaðu svo þennan tengil:",
+  "dbx.connectNow": "Stillingar vistaðar. Skráðu þig nú inn á Dropbox með þínum reikningi: möppunni {folder} þarf þegar að vera deilt með þér og hún samþykkt.",
+  "sync.notShared": "Listaskráin er ekki í Dropbox hjá þér. Biddu um að möppunni {folder} sé deilt með þér, samþykktu hana á Dropbox og reyndu aftur."
 }

@@ -122,10 +122,10 @@
   "dbx.connect": "连接 Dropbox",
   "dbx.reconnect": "重新连接 Dropbox",
   "dbx.disconnect": "断开连接",
-  "dbx.share": "复制给家人的链接",
+  "dbx.share": "发送链接给家人",
   "dbx.needKey": "请先输入 Dropbox 应用密钥。",
   "dbx.redirecting": "正在前往 Dropbox 进行授权…",
-  "dbx.copied": "链接已复制！发给家人：打开后一切就绪，只需点“连接 Dropbox”。",
+  "dbx.copied": "链接已复制！请把它和 Dropbox 上共享的文件夹一起发给家人。",
   "dbx.copiedShort": "链接已复制",
   "dbx.copyThis": "复制这个链接：",
   "dbx.disconnectConfirm": "要在这部手机上断开 Dropbox 吗？清单会保留在本机。",
@@ -607,5 +607,9 @@
   "new.backup": "清单可导出、导入为文件。",
   "new.updates": "应用一直开着时，有新版本麻糬会提醒你。",
   "new.currency": "在家保存的价格保持你的货币；在外搜索使用当地货币。",
-  "legal.p19": "有问题或反馈请在 GitHub 提交 issue：github.com/Marketto/mochi-spesa/issues。issue 是公开的：请勿填写个人信息。"
+  "legal.p19": "有问题或反馈请在 GitHub 提交 issue：github.com/Marketto/mochi-spesa/issues。issue 是公开的：请勿填写个人信息。",
+  "dbx.shareFirst": "请先在 Dropbox 上把文件夹 {folder} 共享给要添加的人（在 Dropbox 网站或应用中）：只有链接无法访问清单。",
+  "dbx.shareText": "我们在 Mochi Spesa 上的购物清单。请先在 Dropbox 接受我共享给你的文件夹 {folder}，然后打开这个链接：",
+  "dbx.connectNow": "设置已保存。现在用你自己的账户登录 Dropbox：文件夹 {folder} 必须已共享给你并已接受。",
+  "sync.notShared": "你的 Dropbox 中没有清单文件。请对方把文件夹 {folder} 共享给你，在 Dropbox 中接受后重试。"
 }

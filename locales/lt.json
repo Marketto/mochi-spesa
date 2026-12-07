@@ -122,10 +122,10 @@
   "dbx.connect": "Prijungti Dropbox",
   "dbx.reconnect": "Iš naujo prijungti Dropbox",
   "dbx.disconnect": "Atjungti",
-  "dbx.share": "Kopijuoti nuorodą šeimai",
+  "dbx.share": "Siųsti nuorodą šeimai",
   "dbx.needKey": "Pirmiausia įveskite Dropbox programos raktą.",
   "dbx.redirecting": "Nukreipiu į Dropbox leidimui gauti…",
-  "dbx.copied": "Nuoroda nukopijuota! Nusiųskite ją šeimai: atidarius viskas bus paruošta, tereikės paliesti „Prijungti Dropbox“.",
+  "dbx.copied": "Nuoroda nukopijuota! Siųsk ją šeimai kartu su Dropbox bendrinamu aplanku.",
   "dbx.copiedShort": "Nuoroda nukopijuota",
   "dbx.copyThis": "Nukopijuokite šią nuorodą:",
   "dbx.disconnectConfirm": "Atjungti Dropbox šiame telefone? Sąrašas liks išsaugotas čia.",
@@ -607,5 +607,9 @@
   "new.backup": "Sąrašo eksportas ir importas į failą.",
   "new.updates": "Jei programėlė lieka atidaryta, Mochi praneša apie naują versiją.",
   "new.currency": "Namuose išsaugotos kainos lieka tavo valiuta; ne namie paieškos naudoja vietinę.",
-  "legal.p19": "Klausimams ar pranešimams atidaryk issue GitHub: github.com/Marketto/mochi-spesa/issues. Issue yra vieši: nerašyk asmens duomenų."
+  "legal.p19": "Klausimams ar pranešimams atidaryk issue GitHub: github.com/Marketto/mochi-spesa/issues. Issue yra vieši: nerašyk asmens duomenų.",
+  "dbx.shareFirst": "Pirmiausia Dropbox bendrink aplanką {folder} su tuo, kurį nori pridėti (Dropbox svetainėje ar programėlėje): vien nuoroda neduoda prieigos prie sąrašo.",
+  "dbx.shareText": "Mūsų pirkinių sąrašas Mochi Spesa. Pirmiausia Dropbox priimk aplanką {folder}, kurį su tavimi bendrinau, tada atidaryk šią nuorodą:",
+  "dbx.connectNow": "Nustatymai išsaugoti. Dabar prisijunk prie Dropbox savo paskyra: aplankas {folder} jau turi būti su tavimi bendrinamas ir priimtas.",
+  "sync.notShared": "Sąrašo failo nėra tavo Dropbox. Paprašyk bendrinti su tavimi aplanką {folder}, priimk jį Dropbox ir bandyk dar kartą."
 }

@@ -122,10 +122,10 @@
   "dbx.connect": "Dropbox verbinden",
   "dbx.reconnect": "Dropbox neu verbinden",
   "dbx.disconnect": "Trennen",
-  "dbx.share": "Link für die Familie kopieren",
+  "dbx.share": "Link an die Familie senden",
   "dbx.needKey": "Gib zuerst den Dropbox-App-Key ein.",
   "dbx.redirecting": "Weiter zu Dropbox zur Freigabe…",
-  "dbx.copied": "Link kopiert! Schick ihn deiner Familie: Beim Öffnen ist alles vorbereitet, sie tippen nur noch auf „Dropbox verbinden“.",
+  "dbx.copied": "Link kopiert! Schick ihn der Familie zusammen mit dem in Dropbox geteilten Ordner.",
   "dbx.copiedShort": "Link kopiert",
   "dbx.copyThis": "Kopiere diesen Link:",
   "dbx.disconnectConfirm": "Dropbox von diesem Handy trennen? Die Liste bleibt hier gespeichert.",
@@ -607,5 +607,9 @@
   "new.backup": "Liste als Datei exportieren und importieren.",
   "new.updates": "Bleibt die App offen, sagt Mochi Bescheid, wenn es eine neue Version gibt.",
   "new.currency": "Zu Hause gespeicherte Preise bleiben in deiner Währung; unterwegs nutzen Suchen die örtliche.",
-  "legal.p19": "Für Fragen oder Meldungen eröffne ein Issue auf GitHub: github.com/Marketto/mochi-spesa/issues. Issues sind öffentlich: keine persönlichen Daten schreiben."
+  "legal.p19": "Für Fragen oder Meldungen eröffne ein Issue auf GitHub: github.com/Marketto/mochi-spesa/issues. Issues sind öffentlich: keine persönlichen Daten schreiben.",
+  "dbx.shareFirst": "Teile zuerst in Dropbox den Ordner {folder} mit der Person, die du hinzufügen willst (Dropbox-Website oder -App): der Link allein gibt keinen Zugriff auf die Liste.",
+  "dbx.shareText": "Unsere Einkaufsliste in Mochi Spesa. Nimm zuerst in Dropbox den Ordner {folder} an, den ich mit dir geteilt habe, dann öffne diesen Link:",
+  "dbx.connectNow": "Einstellungen gespeichert. Melde dich jetzt mit deinem Konto bei Dropbox an: der Ordner {folder} muss schon mit dir geteilt und angenommen sein.",
+  "sync.notShared": "Die Listendatei ist nicht in deinem Dropbox. Bitte darum, dass der Ordner {folder} mit dir geteilt wird, nimm ihn in Dropbox an und versuch es erneut."
 }

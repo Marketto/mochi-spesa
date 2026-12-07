@@ -122,10 +122,10 @@
   "dbx.connect": "Dropbox verbannen",
   "dbx.reconnect": "Dropbox nei verbannen",
   "dbx.disconnect": "Trennen",
-  "dbx.share": "Link fir d'Famill kopéieren",
+  "dbx.share": "Link un d'Famill schécken",
   "dbx.needKey": "Gëff fir d'éischt den Dropbox-App-Schlëssel an.",
   "dbx.redirecting": "Ech schécken dech bei Dropbox fir d'Autorisatioun…",
-  "dbx.copied": "Link kopéiert! Schéck en der Famill: wa se en opmaachen, ass alles prett, si mussen nëmmen op „Dropbox verbannen“ drécken.",
+  "dbx.copied": "Link kopéiert! Schéck e mam gedeelten Dossier op Dropbox un d'Famill.",
   "dbx.copiedShort": "Link kopéiert",
   "dbx.copyThis": "Kopéier dëse Link:",
   "dbx.disconnectConfirm": "Dropbox vun dësem Handy trennen? D'Lëscht bleift hei gespäichert.",
@@ -607,5 +607,9 @@
   "new.backup": "D'Lëscht als Fichier exportéieren an importéieren.",
   "new.updates": "Wann d'App opbleift, seet de Mochi dir Bescheed, wann et eng nei Versioun gëtt.",
   "new.currency": "Doheem gespäichert Präisser bleiwen an denger Wärung; ënnerwee benotze Sichen déi lokal.",
-  "legal.p19": "Fir Froen oder Mellunge maach en Issue op GitHub op: github.com/Marketto/mochi-spesa/issues. Issue sinn ëffentlech: schreif keng perséinlech Donnéeën."
+  "legal.p19": "Fir Froen oder Mellunge maach en Issue op GitHub op: github.com/Marketto/mochi-spesa/issues. Issue sinn ëffentlech: schreif keng perséinlech Donnéeën.",
+  "dbx.shareFirst": "Deel als éischt op Dropbox den Dossier {folder} mat deem, deen s du derbäisetze wëlls (um Site oder an der App vun Dropbox): de Link eleng gëtt keen Accès op d'Lëscht.",
+  "dbx.shareText": "Eis Akafslëscht am Mochi Spesa. Akzeptéier als éischt op Dropbox den Dossier {folder}, deen ech mat dir gedeelt hunn, a maach dann dëse Link op:",
+  "dbx.connectNow": "Astellunge gespäichert. Mell dech elo mat dengem eegene Kont bei Dropbox un: den Dossier {folder} muss scho mat dir gedeelt an akzeptéiert sinn.",
+  "sync.notShared": "De Fichier vun der Lëscht ass net an dengem Dropbox. Fro, datt den Dossier {folder} mat dir gedeelt gëtt, akzeptéier en op Dropbox a probéier nach eng Kéier."
 }

@@ -122,10 +122,10 @@
   "dbx.connect": "Connecter Dropbox",
   "dbx.reconnect": "Reconnecter Dropbox",
   "dbx.disconnect": "Déconnecter",
-  "dbx.share": "Copier le lien pour la famille",
+  "dbx.share": "Envoyer le lien à la famille",
   "dbx.needKey": "Saisis d'abord la clé d'application Dropbox.",
   "dbx.redirecting": "Direction Dropbox pour autoriser…",
-  "dbx.copied": "Lien copié ! Envoie-le à ta famille : en l'ouvrant, tout sera prêt, il suffira de toucher « Connecter Dropbox ».",
+  "dbx.copied": "Lien copié ! Envoie-le à la famille avec le dossier partagé sur Dropbox.",
   "dbx.copiedShort": "Lien copié",
   "dbx.copyThis": "Copie ce lien :",
   "dbx.disconnectConfirm": "Déconnecter Dropbox de ce téléphone ? La liste reste enregistrée ici.",
@@ -607,5 +607,9 @@
   "new.backup": "Exporte et importe la liste dans un fichier.",
   "new.updates": "Si l'app reste ouverte, Mochi te prévient quand une nouvelle version est là.",
   "new.currency": "Les prix enregistrés à la maison restent dans ta devise ; hors de chez toi, les recherches utilisent la devise locale.",
-  "legal.p19": "Pour une question ou un signalement, ouvre une issue sur GitHub : github.com/Marketto/mochi-spesa/issues. Les issues sont publiques : n'y mets pas de données personnelles."
+  "legal.p19": "Pour une question ou un signalement, ouvre une issue sur GitHub : github.com/Marketto/mochi-spesa/issues. Les issues sont publiques : n'y mets pas de données personnelles.",
+  "dbx.shareFirst": "Partage d'abord sur Dropbox le dossier {folder} avec la personne à ajouter (site ou app Dropbox) : le lien seul ne donne pas accès à la liste.",
+  "dbx.shareText": "Notre liste de courses sur Mochi Spesa. Accepte d'abord sur Dropbox le dossier {folder} que je t'ai partagé, puis ouvre ce lien :",
+  "dbx.connectNow": "Configuration enregistrée. Connecte-toi maintenant à Dropbox avec ton compte : le dossier {folder} doit déjà être partagé avec toi et accepté.",
+  "sync.notShared": "Le fichier de la liste n'est pas dans ton Dropbox. Demande qu'on te partage le dossier {folder}, accepte-le sur Dropbox et réessaie."
 }

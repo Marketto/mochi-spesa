@@ -122,10 +122,10 @@
   "dbx.connect": "Dropbox'ı bağla",
   "dbx.reconnect": "Dropbox'ı yeniden bağla",
   "dbx.disconnect": "Bağlantıyı kes",
-  "dbx.share": "Aile için bağlantıyı kopyala",
+  "dbx.share": "Bağlantıyı aileye gönder",
   "dbx.needKey": "Önce Dropbox uygulama anahtarını gir.",
   "dbx.redirecting": "Yetkilendirme için Dropbox'a yönlendiriliyorsun…",
-  "dbx.copied": "Bağlantı kopyalandı! Ailene gönder: açtıklarında her şey hazır olur, sadece “Dropbox'ı bağla”ya dokunurlar.",
+  "dbx.copied": "Bağlantı kopyalandı! Dropbox'ta paylaşılan klasörle birlikte ailene gönder.",
   "dbx.copiedShort": "Bağlantı kopyalandı",
   "dbx.copyThis": "Bu bağlantıyı kopyala:",
   "dbx.disconnectConfirm": "Dropbox bu telefondan çıkarılsın mı? Liste burada kayıtlı kalır.",
@@ -607,5 +607,9 @@
   "new.backup": "Listeyi dosya olarak dışa ve içe aktar.",
   "new.updates": "Uygulama açık kalırsa yeni sürüm çıktığında Mochi haber verir.",
   "new.currency": "Evde kaydedilen fiyatlar senin para biriminde kalır; dışarıda aramalar yerel olanı kullanır.",
-  "legal.p19": "Sorular veya bildirimler için GitHub'da bir issue aç: github.com/Marketto/mochi-spesa/issues. Issue'lar herkese açıktır: kişisel veri yazma."
+  "legal.p19": "Sorular veya bildirimler için GitHub'da bir issue aç: github.com/Marketto/mochi-spesa/issues. Issue'lar herkese açıktır: kişisel veri yazma.",
+  "dbx.shareFirst": "Önce Dropbox'ta {folder} klasörünü eklemek istediğin kişiyle paylaş (Dropbox sitesinden veya uygulamasından): bağlantı tek başına listeye erişim vermez.",
+  "dbx.shareText": "Mochi Spesa'daki alışveriş listemiz. Önce Dropbox'ta seninle paylaştığım {folder} klasörünü kabul et, sonra bu bağlantıyı aç:",
+  "dbx.connectNow": "Ayarlar kaydedildi. Şimdi kendi hesabınla Dropbox'a giriş yap: {folder} klasörü seninle paylaşılmış ve kabul edilmiş olmalı.",
+  "sync.notShared": "Liste dosyası Dropbox'ında yok. {folder} klasörünün seninle paylaşılmasını iste, Dropbox'ta kabul et ve yeniden dene."
 }

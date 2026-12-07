@@ -11,7 +11,7 @@ import * as geo from "../geo.js";
 import * as chains from "../chains.js";
 import * as shops from "../shops.js";
 import * as serp from "../serp.js";
-import { $, BUILT_KEY, CUR_BY_COUNTRY, CURRENCIES, DBX_CFG_KEY, LOCAL_CFG, PROXY, applyAnim, confirmDlg, dbxCfg, esc, ic, lsSet, me, mochi, mutate, okProxy, save, setMe, setState, state, toast } from "./core.js";
+import { $, applyAnim, BUILT_KEY, confirmDlg, CUR_BY_COUNTRY, CURRENCIES, DBX_CFG_KEY, dbxCfg, esc, folderOf, ic, LOCAL_CFG, lsGet, lsSet, me, mochi, mutate, okProxy, PROXY, save, setMe, setState, state, toast } from "./core.js";
 import { openLegal, openNews, openWizard } from "./onboarding.js";
 import { kapMode } from "./pantry.js";
 import { renderBestHow, renderDb } from "./prices.js";
@@ -249,7 +249,8 @@ $("#f-dbx").addEventListener("submit", async e => {
   e.preventDefault();
   const appKey = BUILT_KEY || $("#dbx-key").value.trim(), path = normPath($("#dbx-path").value);
   if (!appKey) { $("#dbx-adv").open = true; $("#dbx-msg").textContent = t("dbx.needKey"); $("#dbx-key").focus(); return; }
-  lsSet(DBX_CFG_KEY, { appKey: BUILT_KEY ? "" : appKey, path });
+  const old = lsGet(DBX_CFG_KEY, null);
+  lsSet(DBX_CFG_KEY, { appKey: BUILT_KEY ? "" : appKey, path, ...(old?.fromLink && old.path === path ? { fromLink: true } : {}) });
   $("#dbx-msg").textContent = t("dbx.redirecting");
   await dbx.startAuth(appKey);
 });
@@ -261,6 +262,14 @@ $("#dbx-share").addEventListener("click", async () => {
   const c = { k: BUILT_KEY ? "" : $("#dbx-key").value.trim(), p: normPath($("#dbx-path").value), l: lang() };
   if (!BUILT_KEY && !c.k) { $("#dbx-adv").open = true; $("#dbx-msg").textContent = t("dbx.needKey"); return; }
   const link = dbx.redirectUri() + "#setup=" + btoa(unescape(encodeURIComponent(JSON.stringify(c)))); // solo app key, percorso e lingua: mai token
+  const folder = folderOf(c.p);
+  // il link da solo non dà accesso: la cartella va condivisa su Dropbox
+  $("#dbx-msg").textContent = t("dbx.shareFirst", { folder });
+  // menu «Condividi» del telefono (WhatsApp, Telegram…); se manca, si copia
+  if (navigator.share) {
+    try { await navigator.share({ title: "Mochi Spesa", text: t("dbx.shareText", { folder }), url: link }); return; }
+    catch (e) { if (e.name === "AbortError") return; }
+  }
   try { await navigator.clipboard.writeText(link); $("#dbx-msg").textContent = t("dbx.copied"); toast(t("dbx.copiedShort"), "copy"); }
   catch { $("#dbx-msg").innerHTML = `${esc(t("dbx.copyThis"))} <input readonly dir="ltr" value="${esc(link)}" aria-label="${esc(t("dbx.share"))}">`; }
 });

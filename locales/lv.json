@@ -122,10 +122,10 @@
   "dbx.connect": "Savienot Dropbox",
   "dbx.reconnect": "Savienot Dropbox no jauna",
   "dbx.disconnect": "Atvienot",
-  "dbx.share": "Kopēt saiti ģimenei",
+  "dbx.share": "Sūtīt saiti ģimenei",
   "dbx.needKey": "Vispirms ievadi Dropbox lietotnes atslēgu.",
   "dbx.redirecting": "Novirzu uz Dropbox autorizācijai…",
-  "dbx.copied": "Saite nokopēta! Nosūti to ģimenei: atverot viss būs gatavs, atliks tikai pieskarties “Savienot Dropbox”.",
+  "dbx.copied": "Saite nokopēta! Nosūti to ģimenei kopā ar Dropbox kopīgoto mapi.",
   "dbx.copiedShort": "Saite nokopēta",
   "dbx.copyThis": "Nokopē šo saiti:",
   "dbx.disconnectConfirm": "Atvienot Dropbox šajā tālrunī? Saraksts paliks saglabāts šeit.",
@@ -607,5 +607,9 @@
   "new.backup": "Saraksta eksports un imports failā.",
   "new.updates": "Ja lietotne paliek atvērta, Mochi paziņo par jaunu versiju.",
   "new.currency": "Mājās saglabātās cenas paliek tavā valūtā; ārpus mājām meklēšana izmanto vietējo.",
-  "legal.p19": "Jautājumiem vai ziņojumiem atver issue GitHub: github.com/Marketto/mochi-spesa/issues. Issue ir publiski: neraksti personas datus."
+  "legal.p19": "Jautājumiem vai ziņojumiem atver issue GitHub: github.com/Marketto/mochi-spesa/issues. Issue ir publiski: neraksti personas datus.",
+  "dbx.shareFirst": "Vispirms Dropbox kopīgo mapi {folder} ar to, ko gribi pievienot (Dropbox vietnē vai lietotnē): saite viena pati nedod piekļuvi sarakstam.",
+  "dbx.shareText": "Mūsu iepirkumu saraksts Mochi Spesa. Vispirms Dropbox pieņem mapi {folder}, ko ar tevi kopīgoju, tad atver šo saiti:",
+  "dbx.connectNow": "Iestatījumi saglabāti. Tagad pieslēdzies Dropbox ar savu kontu: mapei {folder} jau jābūt ar tevi kopīgotai un pieņemtai.",
+  "sync.notShared": "Saraksta faila nav tavā Dropbox. Palūdz kopīgot ar tevi mapi {folder}, pieņem to Dropbox un mēģini vēlreiz."
 }
