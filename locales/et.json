@@ -632,5 +632,21 @@
   "phr.carezza": "Kui mõnus ♡|Nurr-nurr~ ♪",
   "phr.abbraccio": "Suur-suur kallistus ♡|Kalli! ♡",
   "phr.pausa": "Kas vajad veel midagi? ✿|Ma olen siin ♡",
-  "phr.nanna": "Teen väikese uinaku… zzz|Ärata mind, millal tahad ♡"
+  "phr.nanna": "Teen väikese uinaku… zzz|Ärata mind, millal tahad ♡",
+  "bg.title": "Kas jätkan ka väljaspool rakendust?",
+  "bg.body": "Kui vahetad rakendust või lülitad ekraani välja, loen reklaamlehti edasi ja annan teada, kui olen valmis. Selleks mängib kuuldamatu heli.",
+  "bg.yes": "Jah, jätka",
+  "bg.no": "Ei, aitäh",
+  "bg.ios": "iPhone'is jää rakendusse, kuni olen valmis: väljaspool seda töö peatub.",
+  "bg.working": "Töötan…",
+  "bg.done": "Valmis!",
+  "bg.row": "Väljaspool rakendust",
+  "bg.change": "Muuda",
+  "bg.state.ios": "iPhone'is peatub töö väljaspool rakendust.",
+  "bg.state.ask": "Küsin esimese pika töö juures.",
+  "bg.state.no": "Peatun, kuni tagasi tuled.",
+  "bg.state.yes": "Jätkan ja annan lõpus teada.",
+  "bg.state.yes-no-notes": "Jätkan, aga teavitused on blokeeritud: ei saa teada anda.",
+  "new.mascot": "Mochi on elavam: jälgib sõrme, nurrub, kallistab ja tal on uued ilmed",
+  "new.background": "Pikad reklaamlehed jätkuvad ka siis, kui vahetad rakendust või lülitad ekraani välja (kui soovid)"
 }

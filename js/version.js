@@ -3,10 +3,14 @@
 // (icona + chiave di traduzione "new.*" in tutti i file locales/*.json).
 // Se cambiano privacy o condizioni d'uso, alza anche POLICY_VERSION: verrà chiesta di nuovo l'accettazione.
 
-export const APP_VERSION = "2.8.0";
+export const APP_VERSION = "2.9.0";
 export const POLICY_VERSION = "2026-11-22b";
 
 export const CHANGELOG = [
+  { v: "2.9.0", items: [
+    ["heart", "new.mascot"],
+    ["phone", "new.background"],
+  ] },
   { v: "2.6.0", items: [
     ["save", "new.backup"],
     ["refresh", "new.updates"],

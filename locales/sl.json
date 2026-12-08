@@ -632,5 +632,21 @@
   "phr.carezza": "Kako lepo ♡|Pred pred~ ♪",
   "phr.abbraccio": "Velik velik objem ♡|Stisk! ♡",
   "phr.pausa": "Potrebuješ še kaj? ✿|Tukaj sem ♡",
-  "phr.nanna": "Malo bom zadremala… zzz|Zbudi me, kadar hočeš ♡"
+  "phr.nanna": "Malo bom zadremala… zzz|Zbudi me, kadar hočeš ♡",
+  "bg.title": "Naj nadaljujem tudi zunaj aplikacije?",
+  "bg.body": "Če preklopiš v drugo aplikacijo ali ugasneš zaslon, nadaljujem z branjem letakov in ti sporočim, ko končam. Za to predvajam neslišen zvok.",
+  "bg.yes": "Da, nadaljuj",
+  "bg.no": "Ne, hvala",
+  "bg.ios": "Na iPhonu ostani v aplikaciji, dokler ne končam: zunaj nje se delo ustavi.",
+  "bg.working": "Delam…",
+  "bg.done": "Končano!",
+  "bg.row": "Zunaj aplikacije",
+  "bg.change": "Spremeni",
+  "bg.state.ios": "Na iPhonu se delo zunaj aplikacije ustavi.",
+  "bg.state.ask": "Vprašam te pri prvem dolgem opravilu.",
+  "bg.state.no": "Ustavim se, dokler se ne vrneš.",
+  "bg.state.yes": "Nadaljujem in ti sporočim na koncu.",
+  "bg.state.yes-no-notes": "Nadaljujem, a obvestila so blokirana: ne morem ti sporočiti.",
+  "new.mascot": "Mochi je bolj živahna: sledi prstu, prede, te objame in ima nove izraze",
+  "new.background": "Dolgi letaki se nadaljujejo, tudi če zamenjaš aplikacijo ali ugasneš zaslon (če želiš)"
 }

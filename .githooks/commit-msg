@@ -1,0 +1,3 @@
+#!/bin/sh
+# Regola sulle firme dei commit (tools/commit-policy.json, se c'è).
+exec node tools/commit-policy.mjs --message "$1"

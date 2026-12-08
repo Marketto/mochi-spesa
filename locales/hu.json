@@ -632,5 +632,21 @@
   "phr.carezza": "De jó ♡|Dorombolás~ ♪",
   "phr.abbraccio": "Egy nagy-nagy ölelés ♡|Szoritás! ♡",
   "phr.pausa": "Kell még valami? ✿|Itt vagyok ♡",
-  "phr.nanna": "Szundítok egyet… zzz|Ébressz fel, amikor akarsz ♡"
+  "phr.nanna": "Szundítok egyet… zzz|Ébressz fel, amikor akarsz ♡",
+  "bg.title": "Folytassam az alkalmazáson kívül is?",
+  "bg.body": "Ha másik alkalmazásra váltasz vagy kikapcsolod a képernyőt, tovább olvasom a szórólapokat, és szólok, ha kész vagyok. Ehhez egy nem hallható hangot játszom.",
+  "bg.yes": "Igen, folytasd",
+  "bg.no": "Nem, köszönöm",
+  "bg.ios": "iPhone-on maradj az alkalmazásban, amíg végzek: azon kívül a munka leáll.",
+  "bg.working": "Dolgozom…",
+  "bg.done": "Kész!",
+  "bg.row": "Az alkalmazáson kívül",
+  "bg.change": "Módosítás",
+  "bg.state.ios": "iPhone-on a munka leáll az alkalmazáson kívül.",
+  "bg.state.ask": "Az első hosszú feladatnál megkérdezem.",
+  "bg.state.no": "Megállok, amíg vissza nem jössz.",
+  "bg.state.yes": "Folytatom, és a végén szólok.",
+  "bg.state.yes-no-notes": "Folytatom, de az értesítések le vannak tiltva: nem tudok szólni.",
+  "new.mascot": "Mochi élénkebb lett: követi az ujjad, dorombol, megölel, és új arckifejezései vannak",
+  "new.background": "A hosszú szórólapok akkor is folytatódnak, ha alkalmazást váltasz vagy kikapcsolod a képernyőt (ha szeretnéd)"
 }

@@ -1,5 +1,6 @@
 // Guida sugli elementi veri: ogni passo evidenzia un elemento con una nuvoletta di Mochi.
-// Al primo avvio dopo la presentazione; pulsante «?» in alto per rivederla.
+// Al primo avvio dopo la presentazione; pulsante «?» in alto per rivederla. R13: il riquadro segue l'elemento
+// a ogni fotogramma (place/topBars/track dal modello di app-forge).
 // Funzione nuova visibile = un passo nuovo qui con v = la versione che la porta: dopo l'aggiornamento si vedono solo quelli.
 import { t } from "./i18n.js";
 
@@ -21,6 +22,36 @@ export const pick = (seen, current, steps = STEPS) => steps.filter(s => cmp(s.v,
 export const seen = () => { try { return localStorage.getItem(KEY) || ""; } catch { return ""; } };
 export const markSeen = v => { try { localStorage.setItem(KEY, v); } catch {} };
 
+/**
+ * Posizione del riquadro di focus e della scheda (funzione pura, testata).
+ * rect: elemento; view: {w, h, top} area visibile (top = altezza delle barre fisse in alto);
+ * card: {w, h}. La scheda va sotto o sopra senza coprire l'elemento; se non c'è spazio, sul lato più grande.
+ */
+export function place(rect, view, card, { pad = 8, gap = 12, margin = 12 } = {}) {
+  const hole = {
+    left: Math.max(margin / 2, rect.left - pad), top: Math.max(view.top, rect.top - pad),
+    right: Math.min(view.w - margin / 2, rect.right + pad), bottom: Math.min(view.h, rect.bottom + pad),
+  };
+  hole.width = Math.max(0, hole.right - hole.left); hole.height = Math.max(0, hole.bottom - hole.top);
+  const below = view.h - margin - (hole.bottom + gap), above = hole.top - gap - (view.top + margin);
+  let side, top;
+  if (card.h <= below) { side = "below"; top = hole.bottom + gap; }
+  else if (card.h <= above) { side = "above"; top = hole.top - gap - card.h; }
+  else { side = below >= above ? "below" : "above"; top = side === "below" ? view.h - margin - card.h : view.top + margin; } // copre il meno possibile
+  top = Math.max(view.top + margin, Math.min(top, view.h - margin - card.h));
+  return { hole, card: { top, side } };
+}
+/** Altezza delle barre fisse o «sticky» in cima (esclusa la guida e la barra che contiene l'elemento stesso). */
+export function topBars(skip, target) {
+  let h = 0;
+  for (const el of document.elementsFromPoint(innerWidth / 2, 2)) {
+    if (skip?.contains(el) || (target && el.contains(target))) continue;
+    const st = getComputedStyle(el).position;
+    if (st === "fixed" || st === "sticky") h = Math.max(h, el.getBoundingClientRect().bottom);
+  }
+  return Math.max(0, Math.min(h, innerHeight / 3));
+}
+
 let open = false;
 export function runTour(steps, { mascotSvg = "", motion = () => true, onEnd } = {}) {
   if (!steps.length || open) return;
@@ -32,15 +63,21 @@ export function runTour(steps, { mascotSvg = "", motion = () => true, onEnd } = 
     <div class="tour-btns"><button type="button" class="btn ghost" data-t="skip"></button><button type="button" class="btn ghost" data-t="prev"></button><button type="button" class="btn primary" data-t="next"></button></div></div>`;
   document.body.append(box);
   const hole = box.querySelector(".tour-hole"), card = box.querySelector(".tour-card"), $ = s => box.querySelector(s);
-  let i = 0, cur = null; const back = document.activeElement;
-  function place() { // segue l'elemento anche durante lo scorrimento
-    if (!cur) return;
-    const r = cur.getBoundingClientRect(), pad = 6;
-    Object.assign(hole.style, { display: "block", left: r.left - pad + "px", top: r.top - pad + "px", width: r.width + pad * 2 + "px", height: r.height + pad * 2 + "px" });
-    const h = card.offsetHeight || 200, below = r.bottom + pad + 14 + h < innerHeight;
-    card.style.top = below ? r.bottom + pad + 14 + "px" : Math.max(12, r.top - pad - 14 - h) + "px";
-    box.classList.add("spot");
+  let i = 0, raf = 0, target = null; const back = document.activeElement;
+  // Il riquadro segue l'elemento a ogni fotogramma finché il passo è aperto: scorrimento in corso,
+  // barre che compaiono, nuvolette, tastiera, rotazione… non lo sfalsano mai.
+  const vv = () => window.visualViewport;
+  function track() {
+    raf = requestAnimationFrame(track);
+    if (!target || !target.isConnected) return;
+    const r = target.getBoundingClientRect();
+    const v = { w: vv()?.width || innerWidth, h: vv()?.height || innerHeight, top: topBars(box, target) };
+    const { hole: hp, card: c } = place(r, v, { w: card.offsetWidth, h: card.offsetHeight });
+    const px = n => Math.round(n) + "px";
+    Object.assign(hole.style, { display: "block", left: px(hp.left), top: px(hp.top), width: px(hp.width), height: px(hp.height) });
+    card.style.top = px(c.top); card.dataset.side = c.side;
   }
+  const stopTrack = () => { cancelAnimationFrame(raf); raf = 0; };
 
   async function show(dir = 1) {
     const s = steps[i], el = s.sel && document.querySelector(s.sel);
@@ -55,20 +92,22 @@ export function runTour(steps, { mascotSvg = "", motion = () => true, onEnd } = 
     $('[data-t="prev"]').textContent = t("tour.prev");
     $('[data-t="skip"]').textContent = t("tour.skip");
     if (el) {
-      el.scrollIntoView({ block: "center", behavior: motion() ? "smooth" : "auto" });
-      cur = el; place();
-      await new Promise(r => setTimeout(r, motion() ? 350 : 0));
-      place();
-    } else { cur = null; hole.style.display = "none"; card.style.top = ""; box.classList.remove("spot"); }
+      target = el; box.classList.add("spot");
+      // Lascia spazio per le barre fisse in alto e per la scheda sotto l'elemento.
+      const bars = topBars(box, el), r = el.getBoundingClientRect(), room = innerHeight - bars - card.offsetHeight - 40;
+      const y = r.height <= room ? r.top - bars - Math.max(16, (room - r.height) / 2) : r.top - bars - 16;
+      scrollBy({ top: y, behavior: motion() ? "smooth" : "auto" });
+      if (!raf) track();
+    } else { target = null; stopTrack(); hole.style.display = "none"; card.style.top = ""; delete card.dataset.side; box.classList.remove("spot"); }
     if (motion()) { card.classList.remove("pop"); void card.offsetWidth; card.classList.add("pop"); }
     $('[data-t="next"]').focus();
   }
-  function end() { box.remove(); open = false; removeEventListener("keydown", key, true); removeEventListener("resize", re); removeEventListener("scroll", place, true); back?.focus?.(); onEnd?.(); }
+  function end() { stopTrack(); box.remove(); open = false; removeEventListener("keydown", key, true); removeEventListener("resize", re); back?.focus?.(); onEnd?.(); }
   function key(e) {
     if (e.key === "Escape") { e.preventDefault(); end(); }
     if (e.key === "Tab") { const f = [...card.querySelectorAll("button:not([hidden])")], a = f.indexOf(document.activeElement); e.preventDefault(); f[(a + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus(); }
   }
-  const re = () => show(0);
+  const re = () => { if (!target) show(0); }; // con un elemento il riquadro lo segue già da solo
   box.addEventListener("click", e => {
     const b = e.target.closest("[data-t]"); if (!b) return;
     if (b.dataset.t === "skip") return end();
@@ -76,6 +115,6 @@ export function runTour(steps, { mascotSvg = "", motion = () => true, onEnd } = 
     if (++i >= steps.length) return end();
     show(1);
   });
-  addEventListener("keydown", key, true); addEventListener("resize", re); addEventListener("scroll", place, true);
+  addEventListener("keydown", key, true); addEventListener("resize", re);
   show(1);
 }

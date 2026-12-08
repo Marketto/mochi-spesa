@@ -632,5 +632,21 @@
   "phr.carezza": "To je príjemné ♡|Vrrr vrrr~ ♪",
   "phr.abbraccio": "Veľké veľké objatie ♡|Muck! ♡",
   "phr.pausa": "Potrebuješ ešte niečo? ✿|Som tu ♡",
-  "phr.nanna": "Dám si šlofíka… zzz|Zobuď ma, kedy chceš ♡"
+  "phr.nanna": "Dám si šlofíka… zzz|Zobuď ma, kedy chceš ♡",
+  "bg.title": "Pokračovať aj mimo aplikácie?",
+  "bg.body": "Keď prepneš aplikáciu alebo vypneš obrazovku, budem ďalej čítať letáky a dám vedieť, keď skončím. Kvôli tomu hrá nepočuteľný zvuk.",
+  "bg.yes": "Áno, pokračuj",
+  "bg.no": "Nie, ďakujem",
+  "bg.ios": "Na iPhone zostaň v aplikácii, kým neskončím: mimo nej sa práca zastaví.",
+  "bg.working": "Pracujem…",
+  "bg.done": "Hotovo!",
+  "bg.row": "Mimo aplikácie",
+  "bg.change": "Zmeniť",
+  "bg.state.ios": "Na iPhone sa práca mimo aplikácie zastaví.",
+  "bg.state.ask": "Opýtam sa pri prvej dlhej úlohe.",
+  "bg.state.no": "Zastavím sa, kým sa nevrátiš.",
+  "bg.state.yes": "Pokračujem a na konci dám vedieť.",
+  "bg.state.yes-no-notes": "Pokračujem, ale upozornenia sú zablokované: nemôžem dať vedieť.",
+  "new.mascot": "Mochi je živšia: sleduje prst, pradie, objíma a má nové výrazy",
+  "new.background": "Dlhé letáky pokračujú, aj keď prepneš aplikáciu alebo vypneš obrazovku (ak chceš)"
 }

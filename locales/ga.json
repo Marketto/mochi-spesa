@@ -632,5 +632,21 @@
   "phr.carezza": "Nach deas é ♡|Crónán~ ♪",
   "phr.abbraccio": "Barróg mhór mhór ♡|Fáisc! ♡",
   "phr.pausa": "An bhfuil aon rud eile uait? ✿|Táim anseo ♡",
-  "phr.nanna": "Néal beag codlata… zzz|Dúisigh mé uair ar bith ♡"
+  "phr.nanna": "Néal beag codlata… zzz|Dúisigh mé uair ar bith ♡",
+  "bg.title": "An leanfaidh mé ar aghaidh lasmuigh den aip?",
+  "bg.body": "Má athraíonn tú aip nó má mhúchann tú an scáileán, leanfaidh mé ag léamh na mbileog agus inseoidh mé duit nuair a bheidh mé réidh. Chuige sin seinnim fuaim nach gcloistear.",
+  "bg.yes": "Leanfaidh, ar aghaidh",
+  "bg.no": "Ní leanfaidh, go raibh maith agat",
+  "bg.ios": "Ar iPhone fan san aip go mbeidh mé réidh: lasmuigh di stopann an obair.",
+  "bg.working": "Ag obair…",
+  "bg.done": "Réidh!",
+  "bg.row": "Lasmuigh den aip",
+  "bg.change": "Athraigh",
+  "bg.state.ios": "Ar iPhone stopann an obair lasmuigh den aip.",
+  "bg.state.ask": "Fiafróidh mé díot ag an gcéad tasc fada.",
+  "bg.state.no": "Stopaim go bhfillfidh tú.",
+  "bg.state.yes": "Leanaim ar aghaidh agus inseoidh mé duit ag an deireadh.",
+  "bg.state.yes-no-notes": "Leanaim ar aghaidh, ach tá fógraí blocáilte: ní féidir liom insint duit.",
+  "new.mascot": "Tá Mochi níos beoga: leanann sí do mhéar, déanann crónán, tugann barróg duit agus tá gnúiseanna nua aici",
+  "new.background": "Leanann bileoga fada ar aghaidh fiú má athraíonn tú aip nó má mhúchann tú an scáileán (más mian leat)"
 }

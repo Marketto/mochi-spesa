@@ -2,7 +2,7 @@
 // dai volantini che legge, dagli inserimenti a mano e dalle valutazioni. Resta solo sul telefono.
 import { norm } from "./pantry.js";
 import { hash } from "./util.js";
-import { matches } from "./openprices.js";
+import { matches } from "../openprices.js";
 
 const DB = "mochi-prezzi", STORE = "prezzi";
 let dbp = null, cache = null;

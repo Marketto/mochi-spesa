@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { qtyOf, withUnit, rank, fromShare, groupOf } from "../js/best.js";
+import { qtyOf, withUnit, rank, fromShare, groupOf } from "../js/logic/best.js";
 
 test("quantità dal nome", () => {
   assert.deepEqual(qtyOf("Finish Quantum 40 pz"), { q: 40, unita: "pezzi" });
@@ -32,13 +32,13 @@ test("testo condiviso da Amazon", () => {
     { q: "Finish Quantum Ultimate, Pastiglie Lavastoviglie, 60 Capsule", url: "https://amzn.eu/d/abc123" });
   assert.deepEqual(fromShare("", "", "https://amzn.eu/d/x"), { q: "", url: "https://amzn.eu/d/x" });
 });
-import { variants } from "../js/best.js";
+import { variants } from "../js/logic/best.js";
 test("sinonimi", () => {
   const v = variants("pod lavastoviglie");
   assert.ok(v.includes("caps lavastoviglie")); assert.equal(v[0], "pod lavastoviglie"); assert.ok(v.length <= 8);
   assert.deepEqual(variants("latte"), ["latte"]);
 });
-import { sameType, formatsOf } from "../js/best.js";
+import { sameType, formatsOf } from "../js/logic/best.js";
 test("pod e pastiglie non si mescolano", () => {
   assert.deepEqual(formatsOf("Pod lavastoviglie"), ["pod"]);
   assert.ok(!sameType("pod lavastoviglie", "Finish Quantum pastiglie 40 pz"));
@@ -49,7 +49,7 @@ test("pod e pastiglie non si mescolano", () => {
   assert.deepEqual(rank([{ negozio: "A", nome: "Pastiglie 40 pz", prezzo: 4 }, { negozio: "B", nome: "Caps 30 pz", prezzo: 5 }], "pod").righe.map(r => r.negozio), ["B"]);
 });
 
-import { chainName, inRange } from "../js/best.js";
+import { chainName, inRange } from "../js/logic/best.js";
 test("catena senza aggregatore e filtro raggio", () => {
   assert.equal(chainName("DoveConviene (Penny)"), "Penny");
   assert.equal(chainName("PromoQui - Conad"), "Conad");

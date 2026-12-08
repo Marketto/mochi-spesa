@@ -1,20 +1,21 @@
 import { getTheme, applyTheme } from "./theme.js";
 import { frase } from "./mascot.js";
 import { catId, iconOf, ORDER, parseAdd } from "./categories.js";
-import { live } from "./store.js";
+import { live } from "./logic/store.js";
 import { t, setLang, detect, lang, locale, LANGS } from "./i18n.js";
 import { APP_VERSION, novitaDopo } from "./version.js";
 import * as dbx from "./dropbox.js";
 import * as ai from "./ai/index.js";
 import * as voice from "./voice.js";
-import { amazonSearch } from "./amazon.js";
+import { amazonSearch } from "./logic/amazon.js";
 import { $, amzLink, amzOn, amzSaved, applyAnim, BUILT_KEY, confetti, confirmDlg, connectDropbox, curSymbol, DBX_CFG_KEY, esc, folderOf, hadState, ic, lsGet, lsSet, me, mochi, money, mutate, paese, perUnit, quando, safeUrl, seen, selectTab, setMe, sparkles, state, tabs, toast } from "./ui/core.js";
 import { WIZ, openNews, openWizard, policyOk, startTour } from "./ui/onboarding.js";
 import { OP_CREDIT, addToList, checkHome, checkKapibo, editQty, placeName, renderPantry, shortDate, takenFromStore } from "./ui/pantry.js";
 import { initPrices, renderBestHow, renderDb, renderFlyerBest, renderPrefs } from "./ui/prices.js";
-import * as pricedb from "./pricedb.js";
+import * as pricedb from "./logic/pricedb.js";
 import * as flyer from "./flyer.js";
 import { fillSettings, normPath, resumeInvite, settingsDirty } from "./ui/settings.js";
+import { watchUpdates } from "./update.js";
 import { away, AWAY_KEY, fillCountry, usaPosizione } from "./ui/location.js";
 import { scheduleSync, sync, syncSet } from "./ui/sync.js";
 import { setHooks } from "./ui/core.js";
@@ -358,28 +359,5 @@ export function renderInstall() {
     } else afterPolicy();
   }
 
-  if ("serviceWorker" in navigator && location.protocol === "https:") watchUpdates();
+  if ("serviceWorker" in navigator && location.protocol === "https:") watchUpdates({ busy: () => settingsDirty || flyer.busy() });
 })();
-
-// ---------- AGGIORNAMENTI ----------
-// L'app aperta a lungo controlla ogni ora (e quando torna in primo piano) se c'è una versione nuova.
-// Il service worker nuovo prende subito il controllo: si avvisa con un pulsante «Ricarica»; se l'app va in
-// secondo piano senza lavoro in sospeso, si ricarica da sola al ritorno.
-function watchUpdates() {
-  const hadController = !!navigator.serviceWorker.controller;
-  let pending = false;
-  navigator.serviceWorker.register("sw.js").then(reg => {
-    setInterval(() => reg.update().catch(() => {}), 3600e3);
-    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });
-  }).catch(() => {});
-  navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (!hadController || pending) return; // prima installazione: niente da ricaricare
-    pending = true;
-    toast(t("upd.ready"), "magic", { label: t("upd.reload"), icon: "refresh", run: () => location.reload() });
-  });
-  document.addEventListener("visibilitychange", () => {
-    if (pending && document.visibilityState === "visible" && !settingsDirty && !flyer.busy()) location.reload();
-  });
-}
-
-

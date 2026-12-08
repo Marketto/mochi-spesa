@@ -632,5 +632,21 @@
   "phr.carezza": "Kemm hu sabiħ ♡|Purr purr~ ♪",
   "phr.abbraccio": "Tgħanniqa kbira kbira ♡|Squish! ♡",
   "phr.pausa": "Għandek bżonn xi ħaġa oħra? ✿|Jien hawn ♡",
-  "phr.nanna": "Se nieħu għafsa ta' rqad… zzz|Qajjimni meta trid ♡"
+  "phr.nanna": "Se nieħu għafsa ta' rqad… zzz|Qajjimni meta trid ♡",
+  "bg.title": "Inkompli anke barra mill-app?",
+  "bg.body": "Jekk taqleb għal app oħra jew titfi l-iskrin, inkompli naqra l-fuljetti u ngħidlek meta nispiċċa. Għal dan indoqq ħoss li ma jinstemax.",
+  "bg.yes": "Iva, kompli",
+  "bg.no": "Le, grazzi",
+  "bg.ios": "Fuq iPhone ibqa' fl-app sakemm nispiċċa: barra minnha x-xogħol jieqaf.",
+  "bg.working": "Qed naħdem…",
+  "bg.done": "Lest!",
+  "bg.row": "Barra mill-app",
+  "bg.change": "Ibdel",
+  "bg.state.ios": "Fuq iPhone ix-xogħol jieqaf barra mill-app.",
+  "bg.state.ask": "Nistaqsik fl-ewwel xogħol twil.",
+  "bg.state.no": "Nieqaf sakemm terġa' lura.",
+  "bg.state.yes": "Inkompli u ngħidlek fl-aħħar.",
+  "bg.state.yes-no-notes": "Inkompli, iżda n-notifiki huma mblukkati: ma nistax ngħidlek.",
+  "new.mascot": "Mochi hi aktar ħajja: issegwi subgħajk, tagħmel purr, tgħannqek u għandha espressjonijiet ġodda",
+  "new.background": "Il-fuljetti twal ikomplu anke jekk taqleb app jew titfi l-iskrin (jekk trid)"
 }

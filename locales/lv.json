@@ -632,5 +632,21 @@
   "phr.carezza": "Cik jauki ♡|Murr murr~ ♪",
   "phr.abbraccio": "Liels liels apskāviens ♡|Spied! ♡",
   "phr.pausa": "Vajag vēl kaut ko? ✿|Es esmu šeit ♡",
-  "phr.nanna": "Nedaudz nosnaudīšos… zzz|Pamodini, kad vien gribi ♡"
+  "phr.nanna": "Nedaudz nosnaudīšos… zzz|Pamodini, kad vien gribi ♡",
+  "bg.title": "Turpināt arī ārpus lietotnes?",
+  "bg.body": "Ja pārslēgsies uz citu lietotni vai izslēgsi ekrānu, turpināšu lasīt bukletus un paziņošu, kad būšu beigusi. Tam atskaņoju nedzirdamu skaņu.",
+  "bg.yes": "Jā, turpini",
+  "bg.no": "Nē, paldies",
+  "bg.ios": "iPhone tālrunī paliec lietotnē, līdz beigšu: ārpus tās darbs apstājas.",
+  "bg.working": "Strādāju…",
+  "bg.done": "Gatavs!",
+  "bg.row": "Ārpus lietotnes",
+  "bg.change": "Mainīt",
+  "bg.state.ios": "iPhone tālrunī darbs apstājas ārpus lietotnes.",
+  "bg.state.ask": "Pajautāšu pirmā garā darba laikā.",
+  "bg.state.no": "Apstājos, līdz atgriezīsies.",
+  "bg.state.yes": "Turpinu un paziņošu beigās.",
+  "bg.state.yes-no-notes": "Turpinu, bet paziņojumi ir bloķēti: nevaru paziņot.",
+  "new.mascot": "Mochi ir dzīvīgāka: seko pirkstam, murrā, apskauj un viņai ir jaunas sejas izteiksmes",
+  "new.background": "Gari bukleti turpinās, pat ja pārslēdz lietotni vai izslēdz ekrānu (ja vēlies)"
 }

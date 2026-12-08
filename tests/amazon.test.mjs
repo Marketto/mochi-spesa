@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { amazonHost, amazonSearch, isAmazon } from "../js/amazon.js";
+import { amazonHost, amazonSearch, isAmazon } from "../js/logic/amazon.js";
 test("dominio Amazon dal paese della posizione, non dalla lingua", () => {
   assert.equal(amazonHost("it"), "www.amazon.it");
   assert.equal(amazonHost("IT"), "www.amazon.it");

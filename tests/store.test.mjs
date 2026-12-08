@@ -1,7 +1,7 @@
 // Test: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { merge, emptyState, same, live, TOMBSTONE_MS } from "../js/store.js";
+import { merge, emptyState, same, live, TOMBSTONE_MS } from "../js/logic/store.js";
 import { parseAdd, catOf, catId } from "../js/categories.js";
 
 const base = () => ({ ...emptyState(), items: {} });

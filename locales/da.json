@@ -632,5 +632,21 @@
   "phr.carezza": "Hvor dejligt ♡|Spind spind~ ♪",
   "phr.abbraccio": "Et kæmpe kram ♡|Knus! ♡",
   "phr.pausa": "Skal du bruge mere? ✿|Jeg er her ♡",
-  "phr.nanna": "Jeg tager en lur… zzz|Væk mig når som helst ♡"
+  "phr.nanna": "Jeg tager en lur… zzz|Væk mig når som helst ♡",
+  "bg.title": "Fortsætte også uden for appen?",
+  "bg.body": "Hvis du skifter app eller slukker skærmen, læser jeg videre i tilbudsaviserne og giver besked, når jeg er færdig. Til det afspiller jeg en lyd, der ikke kan høres.",
+  "bg.yes": "Ja, fortsæt",
+  "bg.no": "Nej tak",
+  "bg.ios": "På iPhone skal du blive i appen, til jeg er færdig: uden for appen stopper arbejdet.",
+  "bg.working": "Arbejder…",
+  "bg.done": "Færdig!",
+  "bg.row": "Uden for appen",
+  "bg.change": "Skift",
+  "bg.state.ios": "På iPhone stopper arbejdet uden for appen.",
+  "bg.state.ask": "Jeg spørger ved den første lange opgave.",
+  "bg.state.no": "Jeg holder pause, til du kommer tilbage.",
+  "bg.state.yes": "Jeg fortsætter og giver besked til sidst.",
+  "bg.state.yes-no-notes": "Jeg fortsætter, men notifikationer er blokeret: jeg kan ikke give besked.",
+  "new.mascot": "Mochi er mere levende: følger din finger, spinder, krammer dig og har nye ansigtsudtryk",
+  "new.background": "Lange tilbudsaviser fortsætter, selv om du skifter app eller slukker skærmen (hvis du vil)"
 }

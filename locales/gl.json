@@ -632,5 +632,21 @@
   "phr.carezza": "Que gustiño ♡|Ronroneo~ ♪",
   "phr.abbraccio": "Unha aperta enorme ♡|Squish! ♡",
   "phr.pausa": "Precisas algo máis? ✿|Aquí estou ♡",
-  "phr.nanna": "Boto unha sestiña… zzz|Despertame cando queiras ♡"
+  "phr.nanna": "Boto unha sestiña… zzz|Despertame cando queiras ♡",
+  "bg.title": "Continúo tamén fóra da app?",
+  "bg.body": "Se cambias de app ou apagas a pantalla, sigo lendo os folletos e aviso cando remate. Para iso manteño un audio que non se oe.",
+  "bg.yes": "Si, continúa",
+  "bg.no": "Non, grazas",
+  "bg.ios": "No iPhone queda na app ata que remate: fóra dela o traballo detense.",
+  "bg.working": "Traballando…",
+  "bg.done": "Rematei!",
+  "bg.row": "Fóra da app",
+  "bg.change": "Cambiar",
+  "bg.state.ios": "No iPhone o traballo detense fóra da app.",
+  "bg.state.ask": "Pregúntocho na primeira tarefa longa.",
+  "bg.state.no": "Detéñome ata que volvas.",
+  "bg.state.yes": "Continúo e aviso ao final.",
+  "bg.state.yes-no-notes": "Continúo, pero as notificacións están bloqueadas: non podo avisarte.",
+  "new.mascot": "Mochi está máis viva: segue o teu dedo, ronronea, abrázate e ten novas expresións",
+  "new.background": "Os folletos longos continúan aínda que cambies de app ou apagues a pantalla (se queres)"
 }

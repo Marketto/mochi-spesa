@@ -1,9 +1,9 @@
 // Service worker: l'app funziona anche offline (al supermercato senza campo!).
-const CACHE = "mochi-spesa-v43";
+const CACHE = "mochi-spesa-v44";
 const SHELL = [
   "./", "index.html", "css/style.css", "css/mascot.css", "css/icons.css", "css/fonts.css", "fonts/mochi-icons.woff2", "manifest.webmanifest",
-  "js/app.js", "js/debug.js", "js/rescue.js", "js/ui/core.js", "js/ui/pantry.js", "js/ui/prices.js", "js/ui/onboarding.js", "js/ui/settings.js", "js/ui/sync.js", "js/ui/location.js", "js/i18n.js", "js/version.js", "locales/en.json", "js/mascot.js", "js/mascot-kit.js", "js/mascot-live.js", "js/mascot-fx.js", "js/store.js", "js/categories.js", "js/dropbox.js", "js/ai/index.js", "js/ai/providers.js", "js/ai/keys.js", "js/ai/adapters.js", "js/ai/router.js", "js/ai/tasks.js", "js/geo.js", "js/voice.js", "js/pantry.js", "js/importer.js", "js/openprices.js", "js/flyer.js", "js/chains.js", "js/pricedb.js", "js/shops.js", "js/amazon.js", "js/best.js", "js/serp.js", "js/bridge.js", "js/util.js", "js/theme.js", "js/theme-boot.js", "js/tour.js",
-  "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
+  "js/app.js", "js/debug.js", "js/rescue.js", "js/ui/core.js", "js/ui/pantry.js", "js/ui/prices.js", "js/ui/onboarding.js", "js/ui/settings.js", "js/ui/sync.js", "js/ui/location.js", "js/i18n.js", "js/version.js", "locales/en.json", "js/mascot.js", "js/mascot-kit.js", "js/mascot-live.js", "js/mascot-fx.js", "js/logic/store.js", "js/categories.js", "js/dropbox.js", "js/ai/index.js", "js/ai/providers.js", "js/ai/keys.js", "js/ai/adapters.js", "js/ai/router.js", "js/ai/tasks.js", "js/geo.js", "js/voice.js", "js/logic/pantry.js", "js/logic/importer.js", "js/openprices.js", "js/flyer.js", "js/chains.js", "js/logic/pricedb.js", "js/shops.js", "js/logic/amazon.js", "js/logic/best.js", "js/serp.js", "js/bridge.js", "js/logic/util.js", "js/theme.js", "js/theme-boot.js", "js/tour.js", "js/update.js", "js/background.js", "js/work.js", "js/workers/volantino.worker.js", "js/logic/volantino.js", "js/legal.js", "js/tastiera.js",
+  "icons/icon.svg", "icons/icon-192.png", "icons/badge-96.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
 ];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))) // «reload»: niente copie vecchie dalla cache HTTP
@@ -64,4 +64,10 @@ self.addEventListener("fetch", e => {
     try { return await fromNet(req, cached ? 3000 : 20000); }
     catch { return cached || (req.mode === "navigate" ? (await caches.match("index.html")) || Response.error() : Response.error()); }
   })());
+});
+
+// R17: tocco sulla notifica di fine lavoro → torna all'app (o la apre).
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(l => l.length ? l[0].focus() : self.clients.openWindow("./")));
 });

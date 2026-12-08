@@ -135,20 +135,20 @@ js/ui/onboarding.js   privacy, novità, presentazione, guida sugli elementi
 js/theme.js           temi; js/theme-boot.js li applica prima del disegno
 js/tour.js            guida sugli elementi (pulsante «?»)
 js/mascot.js          Mochi (SVG) con espressioni e frasi
-js/store.js           unione senza conflitti (last-writer-wins per elemento + tombstone)
+js/logic/store.js           unione senza conflitti (last-writer-wins per elemento + tombstone)
 js/categories.js      reparti della lista e riconoscimento della categoria dal nome
 js/bridge.js          scambio con Kapibo (app collegata)
 js/dropbox.js         OAuth PKCE e file Dropbox dal browser
 js/voice.js           dettatura con il riconoscimento vocale del browser
-js/pantry.js          dispensa: posti, scaffali, ripiani, quantità
-js/importer.js        importazione da Invendo (.xlsx/.csv) senza librerie
+js/logic/pantry.js          dispensa: posti, scaffali, ripiani, quantità
+js/logic/importer.js        importazione da Invendo (.xlsx/.csv) senza librerie
 js/openprices.js      prezzi gratuiti della community (Open Food Facts – Open Prices)
 js/flyer.js           lettura volantini (OCR con tesseract.js, PDF con pdf.js) e storico prezzi
 js/chains.js          catene supportate (adattatori) e pagine ufficiali dei volantini scelte dall'utente (Todis, Eurospin, MD, Conad…)
-js/pricedb.js         «I miei prezzi»: database locale (IndexedDB)
+js/logic/pricedb.js         «I miei prezzi»: database locale (IndexedDB)
 js/serp.js            prezzi Amazon e Google Shopping con la chiave SerpApi dell'utente (250 ricerche/mese gratis)
-js/best.js            «Trova il prezzo migliore»: unione e ordinamento per prezzo a unità
-js/amazon.js          link di ricerca sul negozio Amazon del paese (nessuna lettura delle pagine)
+js/logic/best.js            «Trova il prezzo migliore»: unione e ordinamento per prezzo a unità
+js/logic/amazon.js          link di ricerca sul negozio Amazon del paese (nessuna lettura delle pagine)
 js/shops.js           negozi nel raggio da OpenStreetMap (Overpass API) per i preferiti
 js/ai/                IA: providers.js (catalogo modelli), keys.js (chiavi e pause),
                       adapters.js (formati API), router.js (sceglie il modello per tag), tasks.js (compiti)

@@ -1,11 +1,12 @@
 // Base condivisa dell'interfaccia: utilità, configurazione, stato, mascotte, avvisi, schede e finestre.
 import { mountMochi } from "../mascot-live.js";
+import { focusDialogo, chiudiTastiera } from "../tastiera.js";
 import { legacyCat } from "../categories.js";
-import { emptyState, normalize, live, uid, stamp } from "../store.js";
+import { emptyState, normalize, live, uid, stamp } from "../logic/store.js";
 import { t, locale } from "../i18n.js";
 import * as dbx from "../dropbox.js";
-import * as pricedb from "../pricedb.js";
-import { amazonSearch, isAmazon } from "../amazon.js";
+import * as pricedb from "../logic/pricedb.js";
+import { amazonSearch, isAmazon } from "../logic/amazon.js";
 // core.js non importa nulla dagli altri moduli UI né da app.js: è la base e deve funzionare anche se viene
 // chiamata prima che gli altri siano pronti (niente errori «Cannot access … before initialization»).
 // render e scheduleSync arrivano da app.js con setHooks(); prima d'allora non fanno nulla.
@@ -179,7 +180,7 @@ export function sheet({ title, icon, body, buttons, onOpen }) {
   d.returnValue = "";
   if (onOpen) onOpen(d);
   d.showModal();
-  (d.querySelector("#sheet-body input:not([type=hidden]), #sheet-body select, #sheet-body textarea") || d.querySelector("#sheet-btns .btn")).focus();
-  return new Promise(res => d.addEventListener("close", () => res({ value: d.returnValue, form: new FormData($("#sheet-form")) }), { once: true }));
+  focusDialogo(d); // R21: sul telefono niente tastiera finché non si tocca un campo
+  return new Promise(res => d.addEventListener("close", () => { const form = new FormData($("#sheet-form")); chiudiTastiera(); res({ value: d.returnValue, form }); }, { once: true }));
 }
 

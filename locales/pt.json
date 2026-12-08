@@ -632,5 +632,21 @@
   "phr.carezza": "Que bom ♡|Ronrom~ ♪",
   "phr.abbraccio": "Um abraço enorme ♡|Squish! ♡",
   "phr.pausa": "Precisas de mais alguma coisa? ✿|Estou aqui ♡",
-  "phr.nanna": "Vou fazer uma sesta… zzz|Acorda-me quando quiseres ♡"
+  "phr.nanna": "Vou fazer uma sesta… zzz|Acorda-me quando quiseres ♡",
+  "bg.title": "Continuo também fora da app?",
+  "bg.body": "Se mudares de app ou desligares o ecrã, continuo a ler os folhetos e aviso-te quando terminar. Para isso mantenho um áudio que não se ouve.",
+  "bg.yes": "Sim, continua",
+  "bg.no": "Não, obrigado",
+  "bg.ios": "No iPhone fica na app até eu terminar: fora da app o trabalho para.",
+  "bg.working": "A trabalhar…",
+  "bg.done": "Terminei!",
+  "bg.row": "Fora da app",
+  "bg.change": "Mudar",
+  "bg.state.ios": "No iPhone o trabalho para fora da app.",
+  "bg.state.ask": "Pergunto-te na primeira tarefa longa.",
+  "bg.state.no": "Paro até voltares.",
+  "bg.state.yes": "Continuo e aviso-te no fim.",
+  "bg.state.yes-no-notes": "Continuo, mas as notificações estão bloqueadas: não posso avisar-te.",
+  "new.mascot": "A Mochi está mais viva: segue o teu dedo, ronrona, abraça-te e tem novas expressões",
+  "new.background": "Os folhetos longos continuam mesmo se mudares de app ou desligares o ecrã (se quiseres)"
 }

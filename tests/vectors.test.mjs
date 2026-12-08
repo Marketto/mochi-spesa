@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import { merge, canWrite } from "../js/store.js";
+import { merge, canWrite } from "../js/logic/store.js";
 
 const dir = new URL("./vectors/", import.meta.url);
 const files = readdirSync(dir).filter(f => f.endsWith(".json")).sort();

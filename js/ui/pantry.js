@@ -1,14 +1,14 @@
 // Dispensa: luoghi, «metti via la spesa», Kapibo e scheda dispensa.
 import { frase } from "../mascot.js";
 import { catOf, catId, iconOf, ORDER, parseAdd, rememberCat } from "../categories.js";
-import { live, uid } from "../store.js";
+import { live, uid } from "../logic/store.js";
 import { t, locale } from "../i18n.js";
 import * as geo from "../geo.js";
-import * as pantry from "../pantry.js";
-import * as importer from "../importer.js";
+import * as pantry from "../logic/pantry.js";
+import * as importer from "../logic/importer.js";
 import * as op from "../openprices.js";
 import * as flyer from "../flyer.js";
-import * as pricedb from "../pricedb.js";
+import * as pricedb from "../logic/pricedb.js";
 import * as bridge from "../bridge.js";
 import { $, confetti, esc, ic, lsGet, lsSet, me, mochi, mutate, sheet, sparkles, state, toast } from "./core.js";
 import { away, home } from "./location.js";

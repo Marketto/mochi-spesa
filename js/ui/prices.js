@@ -1,19 +1,21 @@
 // Prezzi: prezzo migliore, volantini, «I miei prezzi», dove conviene, offerte seguite, valuta un affare.
 import { frase } from "../mascot.js";
 import { catOf } from "../categories.js";
-import { live, uid } from "../store.js";
+import { live, uid } from "../logic/store.js";
 import { t, lang, locale, langName } from "../i18n.js";
 import * as ai from "../ai/index.js";
-import * as pantry from "../pantry.js";
+import * as pantry from "../logic/pantry.js";
 import * as op from "../openprices.js";
 import * as flyer from "../flyer.js";
+import * as bg from "../background.js";
+import { runInWorker } from "../work.js";
 import * as chains from "../chains.js";
-import * as pricedb from "../pricedb.js";
+import * as pricedb from "../logic/pricedb.js";
 import * as shops from "../shops.js";
-import { amazonSearch, isAmazon } from "../amazon.js";
-import * as best from "../best.js";
+import { amazonSearch, isAmazon } from "../logic/amazon.js";
+import * as best from "../logic/best.js";
 import * as serp from "../serp.js";
-import { hash } from "../util.js";
+import { hash } from "../logic/util.js";
 import { renderOfferte } from "../app.js";
 import { $, amzLink, amzOn, amzSaved, confetti, confirmDlg, currency, esc, ic, lsGet, lsSet, me, mochi, money, money3, motionOk, mutate, num, paese, perUnit, PROXY, quando, safeUrl, searchCurrency, selectTab, sheet, sparkles, state, toast, zonaAI } from "./core.js";
 import { OP_CREDIT, mergeOptions, oggiISO, opNote, savedOptions, searchPoint, shortDate } from "./pantry.js";
@@ -186,8 +188,10 @@ export async function refreshChains({ manual = false } = {}) {
   const list = myChains(); if (!list.length || chainRun) return chainRun;
   if (!manual && Date.now() - lsGet(CH_CHECK, 0) < 12 * 3600e3) { matchChainTexts(); return; }
   const btn = $("#ch-refresh"), msg = $("#fl-msg"), prog = $("#fl-prog");
+  if (manual) await bg.ask(); // R17: continuare con l'app nascosta? (chiesto solo quando lo avvia l'utente)
   chainRun = (async () => {
     btn.disabled = true; btn.classList.add("loading"); prog.hidden = false; prog.removeAttribute("value");
+    bg.begin({ title: t("bg.working") });
     const cache = lsGet(FLY_TXT, {}), oggi = oggiISO(); let errori = 0;
     // scaduti; i PDF senza date (pagine ufficiali) valgono al massimo 14 giorni
     for (const k of Object.keys(cache)) if ((cache[k].fine && cache[k].fine < oggi) || (!cache[k].fine && Date.now() - (cache[k].at || 0) > 14 * 864e5)) delete cache[k];
@@ -197,7 +201,7 @@ export async function refreshChains({ manual = false } = {}) {
         try { fl = await ch.flyers(PROXY()); } catch { errori++; toast(t("ch.err", { chain: ch.nome }), "warn"); continue; }
         for (const f of fl) {
           if (cache[f.id]) continue;
-          msg.textContent = t("ch.loading", { chain: ch.nome, name: f.nome });
+          msg.textContent = t("ch.loading", { chain: ch.nome, name: f.nome }); bg.update(msg.textContent);
           try {
             const text = await flyer.readFlyer(await ch.pdf(PROXY(), f), flyer.ocrLang(lang()), ev => { if (ev.step === "page") msg.textContent = `${t("ch.loading", { chain: ch.nome, name: f.nome })} ${t("fl.page", { page: ev.page, pages: ev.pages })}`; });
             cache[f.id] = { fine: f.fine, at: Date.now(), text: text.slice(0, 400000), f };
@@ -211,7 +215,7 @@ export async function refreshChains({ manual = false } = {}) {
       const n = matchChainTexts();
       msg.textContent = t("ch.done", { n });
       if (manual || n) toast(t("ch.done", { n }), "store");
-    } finally { btn.disabled = false; btn.classList.remove("loading"); prog.hidden = true; chainRun = null; }
+    } finally { btn.disabled = false; btn.classList.remove("loading"); prog.hidden = true; chainRun = null; bg.end(msg.textContent); }
   })();
   return chainRun;
 }
@@ -294,20 +298,23 @@ $("#fl-file").addEventListener("change", async e => {
   const btn = $("#fl-btn"), prog = $("#fl-prog"), msg = $("#fl-msg");
   btn.disabled = true; btn.classList.add("loading"); prog.hidden = false; prog.removeAttribute("value");
   mochi.mood("think", 0); mochi.say(frase("guardo"), 120000);
-  let text = "";
+  let text = "", found = [];
+  await bg.ask(); // R17: la prima volta, continuare anche con l'app nascosta o lo schermo spento?
+  bg.begin({ title: t("fl.loading") });
   try {
     const parts = [];
     for (const [i, file] of files.entries()) {
       const pre = files.length > 1 ? t("fl.fileN", { i: i + 1, n: files.length }) + " · " : "";
       parts.push(await flyer.readFlyer(file, flyer.ocrLang(lang()), ev => {
         if (ev.step === "load") { msg.textContent = pre + t("fl.loading"); prog.removeAttribute("value"); }
-        if (ev.step === "page") { msg.textContent = pre + t("fl.page", { page: ev.page, pages: ev.pages }); prog.value = (i + (ev.page - 1) / ev.pages) / files.length; }
+        if (ev.step === "page") { msg.textContent = pre + t("fl.page", { page: ev.page, pages: ev.pages }); prog.value = (i + (ev.page - 1) / ev.pages) / files.length; bg.update(msg.textContent); }
       }));
     }
     text = parts.join("\f"); // una "pagina" per file: l'estrazione con l'IA lavora pagina per pagina
-  } catch (err) { msg.textContent = t("fl.err"); toast(t("fl.err"), "warn"); mochi.mood("oops", 2000); return; }
+    found = await runInWorker(new URL("../workers/volantino.worker.js", import.meta.url), { text, nomi: flyerNames() });
+  } catch (err) { bg.end(); msg.textContent = t("fl.err"); toast(t("fl.err"), "warn"); mochi.mood("oops", 2000); return; }
   finally { btn.disabled = false; btn.classList.remove("loading"); prog.hidden = true; }
-  const found = flyer.findProducts(text, flyerNames());
+  bg.end(t("bg.done"));
   msg.textContent = "";
   ingestFlyer(text, { negozio, validoFino: fino }).then(n => { if (n) { renderDb(); toast(t("db.saved", { n }), "store"); } }).catch(() => {});
   if (!found.length) { msg.textContent = t("fl.none"); mochi.mood("sad", 2000); mochi.say(frase("niente")); return; }

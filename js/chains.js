@@ -1,7 +1,7 @@
 // Catene supportate: ogni "adattatore" sa trovare i volantini ufficiali in corso e scaricarli
 // attraverso il ponte Cloudflare (solo siti ufficiali ammessi). Il volantino viene letto sul telefono;
 // nulla viene ripubblicato. Per aggiungere una catena: un oggetto con id, nome, paese, flyers(), pdf().
-import { hash } from "./util.js";
+import { hash } from "./logic/util.js";
 
 const today = () => new Date().toISOString().slice(0, 10);
 /**

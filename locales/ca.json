@@ -632,5 +632,21 @@
   "phr.carezza": "Que bé ♡|Ronc ronc~ ♪",
   "phr.abbraccio": "Una abraçada enorme ♡|Squish! ♡",
   "phr.pausa": "Necessites res més? ✿|Soc aquí ♡",
-  "phr.nanna": "Faig una migdiadeta… zzz|Desperta'm quan vulguis ♡"
+  "phr.nanna": "Faig una migdiadeta… zzz|Desperta'm quan vulguis ♡",
+  "bg.title": "Continuo també fora de l'app?",
+  "bg.body": "Si canvies d'app o apagues la pantalla, continuo llegint els fullets i t'aviso quan acabi. Per fer-ho mantinc un àudio que no se sent.",
+  "bg.yes": "Sí, continua",
+  "bg.no": "No, gràcies",
+  "bg.ios": "A l'iPhone queda't a l'app fins que acabi: fora de l'app la feina s'atura.",
+  "bg.working": "Treballant…",
+  "bg.done": "Ja està!",
+  "bg.row": "Fora de l'app",
+  "bg.change": "Canvia",
+  "bg.state.ios": "A l'iPhone la feina s'atura fora de l'app.",
+  "bg.state.ask": "T'ho pregunto a la primera feina llarga.",
+  "bg.state.no": "M'aturo fins que tornis.",
+  "bg.state.yes": "Continuo i t'aviso al final.",
+  "bg.state.yes-no-notes": "Continuo, però les notificacions estan bloquejades: no puc avisar-te.",
+  "new.mascot": "La Mochi és més viva: segueix el teu dit, fa ronc-ronc, t'abraça i té expressions noves",
+  "new.background": "Els fullets llargs continuen encara que canviïs d'app o apaguis la pantalla (si vols)"
 }

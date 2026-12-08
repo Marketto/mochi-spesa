@@ -632,5 +632,21 @@
   "phr.carezza": "Kako lijepo ♡|Prede prede~ ♪",
   "phr.abbraccio": "Veliki veliki zagrljaj ♡|Stisak! ♡",
   "phr.pausa": "Treba li ti još nešto? ✿|Tu sam ♡",
-  "phr.nanna": "Malo ću odrijemati… zzz|Probudi me kad god hoćeš ♡"
+  "phr.nanna": "Malo ću odrijemati… zzz|Probudi me kad god hoćeš ♡",
+  "bg.title": "Da nastavim i van aplikacije?",
+  "bg.body": "Ako pređeš u drugu aplikaciju ili ugasiš ekran, nastavljam čitati letke i javim ti kad završim. Za to puštam zvuk koji se ne čuje.",
+  "bg.yes": "Da, nastavi",
+  "bg.no": "Ne, hvala",
+  "bg.ios": "Na iPhoneu ostani u aplikaciji dok ne završim: van nje posao staje.",
+  "bg.working": "Radim…",
+  "bg.done": "Gotovo!",
+  "bg.row": "Van aplikacije",
+  "bg.change": "Promijeni",
+  "bg.state.ios": "Na iPhoneu posao staje van aplikacije.",
+  "bg.state.ask": "Pitat ću te kod prvog dugog posla.",
+  "bg.state.no": "Stajem dok se ne vratiš.",
+  "bg.state.yes": "Nastavljam i javim na kraju.",
+  "bg.state.yes-no-notes": "Nastavljam, ali obavještenja su blokirana: ne mogu ti javiti.",
+  "new.mascot": "Mochi je živahnija: prati prst, prede, grli te i ima nove izraze",
+  "new.background": "Dugi letci nastavljaju i ako promijeniš aplikaciju ili ugasiš ekran (ako želiš)"
 }

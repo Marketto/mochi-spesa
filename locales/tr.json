@@ -632,5 +632,21 @@
   "phr.carezza": "Ne güzel ♡|Mır mır~ ♪",
   "phr.abbraccio": "Kocaman bir sarılma ♡|Sıkıştır! ♡",
   "phr.pausa": "Başka bir şey lazım mı? ✿|Buradayım ♡",
-  "phr.nanna": "Biraz kestiriyorum… zzz|İstediğin zaman uyandır ♡"
+  "phr.nanna": "Biraz kestiriyorum… zzz|İstediğin zaman uyandır ♡",
+  "bg.title": "Uygulama dışında da devam edeyim mi?",
+  "bg.body": "Başka bir uygulamaya geçersen ya da ekranı kapatırsan broşürleri okumaya devam ederim ve bitince haber veririm. Bunun için duyulmayan bir ses çalarım.",
+  "bg.yes": "Evet, devam et",
+  "bg.no": "Hayır, teşekkürler",
+  "bg.ios": "iPhone'da bitirene kadar uygulamada kal: dışında iş durur.",
+  "bg.working": "Çalışıyorum…",
+  "bg.done": "Bitti!",
+  "bg.row": "Uygulama dışında",
+  "bg.change": "Değiştir",
+  "bg.state.ios": "iPhone'da iş uygulama dışında durur.",
+  "bg.state.ask": "İlk uzun işte sorarım.",
+  "bg.state.no": "Dönene kadar dururum.",
+  "bg.state.yes": "Devam ederim ve sonunda haber veririm.",
+  "bg.state.yes-no-notes": "Devam ederim ama bildirimler engelli: haber veremem.",
+  "new.mascot": "Mochi daha canlı: parmağını takip ediyor, mırlıyor, sarılıyor ve yeni ifadeleri var",
+  "new.background": "Uzun broşürler uygulama değiştirsen ya da ekranı kapatsan da devam eder (istersen)"
 }

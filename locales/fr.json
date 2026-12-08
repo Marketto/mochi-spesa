@@ -632,5 +632,21 @@
   "phr.carezza": "Que c'est doux ♡|Ronron~ ♪",
   "phr.abbraccio": "Un gros gros câlin ♡|Squish ! ♡",
   "phr.pausa": "Il te faut autre chose ? ✿|Je suis là ♡",
-  "phr.nanna": "Petite sieste… zzz|Réveille-moi quand tu veux ♡"
+  "phr.nanna": "Petite sieste… zzz|Réveille-moi quand tu veux ♡",
+  "bg.title": "Je continue en dehors de l'app ?",
+  "bg.body": "Si tu changes d'app ou éteins l'écran, je continue à lire les prospectus et je te préviens quand j'ai fini. Pour cela, je garde un son inaudible.",
+  "bg.yes": "Oui, continue",
+  "bg.no": "Non, merci",
+  "bg.ios": "Sur iPhone, reste dans l'app jusqu'à la fin : en dehors, le travail s'arrête.",
+  "bg.working": "Travail en cours…",
+  "bg.done": "J'ai fini !",
+  "bg.row": "Hors de l'app",
+  "bg.change": "Changer",
+  "bg.state.ios": "Sur iPhone, le travail s'arrête hors de l'app.",
+  "bg.state.ask": "Je te le demande à la première tâche longue.",
+  "bg.state.no": "Je m'arrête jusqu'à ton retour.",
+  "bg.state.yes": "Je continue et je te préviens à la fin.",
+  "bg.state.yes-no-notes": "Je continue, mais les notifications sont bloquées : je ne peux pas te prévenir.",
+  "new.mascot": "Mochi est plus vivante : elle suit ton doigt, ronronne, te fait des câlins et a de nouvelles expressions",
+  "new.background": "Les longs prospectus continuent même si tu changes d'app ou éteins l'écran (si tu veux)"
 }

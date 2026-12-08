@@ -13,3 +13,4 @@ Thumbs.db
 .idea/
 node_modules/
 __pycache__/
+.claude/settings.local.json

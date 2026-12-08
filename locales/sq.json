@@ -632,5 +632,21 @@
   "phr.carezza": "Sa bukur ♡|Mërr mërr~ ♪",
   "phr.abbraccio": "Një përqafim i madh i madh ♡|Shtrëngim! ♡",
   "phr.pausa": "Të duhet gjë tjetër? ✿|Jam këtu ♡",
-  "phr.nanna": "Po bëj një sy gjumë… zzz|Më zgjo kur të duash ♡"
+  "phr.nanna": "Po bëj një sy gjumë… zzz|Më zgjo kur të duash ♡",
+  "bg.title": "Të vazhdoj edhe jashtë aplikacionit?",
+  "bg.body": "Nëse kalon në një aplikacion tjetër ose fik ekranin, vazhdoj të lexoj fletushkat dhe të njoftoj kur të mbaroj. Për këtë luaj një zë që nuk dëgjohet.",
+  "bg.yes": "Po, vazhdo",
+  "bg.no": "Jo, faleminderit",
+  "bg.ios": "Në iPhone qëndro në aplikacion derisa të mbaroj: jashtë tij puna ndalet.",
+  "bg.working": "Duke punuar…",
+  "bg.done": "Mbarova!",
+  "bg.row": "Jashtë aplikacionit",
+  "bg.change": "Ndrysho",
+  "bg.state.ios": "Në iPhone puna ndalet jashtë aplikacionit.",
+  "bg.state.ask": "Do të të pyes në punën e parë të gjatë.",
+  "bg.state.no": "Ndalem derisa të kthehesh.",
+  "bg.state.yes": "Vazhdoj dhe të njoftoj në fund.",
+  "bg.state.yes-no-notes": "Vazhdoj, por njoftimet janë të bllokuara: nuk mund të të njoftoj.",
+  "new.mascot": "Mochi është më e gjallë: ndjek gishtin, gërhet si mace, të përqafon dhe ka shprehje të reja",
+  "new.background": "Fletushkat e gjata vazhdojnë edhe nëse ndryshon aplikacion ose fik ekranin (nëse do)"
 }

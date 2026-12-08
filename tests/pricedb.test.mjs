@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { clean, search, byStore, guessAll, chunks, recId } from "../js/pricedb.js";
+import { clean, search, byStore, guessAll, chunks, recId } from "../js/logic/pricedb.js";
 
 test("pulizia dei record", () => {
   const r = clean({ nome: "  Latte  intero 1 L ", prezzo: "0,99", negozio: "Lidl" }, "2026-11-21");

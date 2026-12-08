@@ -2,10 +2,11 @@
 import { getTheme, setTheme, applyTheme } from "../theme.js";
 import { frase } from "../mascot.js";
 import { legacyCat } from "../categories.js";
-import { merge, normalize, canWrite } from "../store.js";
+import { merge, normalize, canWrite } from "../logic/store.js";
 import { t, setLang, lang, locale, LANGS } from "../i18n.js";
 import { APP_VERSION, CHANGELOG } from "../version.js";
 import * as dbx from "../dropbox.js";
+import * as bg from "../background.js";
 import * as ai from "../ai/index.js";
 import * as geo from "../geo.js";
 import * as chains from "../chains.js";
@@ -24,7 +25,12 @@ export function fillLangSelect(sel) {
   sel.innerHTML = Object.entries(LANGS).sort((a, b) => a[1].localeCompare(b[1], "en")).map(([c, n]) => `<option value="${c}" lang="${c}">${esc(n)}</option>`).join("");
   sel.value = lang();
 }
+// R17: lavoro fuori dall'app (volantini lunghi): stato e cambio della scelta.
+function fillBg() { const st = bg.state(); $("#bg-row").hidden = st === "off"; $("#bg-state").textContent = t(`bg.state.${st}`); $("#bg-change").hidden = st === "ios"; }
+$("#bg-change").addEventListener("click", async () => { await bg.ask({ again: true }); setTimeout(fillBg, 600); });
+
 export function fillSettings() {
+  fillBg();
   const km = $("#kap-mode"); if (km) km.value = kapMode();
   const m = me();
   fillLangSelect($("#me-lang"));

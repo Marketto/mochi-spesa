@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Mochi Spesa</title>
 <meta name="description" content="Shared, super cute shopping list with Mochi finding deals for you.">
 <meta name="theme-color" content="#fff6fa">
@@ -203,6 +203,10 @@
         <label><input type="radio" name="anim" value="on"> <i class="mi mi-magic" aria-hidden="true"></i> <span data-i18n="anim.on"></span></label>
         <label><input type="radio" name="anim" value="off"> <i class="mi mi-heart-line" aria-hidden="true"></i> <span data-i18n="anim.off"></span></label>
       </fieldset>
+      <div class="row gap bg-row" id="bg-row">
+        <p class="grow"><strong><i class="mi mi-phone" aria-hidden="true"></i> <span data-i18n="bg.row"></span></strong><br><span class="hint" id="bg-state"></span></p>
+        <button class="btn ghost" type="button" id="bg-change"><i class="mi mi-edit" aria-hidden="true"></i> <span data-i18n="bg.change"></span></button>
+      </div>
       <fieldset class="seg">
         <legend data-i18n="theme.title"></legend>
         <label><input type="radio" name="theme" value="auto"> <i class="mi mi-phone" aria-hidden="true"></i> <span data-i18n="theme.auto"></span></label>

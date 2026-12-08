@@ -632,5 +632,21 @@
   "phr.carezza": "Qué gustito ♡|Ronroneo~ ♪",
   "phr.abbraccio": "Un abrazo enorme ♡|¡Squish! ♡",
   "phr.pausa": "¿Necesitas algo más? ✿|Aquí estoy ♡",
-  "phr.nanna": "Me echo una siestecita… zzz|Despiértame cuando quieras ♡"
+  "phr.nanna": "Me echo una siestecita… zzz|Despiértame cuando quieras ♡",
+  "bg.title": "¿Sigo también fuera de la app?",
+  "bg.body": "Si cambias de app o apagas la pantalla, sigo leyendo los folletos y te aviso cuando termine. Para ello mantengo un audio que no se oye.",
+  "bg.yes": "Sí, sigue",
+  "bg.no": "No, gracias",
+  "bg.ios": "En iPhone quédate en la app hasta que termine: fuera de la app el trabajo se detiene.",
+  "bg.working": "Trabajando…",
+  "bg.done": "¡Terminado!",
+  "bg.row": "Fuera de la app",
+  "bg.change": "Cambiar",
+  "bg.state.ios": "En iPhone el trabajo se detiene fuera de la app.",
+  "bg.state.ask": "Te lo pregunto en la primera tarea larga.",
+  "bg.state.no": "Me paro hasta que vuelvas.",
+  "bg.state.yes": "Sigo y te aviso al final.",
+  "bg.state.yes-no-notes": "Sigo, pero las notificaciones están bloqueadas: no puedo avisarte.",
+  "new.mascot": "Mochi tiene más vida: sigue tu dedo, ronronea, te abraza y tiene nuevas expresiones",
+  "new.background": "Los folletos largos siguen aunque cambies de app o apagues la pantalla (si quieres)"
 }

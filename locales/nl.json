@@ -632,5 +632,21 @@
   "phr.carezza": "Wat fijn ♡|Spinnen~ ♪",
   "phr.abbraccio": "Een hele grote knuffel ♡|Squish! ♡",
   "phr.pausa": "Nog iets nodig? ✿|Ik ben hier ♡",
-  "phr.nanna": "Even een dutje… zzz|Maak me wakker wanneer je wilt ♡"
+  "phr.nanna": "Even een dutje… zzz|Maak me wakker wanneer je wilt ♡",
+  "bg.title": "Doorgaan buiten de app?",
+  "bg.body": "Als je van app wisselt of het scherm uitzet, lees ik de folders verder en laat ik het weten als ik klaar ben. Daarvoor speelt een onhoorbaar geluid.",
+  "bg.yes": "Ja, ga door",
+  "bg.no": "Nee, bedankt",
+  "bg.ios": "Blijf op iPhone in de app tot ik klaar ben: buiten de app stopt het werk.",
+  "bg.working": "Bezig…",
+  "bg.done": "Klaar!",
+  "bg.row": "Buiten de app",
+  "bg.change": "Wijzigen",
+  "bg.state.ios": "Op iPhone stopt het werk buiten de app.",
+  "bg.state.ask": "Ik vraag het bij de eerste lange taak.",
+  "bg.state.no": "Ik pauzeer tot je terugkomt.",
+  "bg.state.yes": "Ik ga door en laat het je aan het eind weten.",
+  "bg.state.yes-no-notes": "Ik ga door, maar meldingen zijn geblokkeerd: ik kan je niet waarschuwen.",
+  "new.mascot": "Mochi is levendiger: volgt je vinger, spint, knuffelt je en heeft nieuwe gezichtjes",
+  "new.background": "Lange folders gaan door, ook als je van app wisselt of het scherm uitzet (als je wilt)"
 }

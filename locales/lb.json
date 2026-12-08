@@ -632,5 +632,21 @@
   "phr.carezza": "Wéi schéin ♡|Schnurr schnurr~ ♪",
   "phr.abbraccio": "Eng grouss grouss Ëmaarmung ♡|Knuddel! ♡",
   "phr.pausa": "Brauchs de nach eppes? ✿|Ech sinn hei ♡",
-  "phr.nanna": "Ech maachen e Schlöfchen… zzz|Weck mech, wann s de wëlls ♡"
+  "phr.nanna": "Ech maachen e Schlöfchen… zzz|Weck mech, wann s de wëlls ♡",
+  "bg.title": "Och ausserhalb vun der App weidermaachen?",
+  "bg.body": "Wann s du d'App wiessels oder den Ecran ausmaachs, liesen ech d'Prospekter weider a soen der Bescheed, wann ech fäerdeg sinn. Dofir leeft en Toun, deen een net héiert.",
+  "bg.yes": "Jo, weider",
+  "bg.no": "Nee, merci",
+  "bg.ios": "Um iPhone bleif an der App, bis ech fäerdeg sinn: dobaussen hält d'Aarbecht op.",
+  "bg.working": "Schaffen…",
+  "bg.done": "Fäerdeg!",
+  "bg.row": "Ausserhalb vun der App",
+  "bg.change": "Änneren",
+  "bg.state.ios": "Um iPhone hält d'Aarbecht ausserhalb vun der App op.",
+  "bg.state.ask": "Ech froen dech bei der éischter laanger Aufgab.",
+  "bg.state.no": "Ech maachen eng Paus, bis s du zréckkënns.",
+  "bg.state.yes": "Ech maachen weider a soen der um Enn Bescheed.",
+  "bg.state.yes-no-notes": "Ech maachen weider, mee d'Notifikatioune si blockéiert: ech kann der net Bescheed soen.",
+  "new.mascot": "Mochi ass méi lieweg: suivéiert däi Fanger, schnurrt, ëmaarmt dech an huet nei Gesiichter",
+  "new.background": "Laang Prospekter lafen weider, och wann s du d'App wiessels oder den Ecran ausmaachs (wann s de wëlls)"
 }

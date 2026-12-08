@@ -632,5 +632,21 @@
   "phr.carezza": "Ihanaa ♡|Kehräys~ ♪",
   "phr.abbraccio": "Iso iso halaus ♡|Rutistus! ♡",
   "phr.pausa": "Tarvitsetko vielä jotain? ✿|Olen tässä ♡",
-  "phr.nanna": "Otan pienet nokoset… zzz|Herätä minut milloin vain ♡"
+  "phr.nanna": "Otan pienet nokoset… zzz|Herätä minut milloin vain ♡",
+  "bg.title": "Jatkanko myös sovelluksen ulkopuolella?",
+  "bg.body": "Jos vaihdat sovellusta tai sammutat näytön, luen mainoksia edelleen ja kerron, kun olen valmis. Siksi soitan ääntä, joka ei kuulu.",
+  "bg.yes": "Kyllä, jatka",
+  "bg.no": "Ei kiitos",
+  "bg.ios": "iPhonessa pysy sovelluksessa, kunnes olen valmis: sen ulkopuolella työ pysähtyy.",
+  "bg.working": "Työskentelen…",
+  "bg.done": "Valmista!",
+  "bg.row": "Sovelluksen ulkopuolella",
+  "bg.change": "Muuta",
+  "bg.state.ios": "iPhonessa työ pysähtyy sovelluksen ulkopuolella.",
+  "bg.state.ask": "Kysyn ensimmäisen pitkän työn kohdalla.",
+  "bg.state.no": "Pidän tauon, kunnes palaat.",
+  "bg.state.yes": "Jatkan ja kerron lopuksi.",
+  "bg.state.yes-no-notes": "Jatkan, mutta ilmoitukset on estetty: en voi kertoa.",
+  "new.mascot": "Mochi on eloisampi: seuraa sormea, kehrää, halaa ja sillä on uusia ilmeitä",
+  "new.background": "Pitkät mainokset jatkuvat, vaikka vaihtaisit sovellusta tai sammuttaisit näytön (jos haluat)"
 }

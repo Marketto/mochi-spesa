@@ -4,7 +4,9 @@ PWA senza build (moduli ES "vanilla"), pubblicata su GitHub Pages da `main`.
 Rispondi all'utente in italiano, con tono semplice.
 
 ## Comandi
-- Test: `node --test tests/*.test.mjs` (devono passare tutti prima di ogni commit).
+- Test: `npm test` (test, traduzioni, dati sensibili, percorsi nei documenti, mappa del codice): deve passare prima di ogni commit.
+- Prima di leggere il codice: `docs/MAPPA.md` (file → cosa fa → funzioni; si rigenera con `npm run mappa`).
+- Controlli automatici (R20): hook git in `.githooks/` (attivi dopo `npm install`) e hook di Claude Code in `.claude/settings.json` (`tools/hooks/`).
 - Controllo interfaccia: `npm ci` poi `npm run ui` (Playwright + axe; `CHROMIUM_PATH=/usr/bin/google-chrome` se il browser di Playwright manca). Gira anche nel deploy.
 - Dati personali nel repo: `node tools/privacy-check.mjs` (gira anche nel deploy).
 - Controllo regole app: `npx -y github:Marketto/app-forge controlla`.
@@ -17,12 +19,16 @@ Rispondi all'utente in italiano, con tono semplice.
 - `js/version.js`: `APP_VERSION` e una voce in `CHANGELOG` (chiave `new.*` tradotta). Le versioni di sole correzioni possono non avere la voce.
 - `sw.js`: aumenta `CACHE` (`mochi-spesa-vNN`) e aggiungi ogni nuovo modulo a `SHELL` (c'è un test).
 - Testi nuovi: chiave in **tutte** le lingue di `locales/` con `python3 tools/add-keys.py testi.json` (controlla lingue e segnaposto; anche il test i18n lo verifica). I vecchi script sono in `tools/archivio/`.
-- Cambi alla privacy (`legal.p*`): aggiorna `POLICY_VERSION` (inizia con la data `AAAA-MM-GG`) e il numero di paragrafi in `js/ui/onboarding.js` e `tests/i18n.test.mjs`.
+- Cambi alla privacy (`legal.p*`): aggiorna `POLICY_VERSION` (inizia con la data `AAAA-MM-GG`) e il numero di paragrafi in `js/legal.js` e `tests/i18n.test.mjs`.
 - Dopo il push: verifica che https://marketto.github.io/mochi-spesa/js/version.js mostri la nuova versione.
 
 ## Regole
+- R19: la logica pura (senza DOM) sta in `js/logic/`, l'interfaccia in `js/ui/`.
+- R17: elaborazioni lunghe in un Web Worker (`js/work.js`, worker in `js/workers/`) e, se l'utente lo accetta, anche con l'app nascosta (`js/background.js`).
+- R21: niente tastiera aperta da sola nei dialoghi (`js/tastiera.js`); la pagina si ricarica solo per una versione nuova (`js/update.js`).
+- R14: font e librerie di terzi vanno elencati in `docs/LICENZE.md` prima di usarli. Niente statistiche d'uso (R15): scelta del proprietario.
 - Nessun dato personale, chiave o token nel repo: le configurazioni personali stanno in `config.local.js` (ignorato) o nelle impostazioni dell'utente (Dropbox).
-- Formato del file condiviso: `docs/sync-format.md`; ogni modifica a `js/store.js` deve passare i vettori in `tests/vectors/`.
+- Formato del file condiviso: `docs/sync-format.md`; ogni modifica a `js/logic/store.js` deve passare i vettori in `tests/vectors/`.
 - IA: catalogo in `js/ai/providers.js`, scelta del modello in `js/ai/router.js`, prompt in `js/ai/tasks.js`.
 - Ponte Cloudflare (`worker/`): solo siti ufficiali; l'elenco `OFFICIAL_DOMAINS` deve restare uguale a `OFFICIAL` in `js/chains.js` (test).
 - Fonti esterne: solo API pubbliche o siti ufficiali. Mochi non legge in automatico gli aggregatori di volantini (DoveConviene, PromoQui…): può solo citarli all'IA, che li consulta durante la ricerca web come farebbe una persona, e linkarli.

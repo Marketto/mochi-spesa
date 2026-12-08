@@ -4,7 +4,7 @@ Formato del file JSON condiviso da Mochi Spesa (di default `/Spesa/mochi-spesa.j
 Serve a far leggere e scrivere lo stesso file anche ad altri client senza perdere dati.
 
 - JSON Schema: [`schema/mochi-spesa.v1.schema.json`](../schema/mochi-spesa.v1.schema.json) (draft 2020-12).
-- Implementazione di riferimento: `merge()`, `normalize()`, `canWrite()` in [`js/store.js`](../js/store.js).
+- Implementazione di riferimento: `merge()`, `normalize()`, `canWrite()` in [`js/logic/store.js`](../js/store.js).
 - Casi di prova comuni: [`tests/vectors/`](../tests/vectors/) (vedi in fondo).
 
 Compatibilità: i file scritti da Mochi fino alla 2.0.0 sono già validi v1. Non serve nessuna migrazione.

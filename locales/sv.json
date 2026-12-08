@@ -632,5 +632,21 @@
   "phr.carezza": "Vad mysigt ♡|Spinn spinn~ ♪",
   "phr.abbraccio": "En jättestor kram ♡|Krama! ♡",
   "phr.pausa": "Behöver du något mer? ✿|Jag är här ♡",
-  "phr.nanna": "Jag tar en tupplur… zzz|Väck mig när du vill ♡"
+  "phr.nanna": "Jag tar en tupplur… zzz|Väck mig när du vill ♡",
+  "bg.title": "Fortsätta även utanför appen?",
+  "bg.body": "Om du byter app eller släcker skärmen fortsätter jag läsa reklambladen och säger till när jag är klar. För det spelar jag ett ljud som inte hörs.",
+  "bg.yes": "Ja, fortsätt",
+  "bg.no": "Nej tack",
+  "bg.ios": "På iPhone, stanna i appen tills jag är klar: utanför appen stannar arbetet.",
+  "bg.working": "Arbetar…",
+  "bg.done": "Klart!",
+  "bg.row": "Utanför appen",
+  "bg.change": "Ändra",
+  "bg.state.ios": "På iPhone stannar arbetet utanför appen.",
+  "bg.state.ask": "Jag frågar vid första långa uppgiften.",
+  "bg.state.no": "Jag pausar tills du kommer tillbaka.",
+  "bg.state.yes": "Jag fortsätter och säger till på slutet.",
+  "bg.state.yes-no-notes": "Jag fortsätter, men aviseringar är blockerade: jag kan inte säga till.",
+  "new.mascot": "Mochi är livligare: följer fingret, spinner, kramar dig och har nya miner",
+  "new.background": "Långa reklamblad fortsätter även om du byter app eller släcker skärmen (om du vill)"
 }

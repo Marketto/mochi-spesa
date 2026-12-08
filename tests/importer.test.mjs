@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readCsv, parseInvendo, planImport, toIsoDate, cleanName } from "../js/importer.js";
-import { emptyState } from "../js/store.js";
+import { readCsv, parseInvendo, planImport, toIsoDate, cleanName } from "../js/logic/importer.js";
+import { emptyState } from "../js/logic/store.js";
 
 const nameOf = l => l.nome || { credenza: "Credenza", cantina: "Cantina" }[l.id] || l.id;
 const csv = `Luogo di conservazione;Categorie;Nome articolo;Data di scadenza;Quantità;Descrizione

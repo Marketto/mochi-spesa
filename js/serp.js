@@ -5,7 +5,7 @@
 // La chiamata parte dal browser; se il browser la blocca (CORS) e il ponte Cloudflare è configurato, passa dal ponte.
 
 import { via } from "./chains.js";
-import { amazonHost } from "./amazon.js";
+import { amazonHost } from "./logic/amazon.js";
 
 const LS = "mochi.serp", CACHE = "mochi.serpCache", USE = "mochi.serpUse";
 const TTL = 24 * 3600e3;

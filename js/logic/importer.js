@@ -1,6 +1,6 @@
 // Importazione dispensa da Invendo (export .xlsx o .csv), tutto nel browser, senza librerie.
 import { norm } from "./pantry.js";
-import { catOf } from "./categories.js";
+import { catOf } from "../categories.js";
 
 // ---------- lettura xlsx (zip + XML) ----------
 async function unzip(buf) {

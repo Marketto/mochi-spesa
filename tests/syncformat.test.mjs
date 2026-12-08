@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { merge, normalize, stamp, pick, same, canWrite, SCHEMA, emptyState } from "../js/store.js";
+import { merge, normalize, stamp, pick, same, canWrite, SCHEMA, emptyState } from "../js/logic/store.js";
 
 // stato com'era scritto dalla v1.9.0 (formato v1)
 const v19 = () => ({

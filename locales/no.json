@@ -632,5 +632,21 @@
   "phr.carezza": "Så deilig ♡|Mal mal~ ♪",
   "phr.abbraccio": "En kjempestor klem ♡|Klem! ♡",
   "phr.pausa": "Trenger du noe mer? ✿|Jeg er her ♡",
-  "phr.nanna": "Jeg tar en liten lur… zzz|Vekk meg når du vil ♡"
+  "phr.nanna": "Jeg tar en liten lur… zzz|Vekk meg når du vil ♡",
+  "bg.title": "Fortsette også utenfor appen?",
+  "bg.body": "Hvis du bytter app eller slår av skjermen, fortsetter jeg å lese kundeavisene og sier fra når jeg er ferdig. Til det spiller jeg en lyd som ikke høres.",
+  "bg.yes": "Ja, fortsett",
+  "bg.no": "Nei takk",
+  "bg.ios": "På iPhone, bli i appen til jeg er ferdig: utenfor appen stopper arbeidet.",
+  "bg.working": "Jobber…",
+  "bg.done": "Ferdig!",
+  "bg.row": "Utenfor appen",
+  "bg.change": "Endre",
+  "bg.state.ios": "På iPhone stopper arbeidet utenfor appen.",
+  "bg.state.ask": "Jeg spør ved den første lange oppgaven.",
+  "bg.state.no": "Jeg tar pause til du kommer tilbake.",
+  "bg.state.yes": "Jeg fortsetter og sier fra til slutt.",
+  "bg.state.yes-no-notes": "Jeg fortsetter, men varsler er blokkert: jeg kan ikke si fra.",
+  "new.mascot": "Mochi er mer levende: følger fingeren din, maler, klemmer deg og har nye ansiktsuttrykk",
+  "new.background": "Lange kundeaviser fortsetter selv om du bytter app eller slår av skjermen (hvis du vil)"
 }

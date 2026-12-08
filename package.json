@@ -5,10 +5,14 @@
   "description": "Lista della spesa condivisa kawaii",
   "scripts": {
     "icons": "node tools/build-icons.mjs",
-    "test": "node --test tests/*.test.mjs",
+    "test": "node --test tests/*.test.mjs && node tools/i18n-check.mjs && node tools/privacy-check.mjs && node tools/docs-check.mjs && node tools/mappa.mjs --check",
     "ui": "node tools/ui-audit.mjs",
     "app-icon": "node tools/app-icon.mjs",
-    "mascotte": "node tools/mascotte-check.mjs"
+    "mascotte": "node tools/mascotte-check.mjs",
+    "i18n": "node tools/i18n-check.mjs",
+    "mappa": "node tools/mappa.mjs",
+    "docs": "node tools/docs-check.mjs",
+    "prepare": "git config core.hooksPath .githooks 2>/dev/null || true"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",

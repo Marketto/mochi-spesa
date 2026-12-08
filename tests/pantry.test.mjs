@@ -1,8 +1,8 @@
 // Test della dispensa: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { sameProduct, parseShelves, shelvesToText, placeOptions, addQty, stepQty, parsePlace } from "../js/pantry.js";
-import { merge, emptyState } from "../js/store.js";
+import { sameProduct, parseShelves, shelvesToText, placeOptions, addQty, stepQty, parsePlace } from "../js/logic/pantry.js";
+import { merge, emptyState } from "../js/logic/store.js";
 
 test("stesso prodotto", () => {
   assert.ok(sameProduct("Latte", "latte"));
@@ -46,7 +46,7 @@ test("merge della dispensa tra telefoni", () => {
   assert.equal(m.preferenze.p.tipo, "evita");
 });
 
-import { levelsTopDown, nextLevel, splitLevels, shelfRenamer } from "../js/pantry.js";
+import { levelsTopDown, nextLevel, splitLevels, shelfRenamer } from "../js/logic/pantry.js";
 test("ripiani: ordine visivo, prossimo, testo", () => {
   assert.deepEqual(levelsTopDown({ ripiani: ["1", "2", "3"], basso: true }), ["3", "2", "1"]);
   assert.deepEqual(levelsTopDown({ ripiani: ["Alto", "Basso"] }), ["Alto", "Basso"]);

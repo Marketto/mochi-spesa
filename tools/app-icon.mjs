@@ -41,7 +41,9 @@ fs.writeFileSync("icons/icon.svg", icon.replace("<svg ", '<svg data-app-forge="R
 const mini = mascotSVG({ size: 120, mini: true, uid: "fav" });
 const [mx, my, mw] = mini.match(/viewBox="([^"]+)"/)[1].split(" ").map(Number);
 fs.writeFileSync("icons/favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">${stops.map((c, i) => `<stop offset="${i / (stops.length - 1)}" stop-color="${c}"/>`).join("")}</linearGradient></defs><rect width="120" height="120" rx="28" fill="url(#fbg)"/><g transform="translate(8 8) scale(${(104 / mw).toFixed(4)}) translate(${-mx} ${-my})">${strip(mini)}</g></svg>`);
-for (const [name, svg, size] of [["icon-180.png", icon.replace(/rx="\d+"/, 'rx="0"'), 180], ["icon-192.png", icon, 192], ["icon-512.png", icon, 512], ["icon-maskable-512.png", maskable, 512]]) {
+// R17: icona piccola della barra di stato per le notifiche: sagoma bianca della versione mini (Android la vuole così).
+const badge = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${mx} ${my} ${mw} ${mw}" style="filter:brightness(0) invert(1)">${strip(mini)}</svg>`;
+for (const [name, svg, size] of [["badge-96.png", badge, 96], ["icon-180.png", icon.replace(/rx="\d+"/, 'rx="0"'), 180], ["icon-192.png", icon, 192], ["icon-512.png", icon, 512], ["icon-maskable-512.png", maskable, 512]]) {
   await page.setViewportSize({ width: size, height: size });
   await page.setContent(`<body style="margin:0;background:transparent">${svg.replace("<svg ", `<svg width="${size}" height="${size}" `)}</body>`);
   await page.screenshot({ path: `icons/${name}`, omitBackground: true, clip: { x: 0, y: 0, width: size, height: size } });

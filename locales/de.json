@@ -632,5 +632,21 @@
   "phr.carezza": "Wie schön ♡|Schnurr schnurr~ ♪",
   "phr.abbraccio": "Eine riesengroße Umarmung ♡|Knuddel! ♡",
   "phr.pausa": "Brauchst du noch was? ✿|Ich bin da ♡",
-  "phr.nanna": "Ich mache ein Nickerchen… zzz|Weck mich, wann du willst ♡"
+  "phr.nanna": "Ich mache ein Nickerchen… zzz|Weck mich, wann du willst ♡",
+  "bg.title": "Auch außerhalb der App weitermachen?",
+  "bg.body": "Wenn du die App wechselst oder den Bildschirm ausschaltest, lese ich die Prospekte weiter und sage dir Bescheid, wenn ich fertig bin. Dafür läuft ein unhörbarer Ton.",
+  "bg.yes": "Ja, weiter",
+  "bg.no": "Nein, danke",
+  "bg.ios": "Auf dem iPhone bleib in der App, bis ich fertig bin: außerhalb stoppt die Arbeit.",
+  "bg.working": "Arbeite…",
+  "bg.done": "Fertig!",
+  "bg.row": "Außerhalb der App",
+  "bg.change": "Ändern",
+  "bg.state.ios": "Auf dem iPhone stoppt die Arbeit außerhalb der App.",
+  "bg.state.ask": "Ich frage dich bei der ersten langen Aufgabe.",
+  "bg.state.no": "Ich pausiere, bis du zurückkommst.",
+  "bg.state.yes": "Ich mache weiter und sage dir am Ende Bescheid.",
+  "bg.state.yes-no-notes": "Ich mache weiter, aber Mitteilungen sind blockiert: ich kann dich nicht benachrichtigen.",
+  "new.mascot": "Mochi ist lebendiger: folgt deinem Finger, schnurrt, umarmt dich und hat neue Gesichter",
+  "new.background": "Lange Prospekte laufen weiter, auch wenn du die App wechselst oder den Bildschirm ausschaltest (wenn du willst)"
 }

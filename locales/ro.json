@@ -632,5 +632,21 @@
   "phr.carezza": "Ce plăcut ♡|Tor-tor~ ♪",
   "phr.abbraccio": "O îmbrățișare mare-mare ♡|Squish! ♡",
   "phr.pausa": "Mai ai nevoie de ceva? ✿|Sunt aici ♡",
-  "phr.nanna": "Trag un pui de somn… zzz|Trezește-mă oricând ♡"
+  "phr.nanna": "Trag un pui de somn… zzz|Trezește-mă oricând ♡",
+  "bg.title": "Continui și în afara aplicației?",
+  "bg.body": "Dacă treci la altă aplicație sau stingi ecranul, continui să citesc pliantele și te anunț când termin. Pentru asta redau un sunet care nu se aude.",
+  "bg.yes": "Da, continuă",
+  "bg.no": "Nu, mulțumesc",
+  "bg.ios": "Pe iPhone rămâi în aplicație până termin: în afara ei lucrul se oprește.",
+  "bg.working": "Lucrez…",
+  "bg.done": "Gata!",
+  "bg.row": "În afara aplicației",
+  "bg.change": "Schimbă",
+  "bg.state.ios": "Pe iPhone lucrul se oprește în afara aplicației.",
+  "bg.state.ask": "Te întreb la prima sarcină lungă.",
+  "bg.state.no": "Mă opresc până revii.",
+  "bg.state.yes": "Continui și te anunț la final.",
+  "bg.state.yes-no-notes": "Continui, dar notificările sunt blocate: nu te pot anunța.",
+  "new.mascot": "Mochi e mai vie: îți urmărește degetul, toarce, te îmbrățișează și are expresii noi",
+  "new.background": "Pliantele lungi continuă chiar dacă schimbi aplicația sau stingi ecranul (dacă vrei)"
 }

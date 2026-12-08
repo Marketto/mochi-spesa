@@ -1,5 +1,5 @@
 // Prezzi gratuiti da Open Prices (Open Food Facts): segnalati dalla community, dati ODbL. Nessuna chiave.
-import { norm } from "./pantry.js";
+import { norm } from "./logic/pantry.js";
 
 const API = "https://prices.openfoodfacts.org/api/v1/prices";
 export const SITE = "https://prices.openfoodfacts.org";

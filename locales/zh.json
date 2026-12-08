@@ -632,5 +632,21 @@
   "phr.carezza": "好舒服 ♡|呼噜呼噜~ ♪",
   "phr.abbraccio": "大大的拥抱 ♡|抱抱！♡",
   "phr.pausa": "还需要什么吗？✿|我在这里 ♡",
-  "phr.nanna": "打个小盹… zzz|随时叫醒我 ♡"
+  "phr.nanna": "打个小盹… zzz|随时叫醒我 ♡",
+  "bg.title": "在应用外也继续吗？",
+  "bg.body": "如果你切换应用或关闭屏幕，我会继续读取传单，完成后通知你。为此我会播放一段听不到的声音。",
+  "bg.yes": "是，继续",
+  "bg.no": "不用了",
+  "bg.ios": "在 iPhone 上请留在应用中直到完成：离开应用工作会停止。",
+  "bg.working": "正在处理…",
+  "bg.done": "完成啦！",
+  "bg.row": "应用外",
+  "bg.change": "更改",
+  "bg.state.ios": "在 iPhone 上离开应用工作会停止。",
+  "bg.state.ask": "第一次长时间任务时会问你。",
+  "bg.state.no": "暂停，直到你回来。",
+  "bg.state.yes": "继续，并在结束时通知你。",
+  "bg.state.yes-no-notes": "继续，但通知被阻止：无法通知你。",
+  "new.mascot": "Mochi 更生动了：会跟着手指看、呼噜、拥抱你，还有新表情",
+  "new.background": "长传单在切换应用或关闭屏幕时也能继续读取（如果你愿意）"
 }

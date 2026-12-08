@@ -632,5 +632,21 @@
   "phr.carezza": "Jak miło ♡|Mru mru~ ♪",
   "phr.abbraccio": "Wielki, wielki uścisk ♡|Ściśk! ♡",
   "phr.pausa": "Potrzebujesz czegoś jeszcze? ✿|Jestem tutaj ♡",
-  "phr.nanna": "Utnę sobie drzemkę… zzz|Obudź mnie, kiedy chcesz ♡"
+  "phr.nanna": "Utnę sobie drzemkę… zzz|Obudź mnie, kiedy chcesz ♡",
+  "bg.title": "Kontynuować także poza aplikacją?",
+  "bg.body": "Jeśli przełączysz aplikację lub wyłączysz ekran, będę dalej czytać gazetki i dam znać, gdy skończę. W tym celu odtwarzam niesłyszalny dźwięk.",
+  "bg.yes": "Tak, kontynuuj",
+  "bg.no": "Nie, dziękuję",
+  "bg.ios": "Na iPhonie zostań w aplikacji, aż skończę: poza nią praca się zatrzymuje.",
+  "bg.working": "Pracuję…",
+  "bg.done": "Gotowe!",
+  "bg.row": "Poza aplikacją",
+  "bg.change": "Zmień",
+  "bg.state.ios": "Na iPhonie praca zatrzymuje się poza aplikacją.",
+  "bg.state.ask": "Zapytam przy pierwszym długim zadaniu.",
+  "bg.state.no": "Zatrzymuję się, aż wrócisz.",
+  "bg.state.yes": "Kontynuuję i dam znać na końcu.",
+  "bg.state.yes-no-notes": "Kontynuuję, ale powiadomienia są zablokowane: nie mogę dać znać.",
+  "new.mascot": "Mochi jest żywsza: śledzi palec, mruczy, przytula i ma nowe miny",
+  "new.background": "Długie gazetki czytają się dalej, nawet gdy zmienisz aplikację lub wyłączysz ekran (jeśli chcesz)"
 }

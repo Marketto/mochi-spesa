@@ -632,5 +632,21 @@
   "phr.carezza": "Che bello ♡|Fusa fusa~ ♪",
   "phr.abbraccio": "Un abbraccio grande grande ♡|Squish! ♡",
   "phr.pausa": "Ti serve qualcos'altro? ✿|Io sono qui ♡",
-  "phr.nanna": "Faccio un pisolino… zzz|Svegliami quando vuoi ♡"
+  "phr.nanna": "Faccio un pisolino… zzz|Svegliami quando vuoi ♡",
+  "bg.title": "Continuo anche fuori dall'app?",
+  "bg.body": "Se passi a un'altra app o spegni lo schermo continuo a leggere i volantini e ti avviso quando ho finito. Per riuscirci tengo acceso un audio che non si sente.",
+  "bg.yes": "Sì, continua",
+  "bg.no": "No, grazie",
+  "bg.ios": "Su iPhone resta nell'app finché non ho finito: fuori dall'app il lavoro si ferma.",
+  "bg.working": "Lavoro in corso…",
+  "bg.done": "Ho finito!",
+  "bg.row": "Fuori dall'app",
+  "bg.change": "Cambia",
+  "bg.state.ios": "Su iPhone il lavoro si ferma fuori dall'app.",
+  "bg.state.ask": "Te lo chiedo al primo lavoro lungo.",
+  "bg.state.no": "Mi fermo finché non torni.",
+  "bg.state.yes": "Continuo e ti avviso alla fine.",
+  "bg.state.yes-no-notes": "Continuo, ma le notifiche sono bloccate: non posso avvisarti.",
+  "new.mascot": "Mochi è più viva: segue il dito, fa le fusa, ti abbraccia e ha nuove espressioni",
+  "new.background": "I volantini lunghi continuano anche se cambi app o spegni lo schermo (se lo vuoi)"
 }

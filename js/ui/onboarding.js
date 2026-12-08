@@ -1,21 +1,13 @@
-// Privacy e condizioni, novità, presentazione iniziale e guida sugli elementi.
+// Novità, presentazione iniziale (con accettazione di privacy e condizioni) e guida sugli elementi.
+export { legalHtml, openLegal };
 import * as tour from "../tour.js";
 import { mascotSVG } from "../mascot.js";
 import { t, locale } from "../i18n.js";
 import { APP_VERSION, POLICY_VERSION } from "../version.js";
 import { render, renderInstall } from "../app.js";
+import { legalHtml, openLegal } from "../legal.js";
 import { $, confetti, esc, ic, lsGet, lsSet, me, mochi, motionOk, selectTab, setMe, tabs } from "./core.js";
 import { changeLang, fillLangSelect, fillSettings } from "./settings.js";
-
-// ---------- PRIVACY E CONDIZIONI ----------
-export function legalHtml() {
-  const sec = (icon, title, prefix, n) => `<h3>${ic(icon)} ${esc(t(title))}</h3><ul>${
-    Array.from({ length: n }, (_, i) => `<li>${linkify(esc(t(`${prefix}${i + 1}`)))}</li>`).join("")}</ul>`;
-  const linkify = h => h.replace(/github\.com\/Marketto\/mochi-spesa\/issues/, m => `<a href="https://${m}" target="_blank" rel="noopener">${m}</a>`);
-  return `<p class="hint">${esc(t("legal.updated", { date: new Date(POLICY_VERSION.slice(0, 10)).toLocaleDateString(locale(), { dateStyle: "long" }) }))}</p>
-    ${sec("privacy", "legal.privacyTitle", "legal.p", 19)}${sec("terms", "legal.termsTitle", "legal.t", 7)}`;
-}
-export function openLegal() { $("#legal-body").innerHTML = legalHtml(); $("#legal").showModal(); }
 
 // ---------- NOVITÀ ----------
 export function openNews(releases, soloNuove = true) {

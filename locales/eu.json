@@ -632,5 +632,21 @@
   "phr.carezza": "Ze ondo ♡|Urru urru~ ♪",
   "phr.abbraccio": "Besarkada handi-handi bat ♡|Squish! ♡",
   "phr.pausa": "Beste ezer behar duzu? ✿|Hemen nago ♡",
-  "phr.nanna": "Siesta txiki bat… zzz|Esnatu nazazu nahi duzunean ♡"
+  "phr.nanna": "Siesta txiki bat… zzz|Esnatu nazazu nahi duzunean ♡",
+  "bg.title": "Aplikaziotik kanpo ere jarraitu?",
+  "bg.body": "Beste aplikazio batera aldatzen bazara edo pantaila itzaltzen baduzu, liburuxkak irakurtzen jarraituko dut eta amaitzean abisatuko dizut. Horretarako entzuten ez den audio bat jotzen dut.",
+  "bg.yes": "Bai, jarraitu",
+  "bg.no": "Ez, eskerrik asko",
+  "bg.ios": "iPhonean geratu aplikazioan amaitu arte: kanpoan lana gelditu egiten da.",
+  "bg.working": "Lanean…",
+  "bg.done": "Amaituta!",
+  "bg.row": "Aplikaziotik kanpo",
+  "bg.change": "Aldatu",
+  "bg.state.ios": "iPhonean lana gelditu egiten da aplikaziotik kanpo.",
+  "bg.state.ask": "Lehen lan luzean galdetuko dizut.",
+  "bg.state.no": "Gelditu egiten naiz itzuli arte.",
+  "bg.state.yes": "Jarraitzen dut eta amaieran abisatuko dizut.",
+  "bg.state.yes-no-notes": "Jarraitzen dut, baina jakinarazpenak blokeatuta daude: ezin dizut abisatu.",
+  "new.mascot": "Mochi biziagoa da: hatza jarraitzen du, urrumaka egiten du, besarkatzen zaitu eta aurpegiera berriak ditu",
+  "new.background": "Liburuxka luzeek jarraitu egiten dute aplikazioz aldatu edo pantaila itzali arren (nahi baduzu)"
 }

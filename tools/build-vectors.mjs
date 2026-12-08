@@ -1,7 +1,7 @@
 // Genera tests/vectors/*.json: input scritti a mano, "atteso" calcolato da merge() e poi controllato a mano.
 // Usato anche dai test di altri client (es. SmartBridge): niente dati personali.
 import { writeFileSync } from "node:fs";
-import { merge, canWrite } from "../js/store.js";
+import { merge, canWrite } from "../js/logic/store.js";
 const NOW = 1800000000000, DAY = 86400000;
 const V = [
   ["01-chiave-sconosciuta-conservata", "Chiavi in cima sconosciute: una mappa (unita per elemento) e due valori semplici (vince updatedAt più alto; senza updatedAt vince il remoto).",

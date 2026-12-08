@@ -580,3 +580,10 @@ p, label, li, legend, summary, h2, h3 { overflow-wrap: break-word; }
 .ver-chip { border-width: 8px 0; min-width: 44px; }
 .title-row:first-child { flex-wrap: wrap; row-gap: 0; }
 .chip { max-width: 100%; overflow-wrap: anywhere; }
+
+/* R14: scarico di responsabilità evidenziato in cima a privacy e condizioni */
+.disclaimer { background: var(--warn-soft); color: var(--ink); border: 2px solid var(--warn); border-radius: 16px; padding: 10px 14px; margin: 8px 0 14px; }
+.disclaimer p { margin: 4px 0; }
+.disclaimer .mi { color: var(--warn); }
+.bg-row { flex-wrap: wrap; margin: 8px 0; }
+.bg-row .grow { flex: 1 1 200px; margin: 0; }

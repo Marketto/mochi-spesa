@@ -1,7 +1,7 @@
 // Sincronizzazione con Dropbox (formato in docs/sync-format.md).
 import { frase } from "../mascot.js";
 import { legacyCat } from "../categories.js";
-import { merge, normalize, same, live, canWrite } from "../store.js";
+import { merge, normalize, same, live, canWrite } from "../logic/store.js";
 import { t, locale } from "../i18n.js";
 import * as dbx from "../dropbox.js";
 import { $, connectDropbox, DBX_CFG_KEY, dbxCfg, folderOf, lsGet, lsSet, me, mochi, save, seen, setState, state, toast } from "./core.js";
