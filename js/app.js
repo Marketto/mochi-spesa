@@ -53,7 +53,9 @@ export function renderLista() {
     const g = groups[c]; if (!g) continue;
     g.sort((a, b) => (a.fatto - b.fatto) || (a.ts || 0) - (b.ts || 0));
     h += `<section class="group" aria-labelledby="g-${c}"><h2 id="g-${c}">${ic(iconOf(c), "em")}${esc(t("cat." + c))}</h2><div class="card"><ul class="items">`;
-    for (const it of g) {
+    for (const it0 of g) {
+      // quantità davanti al nome, come in Dispensa; i vecchi «Uova 6» si mostrano già separati
+      const it = it0.qta ? it0 : { ...it0, ...parseAdd(it0.nome) };
       const chi = it.da && it.da !== me().nome ? it.da : "";
       const isNew = !seen.has(it.id); seen.add(it.id);
       const id = esc(it.id);
@@ -63,10 +65,10 @@ export function renderLista() {
         <div class="swipe-bg" aria-hidden="true">${ic("delete")}</div>
         <div class="item-row">
         <label class="tick"><input type="checkbox" data-chk="${id}" data-fk="c${id}"${it.fatto ? " checked" : ""}>
-          <span class="txt"><span class="n">${esc(it.nome)}</span>
+          <span class="pq${it.qta ? "" : " dim"}" aria-hidden="true">${esc(it.qta || "1")}</span><span class="txt"><span class="n">${esc(it.nome)}</span>
           ${prendi || neg ? `<span class="badges">${prendi}${neg}</span>` : ""}
           ${chi ? `<span class="meta">${esc(t("list.addedBy", { name: chi }))}</span>` : ""}${it.nota ? `<span class="meta">${esc(it.nota)}</span>` : ""}</span></label>
-        <button class="qty-btn" type="button" data-qty="${id}" data-fk="q${id}" aria-label="${esc(t("list.qtyFor", { name: it.nome, qty: it.qta || "–" }))}">${it.qta ? esc(it.qta) : ic("edit")}</button>
+        <button class="qty-btn" type="button" data-qty="${id}" data-fk="q${id}" aria-label="${esc(t("list.qtyFor", { name: it.nome, qty: it.qta || "–" }))}">${ic("edit")}</button>
         <button class="icon-btn danger" type="button" data-del="${id}" data-fk="d${id}" aria-label="${esc(t("list.delete", { name: it.nome }))}">${ic("delete")}</button>
         </div></li>`;
     }

@@ -388,7 +388,7 @@ details.adv[open] summary::after { transform: rotate(180deg); }
 .qty-btn:hover { border-color: var(--pink); }
 .qty-btn .mi { color: var(--muted); }
 /* Dispensa: quantità davanti al prodotto (vuota = 1, più tenue) */
-.pq { flex: none; min-width: 58px; max-width: 34%; padding: 4px 8px; margin-inline-start: 6px; border-radius: 12px; background: var(--pink-soft); color: var(--ink); font-weight: 800; font-size: 15px; text-align: center; overflow-wrap: anywhere; line-height: 1.2; }
+.pq { flex: none; min-width: 50px; max-width: 30%; padding: 4px 6px; margin-inline-start: 2px; border-radius: 12px; background: var(--pink-soft); color: var(--ink); font-weight: 800; font-size: 15px; text-align: center; overflow-wrap: anywhere; line-height: 1.2; }
 .pq.dim { background: none; color: var(--muted); font-weight: 700; }
 .item .badges { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0; }
 .store-badge { background: var(--lav-soft); color: var(--lav); }
@@ -593,3 +593,4 @@ p, label, li, legend, summary, h2, h3 { overflow-wrap: break-word; }
 .disclaimer .mi { color: var(--warn); }
 .bg-row { flex-wrap: wrap; margin: 8px 0; }
 .bg-row .grow { flex: 1 1 200px; margin: 0; }
+.tick .pq { margin-inline-end: -4px; }

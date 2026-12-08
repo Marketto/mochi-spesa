@@ -69,7 +69,8 @@ export async function takenFromStore(it) {
 
 /** Matita / quantità sulla voce della lista: nome, quantità e categoria. */
 export async function editQty(id) {
-  const it = state.items[id]; if (!it) return;
+  const it0 = state.items[id]; if (!it0) return;
+  const it = it0.qta ? it0 : { ...it0, ...parseAdd(it0.nome) }; // «Uova 6» → nome «Uova», quantità «6»
   const cur = catId(it.cat);
   const r = await sheet({
     title: t("pantry.edit", { name: it.nome }), icon: "edit",
