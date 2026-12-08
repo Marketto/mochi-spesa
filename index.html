@@ -29,20 +29,21 @@
 </div>
 
 <header class="top">
-  <div class="mascot-wrap">
-    <button class="mascot" id="mascot" type="button" data-i18n-attr="aria-label:a11y.mascot"></button>
-    <p class="bubble" id="bubble" aria-hidden="true"></p>
-  </div>
-  <div class="title">
-    <div class="title-row"><h1>Mochi <span data-i18n="app.word">Spesa</span></h1>
-      <button class="ver-chip" type="button" id="ver-chip"></button></div>
-    <div class="title-row">
-      <button class="sync" id="sync" type="button">
-        <i class="mi mi-phone" id="sync-ic" aria-hidden="true"></i><span id="sync-txt"></span>
-      </button>
-      <button class="icon-btn help-btn" type="button" id="help" data-i18n-attr="aria-label:tour.help" aria-haspopup="dialog">?</button>
-      <button class="icon-btn share-btn" type="button" id="share-top" data-i18n-attr="aria-label:share.btn"><i class="mi mi-share" aria-hidden="true"></i></button>
+  <!-- Due righe (proposta P3 del 2026-12-08, docs/proposte/2026-12-08-testata.json): Mochi e titolo; poi sincronizzazione, guida e condividi larghi come le schede -->
+  <div class="top-a">
+    <div class="mascot-wrap">
+      <button class="mascot" id="mascot" type="button" data-i18n-attr="aria-label:a11y.mascot"></button>
+      <p class="bubble" id="bubble" aria-hidden="true"></p>
     </div>
+    <h1>Mochi <span data-i18n="app.word">Spesa</span></h1>
+    <button class="ver-chip" type="button" id="ver-chip"></button>
+  </div>
+  <div class="top-b">
+    <button class="sync" id="sync" type="button">
+      <i class="mi mi-phone" id="sync-ic" aria-hidden="true"></i><span id="sync-txt"></span>
+    </button>
+    <button class="icon-btn help-btn" type="button" id="help" data-i18n-attr="aria-label:tour.help" aria-haspopup="dialog">?</button>
+    <button class="icon-btn share-btn" type="button" id="share-top" data-i18n-attr="aria-label:share.btn"><i class="mi mi-share" aria-hidden="true"></i></button>
   </div>
 </header>
 
