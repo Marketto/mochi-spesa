@@ -1,5 +1,5 @@
 // Base condivisa dell'interfaccia: utilità, configurazione, stato, mascotte, avvisi, schede e finestre.
-import { mountMochi } from "../mascot.js";
+import { mountMochi } from "../mascot-live.js";
 import { legacyCat } from "../categories.js";
 import { emptyState, normalize, live, uid, stamp } from "../store.js";
 import { t, locale } from "../i18n.js";

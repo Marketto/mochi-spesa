@@ -628,5 +628,9 @@
   "fam.badEmail": "Email no válido.",
   "fam.shareText": "Nuestra lista de la compra en Mochi Spesa: abre el enlace y conecta Dropbox.",
   "fam.connectNow": "Configuración guardada. Ahora entra en Dropbox con tu cuenta: Mochi añadirá solo la carpeta compartida.",
-  "fam.joined": "Carpeta compartida añadida: {folder}"
+  "fam.joined": "Carpeta compartida añadida: {folder}",
+  "phr.carezza": "Qué gustito ♡|Ronroneo~ ♪",
+  "phr.abbraccio": "Un abrazo enorme ♡|¡Squish! ♡",
+  "phr.pausa": "¿Necesitas algo más? ✿|Aquí estoy ♡",
+  "phr.nanna": "Me echo una siestecita… zzz|Despiértame cuando quieras ♡"
 }

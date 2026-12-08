@@ -628,5 +628,9 @@
   "fam.badEmail": "Email mhux validu.",
   "fam.shareText": "Il-lista tax-xiri tagħna fuq Mochi Spesa: iftaħ il-link u qabbad Dropbox.",
   "fam.connectNow": "Settings salvati. Issa idħol f'Dropbox bil-kont tiegħek: Mochi jżid waħdu l-folder maqsum.",
-  "fam.joined": "Folder maqsum miżjud: {folder}"
+  "fam.joined": "Folder maqsum miżjud: {folder}",
+  "phr.carezza": "Kemm hu sabiħ ♡|Purr purr~ ♪",
+  "phr.abbraccio": "Tgħanniqa kbira kbira ♡|Squish! ♡",
+  "phr.pausa": "Għandek bżonn xi ħaġa oħra? ✿|Jien hawn ♡",
+  "phr.nanna": "Se nieħu għafsa ta' rqad… zzz|Qajjimni meta trid ♡"
 }

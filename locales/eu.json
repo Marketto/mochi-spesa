@@ -628,5 +628,9 @@
   "fam.badEmail": "Posta baliogabea.",
   "fam.shareText": "Gure erosketa-zerrenda Mochi Spesan: ireki esteka eta konektatu Dropbox.",
   "fam.connectNow": "Ezarpenak gordeta. Orain hasi saioa Dropboxen zure kontuarekin: Mochik berak gehituko du partekatutako karpeta.",
-  "fam.joined": "Partekatutako karpeta gehituta: {folder}"
+  "fam.joined": "Partekatutako karpeta gehituta: {folder}",
+  "phr.carezza": "Ze ondo ♡|Urru urru~ ♪",
+  "phr.abbraccio": "Besarkada handi-handi bat ♡|Squish! ♡",
+  "phr.pausa": "Beste ezer behar duzu? ✿|Hemen nago ♡",
+  "phr.nanna": "Siesta txiki bat… zzz|Esnatu nazazu nahi duzunean ♡"
 }

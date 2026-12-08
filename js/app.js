@@ -165,8 +165,8 @@ $("#lista").addEventListener("change", e => {
   mutate((s, now) => { s.items[id] = { ...s.items[id], fatto: checked, updatedAt: now }; });
   if (checked) {
     sparkles(document.querySelector(`[data-chk="${CSS.escape(id)}"]`));
-    if (!live(state.items).some(i => !i.fatto)) { mochi.mood("happy", 3000); mochi.say(frase("finito"), 3500); confetti(); toast(t("toast.allDone"), "mochi"); }
-    else { mochi.mood("happy"); mochi.say(frase("preso")); toast(t("toast.got", { name: it.nome }), "heart"); }
+    if (!live(state.items).some(i => !i.fatto)) { mochi.react("done"); mochi.say(frase("finito"), 3500); confetti(); toast(t("toast.allDone"), "mochi"); }
+    else { mochi.react("good"); mochi.say(frase("preso")); toast(t("toast.got", { name: it.nome }), "heart"); }
   } else toast(t("toast.back", { name: it.nome }), "tab-list");
 });
 export function deleteItem(id, focusFrom) {
@@ -214,7 +214,7 @@ $("#clear-done").addEventListener("click", async () => {
   const n = live(state.items).filter(i => i.fatto).length;
   if (!(await confirmDlg(t("list.clearConfirm", { n }), t("list.clearYes"), "clean"))) return;
   mutate((s, now) => { for (const i of live(s.items)) if (i.fatto) s.items[i.id] = { ...i, deleted: true, updatedAt: now }; });
-  $("#add-nome").focus(); mochi.mood("happy"); mochi.say(frase("pulito")); toast(t("toast.cleared"), "clean");
+  $("#add-nome").focus(); mochi.mood("joy"); mochi.say(frase("pulito")); toast(t("toast.cleared"), "clean");
 });
 
 // colore barre di sistema allineato al tema
@@ -231,7 +231,7 @@ $("#mic").hidden = !voice.supported();
 $("#mic").addEventListener("click", () => {
   if (stopVoice) { stopVoice(); return; }
   const msg = $("#voice-msg"), inp = $("#add-nome");
-  setMic(true); msg.textContent = t("voice.listening"); mochi.mood("wow", 0); mochi.say(frase("guardo"), 8000);
+  setMic(true); msg.textContent = t("voice.listening"); mochi.mood("think", 0); mochi.say(frase("guardo"), 8000);
   try {
     stopVoice = voice.listen(locale(), {
       onText: (txt, fine) => {
@@ -239,7 +239,7 @@ $("#mic").addEventListener("click", () => {
         if (!txt) { msg.textContent = t("voice.none"); return; }
         const lista = voice.toList(txt, lang());
         inp.value = lista; msg.textContent = t("voice.heard", { text: lista });
-        mochi.mood("happy"); inp.focus();
+        mochi.mood("joy"); inp.focus();
       },
       onEnd: () => { stopVoice = null; setMic(false); },
       onError: err => { msg.textContent = t(err === "not-allowed" || err === "service-not-allowed" ? "voice.denied" : "voice.none"); },
@@ -253,7 +253,7 @@ export async function shareApp(btn) {
   const url = dbx.redirectUri(); // indirizzo pubblico dell'app, senza configurazioni né dati
   const data = { title: t("share.title"), text: t("share.text"), url };
   try {
-    if (navigator.share) { await navigator.share(data); mochi.mood("happy"); mochi.say(frase("aggiunto")); return; }
+    if (navigator.share) { await navigator.share(data); mochi.mood("joy"); mochi.say(frase("aggiunto")); return; }
   } catch (e) { if (e && e.name === "AbortError") return; }
   try { await navigator.clipboard.writeText(`${data.text} ${url}`); toast(t("share.copied"), "share"); }
   catch { await confirmDlg(`${t("dbx.copyThis")} ${url}`, t("common.close"), "share"); }
@@ -278,7 +278,7 @@ export let installEvt = null;
 export const standalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 export const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; renderInstall(); });
-addEventListener("appinstalled", () => { installEvt = null; renderInstall(); toast(t("install.done"), "install"); mochi.mood("happy", 2500); confetti(); });
+addEventListener("appinstalled", () => { installEvt = null; renderInstall(); toast(t("install.done"), "install"); mochi.mood("joy", 2500); confetti(); });
 export function renderInstall() {
   const box = $("#install");
   const later = lsGet("mochi.installLater", 0);
@@ -328,7 +328,7 @@ export function renderInstall() {
       toast(t("dbx.configReceived"), "send-love");
     }
   }
-  try { if (await dbx.handleRedirect()) { toast(t("dbx.connected"), "cloud-ok"); mochi.mood("happy", 2500); mochi.say(frase("connesso")); resumeInvite().catch(e => toast(e.message, "warn")); } }
+  try { if (await dbx.handleRedirect()) { toast(t("dbx.connected"), "cloud-ok"); mochi.mood("joy", 2500); mochi.say(frase("connesso")); resumeInvite().catch(e => toast(e.message, "warn")); } }
   catch (e) { toast(e.message, "warn"); }
 
   window.__mlog?.("Dropbox " + (dbx.isConnected() ? "collegato" : "non collegato"));

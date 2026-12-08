@@ -628,5 +628,9 @@
   "fam.badEmail": "Ungültige E-Mail.",
   "fam.shareText": "Unsere Einkaufsliste in Mochi Spesa: öffne den Link und verbinde Dropbox.",
   "fam.connectNow": "Einstellungen gespeichert. Melde dich jetzt mit deinem Konto bei Dropbox an: Mochi fügt den geteilten Ordner selbst hinzu.",
-  "fam.joined": "Geteilter Ordner hinzugefügt: {folder}"
+  "fam.joined": "Geteilter Ordner hinzugefügt: {folder}",
+  "phr.carezza": "Wie schön ♡|Schnurr schnurr~ ♪",
+  "phr.abbraccio": "Eine riesengroße Umarmung ♡|Knuddel! ♡",
+  "phr.pausa": "Brauchst du noch was? ✿|Ich bin da ♡",
+  "phr.nanna": "Ich mache ein Nickerchen… zzz|Weck mich, wann du willst ♡"
 }

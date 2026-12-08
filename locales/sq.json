@@ -628,5 +628,9 @@
   "fam.badEmail": "Email i pavlefshëm.",
   "fam.shareText": "Lista jonë e pazarit në Mochi Spesa: hap lidhjen dhe lidh Dropbox.",
   "fam.connectNow": "Cilësimet u ruajtën. Tani hyr në Dropbox me llogarinë tënde: Mochi do ta shtojë vetë dosjen e ndarë.",
-  "fam.joined": "Dosja e ndarë u shtua: {folder}"
+  "fam.joined": "Dosja e ndarë u shtua: {folder}",
+  "phr.carezza": "Sa bukur ♡|Mërr mërr~ ♪",
+  "phr.abbraccio": "Një përqafim i madh i madh ♡|Shtrëngim! ♡",
+  "phr.pausa": "Të duhet gjë tjetër? ✿|Jam këtu ♡",
+  "phr.nanna": "Po bëj një sy gjumë… zzz|Më zgjo kur të duash ♡"
 }

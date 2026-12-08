@@ -628,5 +628,9 @@
   "fam.badEmail": "Ugyldig e-mail.",
   "fam.shareText": "Vores indkøbsliste i Mochi Spesa: åbn linket og forbind Dropbox.",
   "fam.connectNow": "Indstillinger gemt. Log nu ind på Dropbox med din konto: Mochi tilføjer selv den delte mappe.",
-  "fam.joined": "Delt mappe tilføjet: {folder}"
+  "fam.joined": "Delt mappe tilføjet: {folder}",
+  "phr.carezza": "Hvor dejligt ♡|Spind spind~ ♪",
+  "phr.abbraccio": "Et kæmpe kram ♡|Knus! ♡",
+  "phr.pausa": "Skal du bruge mere? ✿|Jeg er her ♡",
+  "phr.nanna": "Jeg tager en lur… zzz|Væk mig når som helst ♡"
 }

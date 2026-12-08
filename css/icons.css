@@ -1,9 +1,9 @@
 /* Mochi Icons — generato da tools/build-icons.mjs, non modificare a mano.
-   Icone: Phosphor Icons (MIT) https://phosphoricons.com · glifo "mochi" originale (MIT).
+   Icone originali disegnate in tools/icons/icons.mjs (MIT).
    Uso: <i class="mi mi-add" aria-hidden="true"></i> sempre con un testo o un aria-label sul controllo. */
 @font-face {
   font-family: "Mochi Icons";
-  src: url("../fonts/mochi-icons.woff2?v=557e13e9") format("woff2");
+  src: url("../fonts/mochi-icons.woff2?v=4c338a53") format("woff2");
   font-weight: normal; font-style: normal; font-display: block;
 }
 .mi {
@@ -14,87 +14,87 @@
 .mi-add::before { content: "\e001"; content: "\e001" / ""; } /* aggiungi */
 .mi-delete::before { content: "\e002"; content: "\e002" / ""; } /* elimina */
 .mi-clean::before { content: "\e003"; content: "\e003" / ""; } /* togli i presi */
-.mi-close::before { content: "\e004"; content: "\e004" / ""; } /* annulla / chiudi */
-.mi-ok::before { content: "\e005"; content: "\e005" / ""; } /* conferma */
-.mi-save::before { content: "\e006"; content: "\e006" / ""; } /* salva */
-.mi-search::before { content: "\e007"; content: "\e007" / ""; } /* cerca offerte */
-.mi-list-add::before { content: "\e008"; content: "\e008" / ""; } /* aggiungi alla lista */
-.mi-watch::before { content: "\e009"; content: "\e009" / ""; } /* tieni d'occhio */
-.mi-unwatch::before { content: "\e00a"; content: "\e00a" / ""; } /* smetti di monitorare */
-.mi-calc::before { content: "\e00b"; content: "\e00b" / ""; } /* calcola */
-.mi-magic::before { content: "\e00c"; content: "\e00c" / ""; } /* chiedi a Mochi */
-.mi-copy::before { content: "\e00d"; content: "\e00d" / ""; } /* copia link */
-.mi-send-love::before { content: "\e00e"; content: "\e00e" / ""; } /* invia */
-.mi-connect::before { content: "\e00f"; content: "\e00f" / ""; } /* collega */
-.mi-disconnect::before { content: "\e010"; content: "\e010" / ""; } /* scollega */
-.mi-external::before { content: "\e011"; content: "\e011" / ""; } /* apre un sito esterno */
-.mi-flyer::before { content: "\e012"; content: "\e012" / ""; } /* volantino */
-.mi-refresh::before { content: "\e013"; content: "\e013" / ""; } /* sincronizza ora */
-.mi-spinner::before { content: "\e014"; content: "\e014" / ""; } /* caricamento */
+.mi-close::before { content: "\e004"; content: "\e004" / ""; } /* close */
+.mi-ok::before { content: "\e005"; content: "\e005" / ""; } /* ok */
+.mi-save::before { content: "\e006"; content: "\e006" / ""; } /* save */
+.mi-search::before { content: "\e007"; content: "\e007" / ""; } /* search */
+.mi-list-add::before { content: "\e008"; content: "\e008" / ""; } /* list-add */
+.mi-watch::before { content: "\e009"; content: "\e009" / ""; } /* watch */
+.mi-unwatch::before { content: "\e00a"; content: "\e00a" / ""; } /* unwatch */
+.mi-calc::before { content: "\e00b"; content: "\e00b" / ""; } /* calc */
+.mi-magic::before { content: "\e00c"; content: "\e00c" / ""; } /* magic */
+.mi-copy::before { content: "\e00d"; content: "\e00d" / ""; } /* copy */
+.mi-send-love::before { content: "\e00e"; content: "\e00e" / ""; } /* send-love */
+.mi-connect::before { content: "\e00f"; content: "\e00f" / ""; } /* connect */
+.mi-disconnect::before { content: "\e010"; content: "\e010" / ""; } /* disconnect */
+.mi-external::before { content: "\e011"; content: "\e011" / ""; } /* external */
+.mi-flyer::before { content: "\e012"; content: "\e012" / ""; } /* flyer */
+.mi-refresh::before { content: "\e013"; content: "\e013" / ""; } /* refresh */
+.mi-spinner::before { content: "\e014"; content: "\e014" / ""; } /* spinner */
 .mi-tab-list::before { content: "\e015"; content: "\e015" / ""; } /* lista */
-.mi-tab-list-on::before { content: "\e016"; content: "\e016" / ""; } /* lista attiva */
+.mi-tab-list-on::before { content: "\e016"; content: "\e016" / ""; } /* tab-list-on */
 .mi-tab-deals::before { content: "\e017"; content: "\e017" / ""; } /* offerte */
-.mi-tab-deals-on::before { content: "\e018"; content: "\e018" / ""; } /* offerte attiva */
+.mi-tab-deals-on::before { content: "\e018"; content: "\e018" / ""; } /* tab-deals-on */
 .mi-tab-rate::before { content: "\e019"; content: "\e019" / ""; } /* valuta */
-.mi-tab-rate-on::before { content: "\e01a"; content: "\e01a" / ""; } /* valuta attiva */
+.mi-tab-rate-on::before { content: "\e01a"; content: "\e01a" / ""; } /* tab-rate-on */
 .mi-tab-settings::before { content: "\e01b"; content: "\e01b" / ""; } /* impostazioni */
-.mi-tab-settings-on::before { content: "\e01c"; content: "\e01c" / ""; } /* impostazioni attiva */
-.mi-cloud::before { content: "\e01d"; content: "\e01d" / ""; } /* dropbox */
-.mi-cloud-ok::before { content: "\e01e"; content: "\e01e" / ""; } /* sincronizzato */
-.mi-cloud-up::before { content: "\e01f"; content: "\e01f" / ""; } /* sincronizzo */
-.mi-cloud-off::before { content: "\e020"; content: "\e020" / ""; } /* offline / errore */
-.mi-phone::before { content: "\e021"; content: "\e021" / ""; } /* solo su questo telefono */
-.mi-user::before { content: "\e022"; content: "\e022" / ""; } /* tu */
-.mi-pin::before { content: "\e023"; content: "\e023" / ""; } /* zona */
-.mi-key::before { content: "\e024"; content: "\e024" / ""; } /* chiave */
-.mi-store::before { content: "\e025"; content: "\e025" / ""; } /* negozio */
-.mi-star::before { content: "\e026"; content: "\e026" / ""; } /* ottima offerta */
-.mi-down::before { content: "\e027"; content: "\e027" / ""; } /* più economico */
-.mi-warn::before { content: "\e028"; content: "\e028" / ""; } /* attenzione */
-.mi-scan::before { content: "\e029"; content: "\e029" / ""; } /* leggi volantino */
-.mi-shelf::before { content: "\e02a"; content: "\e02a" / ""; } /* scaffale */
-.mi-import::before { content: "\e02b"; content: "\e02b" / ""; } /* importa da file */
-.mi-expiry::before { content: "\e02c"; content: "\e02c" / ""; } /* scadenza */
-.mi-info::before { content: "\e02d"; content: "\e02d" / ""; } /* informazione */
-.mi-heart::before { content: "\e02e"; content: "\e02e" / ""; } /* spuntato */
-.mi-heart-line::before { content: "\e02f"; content: "\e02f" / ""; } /* cuore */
-.mi-basket::before { content: "\e030"; content: "\e030" / ""; } /* lista vuota */
-.mi-percent::before { content: "\e031"; content: "\e031" / ""; } /* sconto */
-.mi-cat-clean::before { content: "\e032"; content: "\e032" / ""; } /* detersivi e casa */
-.mi-cat-body::before { content: "\e033"; content: "\e033" / ""; } /* igiene persona */
-.mi-cat-veg::before { content: "\e034"; content: "\e034" / ""; } /* frutta e verdura */
-.mi-cat-dairy::before { content: "\e035"; content: "\e035" / ""; } /* latte, uova e formaggi */
-.mi-cat-meat::before { content: "\e036"; content: "\e036" / ""; } /* carne e pesce */
-.mi-cat-bread::before { content: "\e037"; content: "\e037" / ""; } /* pane e forno */
-.mi-cat-frozen::before { content: "\e038"; content: "\e038" / ""; } /* surgelati */
-.mi-cat-drinks::before { content: "\e039"; content: "\e039" / ""; } /* bevande */
-.mi-cat-pantry::before { content: "\e03a"; content: "\e03a" / ""; } /* dispensa */
-.mi-cat-other::before { content: "\e03b"; content: "\e03b" / ""; } /* altro */
-.mi-lang::before { content: "\e03c"; content: "\e03c" / ""; } /* lingua */
-.mi-privacy::before { content: "\e03d"; content: "\e03d" / ""; } /* privacy */
-.mi-terms::before { content: "\e03e"; content: "\e03e" / ""; } /* condizioni d'uso */
-.mi-prev::before { content: "\e03f"; content: "\e03f" / ""; } /* indietro (si specchia in RTL) */
-.mi-next::before { content: "\e040"; content: "\e040" / ""; } /* avanti (si specchia in RTL) */
-.mi-gift::before { content: "\e041"; content: "\e041" / ""; } /* novità */
-.mi-wave::before { content: "\e042"; content: "\e042" / ""; } /* benvenuto */
-.mi-party::before { content: "\e043"; content: "\e043" / ""; } /* si parte */
-.mi-coins::before { content: "\e044"; content: "\e044" / ""; } /* valuta */
-.mi-install::before { content: "\e045"; content: "\e045" / ""; } /* installa l'app */
-.mi-share-ios::before { content: "\e046"; content: "\e046" / ""; } /* condividi (iPhone) */
-.mi-mic::before { content: "\e047"; content: "\e047" / ""; } /* detta a voce */
-.mi-share::before { content: "\e048"; content: "\e048" / ""; } /* condividi l'app */
-.mi-tab-pantry::before { content: "\e049"; content: "\e049" / ""; } /* dispensa */
-.mi-tab-pantry-on::before { content: "\e04a"; content: "\e04a" / ""; } /* dispensa attiva */
-.mi-store-room::before { content: "\e04b"; content: "\e04b" / ""; } /* magazzino / cantina */
-.mi-home::before { content: "\e04c"; content: "\e04c" / ""; } /* a casa / metti via */
-.mi-avoid::before { content: "\e04d"; content: "\e04d" / ""; } /* negozio da evitare */
-.mi-avoid-on::before { content: "\e04e"; content: "\e04e" / ""; } /* evitato */
-.mi-star-line::before { content: "\e04f"; content: "\e04f" / ""; } /* preferito (vuoto) */
-.mi-minus::before { content: "\e050"; content: "\e050" / ""; } /* meno */
-.mi-edit::before { content: "\e051"; content: "\e051" / ""; } /* modifica / quantità */
-.mi-undo::before { content: "\e052"; content: "\e052" / ""; } /* annulla */
-.mi-mic-on::before { content: "\e053"; content: "\e053" / ""; } /* sto ascoltando */
-.mi-trophy::before { content: "\e054"; content: "\e054" / ""; } /* prezzo migliore */
+.mi-tab-settings-on::before { content: "\e01c"; content: "\e01c" / ""; } /* tab-settings-on */
+.mi-tab-pantry::before { content: "\e01d"; content: "\e01d" / ""; } /* dispensa */
+.mi-tab-pantry-on::before { content: "\e01e"; content: "\e01e" / ""; } /* tab-pantry-on */
+.mi-cloud::before { content: "\e01f"; content: "\e01f" / ""; } /* cloud */
+.mi-cloud-ok::before { content: "\e020"; content: "\e020" / ""; } /* cloud-ok */
+.mi-cloud-up::before { content: "\e021"; content: "\e021" / ""; } /* cloud-up */
+.mi-cloud-off::before { content: "\e022"; content: "\e022" / ""; } /* cloud-off */
+.mi-phone::before { content: "\e023"; content: "\e023" / ""; } /* phone */
+.mi-user::before { content: "\e024"; content: "\e024" / ""; } /* user */
+.mi-pin::before { content: "\e025"; content: "\e025" / ""; } /* pin */
+.mi-key::before { content: "\e026"; content: "\e026" / ""; } /* key */
+.mi-store::before { content: "\e027"; content: "\e027" / ""; } /* store */
+.mi-star::before { content: "\e028"; content: "\e028" / ""; } /* star */
+.mi-star-line::before { content: "\e029"; content: "\e029" / ""; } /* star-line */
+.mi-down::before { content: "\e02a"; content: "\e02a" / ""; } /* down */
+.mi-warn::before { content: "\e02b"; content: "\e02b" / ""; } /* warn */
+.mi-info::before { content: "\e02c"; content: "\e02c" / ""; } /* info */
+.mi-scan::before { content: "\e02d"; content: "\e02d" / ""; } /* scan */
+.mi-shelf::before { content: "\e02e"; content: "\e02e" / ""; } /* shelf */
+.mi-import::before { content: "\e02f"; content: "\e02f" / ""; } /* import */
+.mi-expiry::before { content: "\e030"; content: "\e030" / ""; } /* expiry */
+.mi-heart::before { content: "\e031"; content: "\e031" / ""; } /* heart */
+.mi-heart-line::before { content: "\e032"; content: "\e032" / ""; } /* heart-line */
+.mi-basket::before { content: "\e033"; content: "\e033" / ""; } /* basket */
+.mi-percent::before { content: "\e034"; content: "\e034" / ""; } /* percent */
+.mi-cat-clean::before { content: "\e035"; content: "\e035" / ""; } /* cat-clean */
+.mi-cat-body::before { content: "\e036"; content: "\e036" / ""; } /* cat-body */
+.mi-cat-veg::before { content: "\e037"; content: "\e037" / ""; } /* cat-veg */
+.mi-cat-dairy::before { content: "\e038"; content: "\e038" / ""; } /* cat-dairy */
+.mi-cat-meat::before { content: "\e039"; content: "\e039" / ""; } /* cat-meat */
+.mi-cat-bread::before { content: "\e03a"; content: "\e03a" / ""; } /* cat-bread */
+.mi-cat-frozen::before { content: "\e03b"; content: "\e03b" / ""; } /* cat-frozen */
+.mi-cat-drinks::before { content: "\e03c"; content: "\e03c" / ""; } /* cat-drinks */
+.mi-cat-pantry::before { content: "\e03d"; content: "\e03d" / ""; } /* cat-pantry */
+.mi-cat-other::before { content: "\e03e"; content: "\e03e" / ""; } /* cat-other */
+.mi-lang::before { content: "\e03f"; content: "\e03f" / ""; } /* lang */
+.mi-privacy::before { content: "\e040"; content: "\e040" / ""; } /* privacy */
+.mi-terms::before { content: "\e041"; content: "\e041" / ""; } /* terms */
+.mi-prev::before { content: "\e042"; content: "\e042" / ""; } /* prev */
+.mi-next::before { content: "\e043"; content: "\e043" / ""; } /* next */
+.mi-undo::before { content: "\e044"; content: "\e044" / ""; } /* undo */
+.mi-gift::before { content: "\e045"; content: "\e045" / ""; } /* gift */
+.mi-wave::before { content: "\e046"; content: "\e046" / ""; } /* wave */
+.mi-party::before { content: "\e047"; content: "\e047" / ""; } /* party */
+.mi-coins::before { content: "\e048"; content: "\e048" / ""; } /* coins */
+.mi-install::before { content: "\e049"; content: "\e049" / ""; } /* install */
+.mi-share-ios::before { content: "\e04a"; content: "\e04a" / ""; } /* share-ios */
+.mi-share::before { content: "\e04b"; content: "\e04b" / ""; } /* share */
+.mi-mic::before { content: "\e04c"; content: "\e04c" / ""; } /* mic */
+.mi-mic-on::before { content: "\e04d"; content: "\e04d" / ""; } /* mic-on */
+.mi-store-room::before { content: "\e04e"; content: "\e04e" / ""; } /* store-room */
+.mi-home::before { content: "\e04f"; content: "\e04f" / ""; } /* home */
+.mi-avoid::before { content: "\e050"; content: "\e050" / ""; } /* avoid */
+.mi-avoid-on::before { content: "\e051"; content: "\e051" / ""; } /* avoid-on */
+.mi-minus::before { content: "\e052"; content: "\e052" / ""; } /* minus */
+.mi-edit::before { content: "\e053"; content: "\e053" / ""; } /* edit */
+.mi-trophy::before { content: "\e054"; content: "\e054" / ""; } /* trophy */
 .mi-mochi::before { content: "\e055"; content: "\e055" / ""; } /* Mochi */
 :root {
   --mi-add: "\e001";
@@ -125,61 +125,61 @@
   --mi-tab-rate-on: "\e01a";
   --mi-tab-settings: "\e01b";
   --mi-tab-settings-on: "\e01c";
-  --mi-cloud: "\e01d";
-  --mi-cloud-ok: "\e01e";
-  --mi-cloud-up: "\e01f";
-  --mi-cloud-off: "\e020";
-  --mi-phone: "\e021";
-  --mi-user: "\e022";
-  --mi-pin: "\e023";
-  --mi-key: "\e024";
-  --mi-store: "\e025";
-  --mi-star: "\e026";
-  --mi-down: "\e027";
-  --mi-warn: "\e028";
-  --mi-scan: "\e029";
-  --mi-shelf: "\e02a";
-  --mi-import: "\e02b";
-  --mi-expiry: "\e02c";
-  --mi-info: "\e02d";
-  --mi-heart: "\e02e";
-  --mi-heart-line: "\e02f";
-  --mi-basket: "\e030";
-  --mi-percent: "\e031";
-  --mi-cat-clean: "\e032";
-  --mi-cat-body: "\e033";
-  --mi-cat-veg: "\e034";
-  --mi-cat-dairy: "\e035";
-  --mi-cat-meat: "\e036";
-  --mi-cat-bread: "\e037";
-  --mi-cat-frozen: "\e038";
-  --mi-cat-drinks: "\e039";
-  --mi-cat-pantry: "\e03a";
-  --mi-cat-other: "\e03b";
-  --mi-lang: "\e03c";
-  --mi-privacy: "\e03d";
-  --mi-terms: "\e03e";
-  --mi-prev: "\e03f";
-  --mi-next: "\e040";
-  --mi-gift: "\e041";
-  --mi-wave: "\e042";
-  --mi-party: "\e043";
-  --mi-coins: "\e044";
-  --mi-install: "\e045";
-  --mi-share-ios: "\e046";
-  --mi-mic: "\e047";
-  --mi-share: "\e048";
-  --mi-tab-pantry: "\e049";
-  --mi-tab-pantry-on: "\e04a";
-  --mi-store-room: "\e04b";
-  --mi-home: "\e04c";
-  --mi-avoid: "\e04d";
-  --mi-avoid-on: "\e04e";
-  --mi-star-line: "\e04f";
-  --mi-minus: "\e050";
-  --mi-edit: "\e051";
-  --mi-undo: "\e052";
-  --mi-mic-on: "\e053";
+  --mi-tab-pantry: "\e01d";
+  --mi-tab-pantry-on: "\e01e";
+  --mi-cloud: "\e01f";
+  --mi-cloud-ok: "\e020";
+  --mi-cloud-up: "\e021";
+  --mi-cloud-off: "\e022";
+  --mi-phone: "\e023";
+  --mi-user: "\e024";
+  --mi-pin: "\e025";
+  --mi-key: "\e026";
+  --mi-store: "\e027";
+  --mi-star: "\e028";
+  --mi-star-line: "\e029";
+  --mi-down: "\e02a";
+  --mi-warn: "\e02b";
+  --mi-info: "\e02c";
+  --mi-scan: "\e02d";
+  --mi-shelf: "\e02e";
+  --mi-import: "\e02f";
+  --mi-expiry: "\e030";
+  --mi-heart: "\e031";
+  --mi-heart-line: "\e032";
+  --mi-basket: "\e033";
+  --mi-percent: "\e034";
+  --mi-cat-clean: "\e035";
+  --mi-cat-body: "\e036";
+  --mi-cat-veg: "\e037";
+  --mi-cat-dairy: "\e038";
+  --mi-cat-meat: "\e039";
+  --mi-cat-bread: "\e03a";
+  --mi-cat-frozen: "\e03b";
+  --mi-cat-drinks: "\e03c";
+  --mi-cat-pantry: "\e03d";
+  --mi-cat-other: "\e03e";
+  --mi-lang: "\e03f";
+  --mi-privacy: "\e040";
+  --mi-terms: "\e041";
+  --mi-prev: "\e042";
+  --mi-next: "\e043";
+  --mi-undo: "\e044";
+  --mi-gift: "\e045";
+  --mi-wave: "\e046";
+  --mi-party: "\e047";
+  --mi-coins: "\e048";
+  --mi-install: "\e049";
+  --mi-share-ios: "\e04a";
+  --mi-share: "\e04b";
+  --mi-mic: "\e04c";
+  --mi-mic-on: "\e04d";
+  --mi-store-room: "\e04e";
+  --mi-home: "\e04f";
+  --mi-avoid: "\e050";
+  --mi-avoid-on: "\e051";
+  --mi-minus: "\e052";
+  --mi-edit: "\e053";
   --mi-trophy: "\e054";
   --mi-mochi: "\e055";
 }

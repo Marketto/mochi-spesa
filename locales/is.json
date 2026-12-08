@@ -628,5 +628,9 @@
   "fam.badEmail": "Ógilt netfang.",
   "fam.shareText": "Innkaupalistinn okkar í Mochi Spesa: opnaðu tengilinn og tengdu Dropbox.",
   "fam.connectNow": "Stillingar vistaðar. Skráðu þig nú inn á Dropbox með þínum reikningi: Mochi bætir sameiginlegu möppunni við sjálft.",
-  "fam.joined": "Sameiginlegri möppu bætt við: {folder}"
+  "fam.joined": "Sameiginlegri möppu bætt við: {folder}",
+  "phr.carezza": "En notalegt ♡|Mal mal~ ♪",
+  "phr.abbraccio": "Risastórt knús ♡|Knús! ♡",
+  "phr.pausa": "Vantar þig eitthvað meira? ✿|Ég er hér ♡",
+  "phr.nanna": "Ég tek smá lúr… zzz|Vektu mig hvenær sem er ♡"
 }

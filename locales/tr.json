@@ -628,5 +628,9 @@
   "fam.badEmail": "Geçersiz e-posta.",
   "fam.shareText": "Mochi Spesa'daki alışveriş listemiz: bağlantıyı aç ve Dropbox'ı bağla.",
   "fam.connectNow": "Ayarlar kaydedildi. Şimdi kendi hesabınla Dropbox'a giriş yap: Mochi paylaşılan klasörü kendisi ekleyecek.",
-  "fam.joined": "Paylaşılan klasör eklendi: {folder}"
+  "fam.joined": "Paylaşılan klasör eklendi: {folder}",
+  "phr.carezza": "Ne güzel ♡|Mır mır~ ♪",
+  "phr.abbraccio": "Kocaman bir sarılma ♡|Sıkıştır! ♡",
+  "phr.pausa": "Başka bir şey lazım mı? ✿|Buradayım ♡",
+  "phr.nanna": "Biraz kestiriyorum… zzz|İstediğin zaman uyandır ♡"
 }

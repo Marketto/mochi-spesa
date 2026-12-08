@@ -8,7 +8,9 @@ Rispondi all'utente in italiano, con tono semplice.
 - Controllo interfaccia: `npm ci` poi `npm run ui` (Playwright + axe; `CHROMIUM_PATH=/usr/bin/google-chrome` se il browser di Playwright manca). Gira anche nel deploy.
 - Dati personali nel repo: `node tools/privacy-check.mjs` (gira anche nel deploy).
 - Controllo regole app: `npx -y github:Marketto/app-forge controlla`.
-- Icone: `npm run icons` (font da Phosphor, elenco in `tools/build-icons.mjs`).
+- Icone dei pulsanti: disegni in `tools/icons/icons.mjs`, poi `npm run icons` (font `fonts/mochi-icons.woff2`).
+- Mascotte (R01–R02): disegno unico in `js/mascot.js` (dal kit `js/mascot-kit.js` di app-forge), animazioni in `css/mascot.css` e `js/mascot-live.js`; controllo `node tools/mascotte-check.mjs`.
+- Icona dell'app e favicon (R04): `npm run app-icon` (da `js/mascot.js`, proporzioni in `tools/icona-app.mjs`). Mai ritoccare a mano SVG e PNG generati.
 - Prova nel browser: `python3 -m http.server 8765` e apri http://localhost:8765/.
 
 ## A ogni rilascio

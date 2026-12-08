@@ -628,5 +628,9 @@
   "fam.badEmail": "Neispravan e-mail.",
   "fam.shareText": "Naš spisak za kupovinu u Mochi Spesi: otvori link i poveži Dropbox.",
   "fam.connectNow": "Postavke sačuvane. Sad se prijavi na Dropbox svojim računom: Mochi će sam dodati dijeljeni folder.",
-  "fam.joined": "Dodan dijeljeni folder: {folder}"
+  "fam.joined": "Dodan dijeljeni folder: {folder}",
+  "phr.carezza": "Kako lijepo ♡|Prede prede~ ♪",
+  "phr.abbraccio": "Veliki veliki zagrljaj ♡|Stisak! ♡",
+  "phr.pausa": "Treba li ti još nešto? ✿|Tu sam ♡",
+  "phr.nanna": "Malo ću odrijemati… zzz|Probudi me kad god hoćeš ♡"
 }

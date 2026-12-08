@@ -628,5 +628,9 @@
   "fam.badEmail": "Email invalid.",
   "fam.shareText": "Lista noastră de cumpărături în Mochi Spesa: deschide linkul și conectează Dropbox.",
   "fam.connectNow": "Setări salvate. Acum conectează-te la Dropbox cu contul tău: Mochi va adăuga singur dosarul partajat.",
-  "fam.joined": "Dosar partajat adăugat: {folder}"
+  "fam.joined": "Dosar partajat adăugat: {folder}",
+  "phr.carezza": "Ce plăcut ♡|Tor-tor~ ♪",
+  "phr.abbraccio": "O îmbrățișare mare-mare ♡|Squish! ♡",
+  "phr.pausa": "Mai ai nevoie de ceva? ✿|Sunt aici ♡",
+  "phr.nanna": "Trag un pui de somn… zzz|Trezește-mă oricând ♡"
 }

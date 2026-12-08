@@ -238,7 +238,7 @@ export async function saveSettings() {
         pagine: [...document.querySelectorAll('#pg-list input[name="pagina"]:checked')].map(x => chains.newPage(x.value)).filter(Boolean), ...coords, updatedAt: now };
     });
     setDirty(false); fillSettings(); render(); renderOfferte();
-    toast(t("set.saved"), "save"); mochi.mood("happy"); mochi.say(nome ? t("phr.nice", { name: nome }) : frase("aggiunto"));
+    toast(t("set.saved"), "save"); mochi.mood("joy"); mochi.say(nome ? t("phr.nice", { name: nome }) : frase("aggiunto"));
   } finally { btn.classList.remove("loading"); btn.removeAttribute("aria-busy"); }
 }
 $("#set-save").addEventListener("click", saveSettings);
@@ -348,7 +348,7 @@ $("#data-import").addEventListener("change", async e => {
     if (!canWrite(merge(state, data))) throw new Error("format");
     // si unisce come con Dropbox: niente va perso, vince la modifica più recente
     setState(merge(state, data)); save(); render(); fillSettings(); scheduleSync();
-    toast(t("data.imported"), "import"); mochi.mood("happy", 1500);
+    toast(t("data.imported"), "import"); mochi.mood("joy", 1500);
   } catch { toast(t("data.importFail"), "warn"); }
 });
 

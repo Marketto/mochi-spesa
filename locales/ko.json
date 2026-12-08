@@ -628,5 +628,9 @@
   "fam.badEmail": "이메일이 올바르지 않아요.",
   "fam.shareText": "Mochi Spesa의 우리 장보기 목록이에요. 링크를 열고 Dropbox를 연결하세요.",
   "fam.connectNow": "설정을 저장했어요. 이제 본인 계정으로 Dropbox에 로그인하세요. 공유 폴더는 Mochi가 알아서 추가해요.",
-  "fam.joined": "공유 폴더 추가됨: {folder}"
+  "fam.joined": "공유 폴더 추가됨: {folder}",
+  "phr.carezza": "좋아요 ♡|골골~ ♪",
+  "phr.abbraccio": "꼬옥 안아 줄게요 ♡|꾸욱! ♡",
+  "phr.pausa": "더 필요한 거 있어요? ✿|여기 있을게요 ♡",
+  "phr.nanna": "잠깐 낮잠… zzz|언제든 깨워 주세요 ♡"
 }

@@ -1,6 +1,6 @@
 // Privacy e condizioni, novità, presentazione iniziale e guida sugli elementi.
 import * as tour from "../tour.js";
-import { MOCHI_SVG } from "../mascot.js";
+import { mascotSVG } from "../mascot.js";
 import { t, locale } from "../i18n.js";
 import { APP_VERSION, POLICY_VERSION } from "../version.js";
 import { render, renderInstall } from "../app.js";
@@ -24,7 +24,7 @@ export function openNews(releases, soloNuove = true) {
   $("#news-body").innerHTML = releases.map(r => `<h3 class="ver">${esc(t("news.version", { v: r.v }))}</h3><ul class="feat">${
     r.items.map(([icon, key]) => `<li>${ic(icon, "feat-ic")}<span>${esc(t(key))}</span></li>`).join("")}</ul>`).join("");
   $("#news").showModal();
-  if (soloNuove) { mochi.mood("happy", 2500); confetti(); }
+  if (soloNuove) { mochi.mood("joy", 2500); confetti(); }
 }
 
 // ---------- WIZARD (primo avvio, riaccettazione policy, o dalle impostazioni) ----------
@@ -55,7 +55,7 @@ export function wizBody(id) {
 }
 export function renderWizard(focusTitle = true) {
   const s = wiz.steps[wiz.step], last = wiz.step === wiz.steps.length - 1, total = wiz.steps.length;
-  $("#wiz-mochi").innerHTML = s.id === "welcome" ? MOCHI_SVG : `<div class="wiz-ic">${ic(s.icon)}</div>`;
+  $("#wiz-mochi").innerHTML = s.id === "welcome" ? mascotSVG() : `<div class="wiz-ic">${ic(s.icon)}</div>`;
   $("#wiz-dots").innerHTML = wiz.steps.map((_, i) => `<li class="${i === wiz.step ? "on" : i < wiz.step ? "done" : ""}"></li>`).join("");
   $("#wiz-dots").hidden = total < 2;
   $("#wiz-step").textContent = total > 1 ? t("wiz.step", { n: wiz.step + 1, total }) : "";
@@ -100,7 +100,7 @@ $("#wiz-next").addEventListener("click", () => {
   if (wiz.steps.length > 1) lsSet("mochi.seen", APP_VERSION);
   $("#wiz").close();
   fillSettings(); render();
-  mochi.mood("happy", 2500); mochi.say(t("phr.nice", { name: me().nome || "♡" }));
+  mochi.mood("joy", 2500); mochi.say(t("phr.nice", { name: me().nome || "♡" }));
   if (wiz.steps.length > 1) confetti();
   renderInstall();
   $("#add-nome").focus();
@@ -111,7 +111,7 @@ $("#wiz-next").addEventListener("click", () => {
 export function startTour(all = false) {
   const steps = all ? tour.STEPS : tour.pick(tour.seen(), APP_VERSION);
   if (all) selectTab(tabs[0], false);
-  tour.runTour(steps, { mascotSvg: MOCHI_SVG, motion: motionOk, onEnd: () => tour.markSeen(APP_VERSION) });
+  tour.runTour(steps, { mascotSvg: mascotSVG(), motion: motionOk, onEnd: () => tour.markSeen(APP_VERSION) });
 }
 $("#help").addEventListener("click", () => startTour(true));
 

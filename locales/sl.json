@@ -628,5 +628,9 @@
   "fam.badEmail": "Neveljaven e-naslov.",
   "fam.shareText": "Naš nakupovalni seznam v Mochi Spesa: odpri povezavo in poveži Dropbox.",
   "fam.connectNow": "Nastavitve shranjene. Zdaj se prijavi v Dropbox s svojim računom: Mochi bo deljeno mapo dodal sam.",
-  "fam.joined": "Dodana deljena mapa: {folder}"
+  "fam.joined": "Dodana deljena mapa: {folder}",
+  "phr.carezza": "Kako lepo ♡|Pred pred~ ♪",
+  "phr.abbraccio": "Velik velik objem ♡|Stisk! ♡",
+  "phr.pausa": "Potrebuješ še kaj? ✿|Tukaj sem ♡",
+  "phr.nanna": "Malo bom zadremala… zzz|Zbudi me, kadar hočeš ♡"
 }

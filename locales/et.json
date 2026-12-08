@@ -628,5 +628,9 @@
   "fam.badEmail": "Vigane e-post.",
   "fam.shareText": "Meie ostunimekiri Mochi Spesas: ava link ja ühenda Dropbox.",
   "fam.connectNow": "Seaded salvestatud. Logi nüüd oma kontoga Dropboxi sisse: Mochi lisab jagatud kausta ise.",
-  "fam.joined": "Jagatud kaust lisatud: {folder}"
+  "fam.joined": "Jagatud kaust lisatud: {folder}",
+  "phr.carezza": "Kui mõnus ♡|Nurr-nurr~ ♪",
+  "phr.abbraccio": "Suur-suur kallistus ♡|Kalli! ♡",
+  "phr.pausa": "Kas vajad veel midagi? ✿|Ma olen siin ♡",
+  "phr.nanna": "Teen väikese uinaku… zzz|Ärata mind, millal tahad ♡"
 }

@@ -628,5 +628,9 @@
   "fam.badEmail": "邮箱无效。",
   "fam.shareText": "我们在 Mochi Spesa 上的购物清单：打开链接并连接 Dropbox。",
   "fam.connectNow": "设置已保存。现在用你自己的账户登录 Dropbox：Mochi 会自动添加共享文件夹。",
-  "fam.joined": "已添加共享文件夹：{folder}"
+  "fam.joined": "已添加共享文件夹：{folder}",
+  "phr.carezza": "好舒服 ♡|呼噜呼噜~ ♪",
+  "phr.abbraccio": "大大的拥抱 ♡|抱抱！♡",
+  "phr.pausa": "还需要什么吗？✿|我在这里 ♡",
+  "phr.nanna": "打个小盹… zzz|随时叫醒我 ♡"
 }

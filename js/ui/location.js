@@ -30,7 +30,7 @@ export async function usaPosizione(btn) {
     const info = await geo.placeInfo(pos, lang()), nome = info?.nome || t("geo.label", pos);
     mutate((s, now) => { s.settings = { ...s.settings, ...pos, paese: info?.paese || "", zona: info?.nome || "", luogo: nome, updatedAt: now }; });
     lsSet(AWAY_KEY, null);
-    $("#z-luogo").value = nome; fillSettings(); msg.textContent = t("geo.ok"); toast(t("geo.ok"), "pin"); mochi.mood("happy"); mochi.say(frase("guardo"));
+    $("#z-luogo").value = nome; fillSettings(); msg.textContent = t("geo.ok"); toast(t("geo.ok"), "pin"); mochi.mood("joy"); mochi.say(frase("guardo"));
   } catch (err) {
     msg.textContent = err && err.code === 1 ? t("geo.denied") : t("geo.fail"); $("#z-luogo").focus();
   } finally { btn.classList.remove("loading"); btn.removeAttribute("aria-busy"); }

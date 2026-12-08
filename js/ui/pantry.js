@@ -41,7 +41,7 @@ export async function addToList(nuovi) {
     aggiunti++; ultimo = nome;
   }
   if (!aggiunti) return;
-  mochi.mood("happy"); mochi.say(frase("aggiunto"));
+  mochi.mood("joy"); mochi.say(frase("aggiunto"));
   toast(aggiunti > 1 ? t("toast.addedN", { n: aggiunti }) : t("toast.added", { name: ultimo }), "add");
   $("#add-nome").focus();
 }
@@ -60,10 +60,10 @@ export async function takenFromStore(it) {
       s.items[it.id] = { ...s.items[it.id], deleted: true, updatedAt: now };
       const d = s.dispensa[it.prendi.dispId]; if (d) s.dispensa[d.id] = { ...d, deleted: true, updatedAt: now };
     });
-    sparkles($("#add-nome")); mochi.mood("happy"); toast(t("pantry.tookFrom", { name: it.nome, place }), "store-room");
+    sparkles($("#add-nome")); mochi.mood("joy"); toast(t("pantry.tookFrom", { name: it.nome, place }), "store-room");
   } else if (r.value === "bought") {
     mutate((s, now) => { s.items[it.id] = { ...s.items[it.id], fatto: true, prendi: null, updatedAt: now }; });
-    mochi.mood("happy"); mochi.say(frase("preso"));
+    mochi.mood("joy"); mochi.say(frase("preso"));
   }
 }
 
@@ -118,7 +118,7 @@ export async function putAway() {
     }
   });
   homeAsked = true; $("#home-card").innerHTML = "";
-  confetti(); mochi.mood("happy", 2500); mochi.say(frase("pulito"));
+  confetti(); mochi.mood("joy", 2500); mochi.say(frase("pulito"));
   toast(t("pantry.putAwayDone", { n: da.length }), "home");
   if (bridge.installed("kapibo")) setTimeout(() => sendToKapibo(da), 1800);
 }
@@ -174,7 +174,7 @@ export async function checkKapibo() {
         for (const it of live(s.items)) if (pantry.sameProduct(it.nome, i.name)) s.items[it.id] = { ...it, deleted: true, updatedAt: now };
       });
     });
-    if (n) { confetti(); mochi.mood("happy", 2500); mochi.say(frase("pulito")); toast(t("pantry.putAwayDone", { n }), "home"); }
+    if (n) { confetti(); mochi.mood("joy", 2500); mochi.say(frase("pulito")); toast(t("pantry.putAwayDone", { n }), "home"); }
   } finally { kapBusy = false; }
 }
 bridge.listen("mochi", checkKapibo);
@@ -271,7 +271,7 @@ $("#f-pantry").addEventListener("submit", e => {
   const nuovi = v.split(/\s*[,;、，]\s*/).filter(Boolean).map(parseAdd);
   mutate((s, now) => { for (const { nome, qta } of nuovi) { const id = uid(); s.dispensa[id] = { id, nome, qta, cat: catOf(nome), ...p, ts: now, updatedAt: now }; } });
   $("#pa-nome").value = ""; $("#pa-nome").focus();
-  toast(t("pantry.added", { n: nuovi.length, place: pantry.placeLabel(p, state.luoghi, nameOf) }), "store-room"); mochi.mood("happy");
+  toast(t("pantry.added", { n: nuovi.length, place: pantry.placeLabel(p, state.luoghi, nameOf) }), "store-room"); mochi.mood("joy");
 });
 $("#pantry").addEventListener("click", async e => {
   const go = e.target.closest("[data-goto]");
@@ -334,7 +334,7 @@ $("#import-file").addEventListener("change", async e => {
     for (const { id, ...r } of plan.upd) if (s.dispensa[id]) s.dispensa[id] = { ...s.dispensa[id], ...r, updatedAt: now };
     for (const id of plan.del) if (s.dispensa[id]) s.dispensa[id] = { ...s.dispensa[id], deleted: true, updatedAt: now };
   });
-  toast(t("pantry.importDone", { n: plan.n }), "import"); mochi.mood("happy");
+  toast(t("pantry.importDone", { n: plan.n }), "import"); mochi.mood("joy");
 });
 
 // editor di posti, scaffali e ripiani

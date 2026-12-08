@@ -628,5 +628,9 @@
   "fam.badEmail": "Ríomhphost neamhbhailí.",
   "fam.shareText": "Ár liosta siopadóireachta ar Mochi Spesa: oscail an nasc agus ceangail Dropbox.",
   "fam.connectNow": "Socruithe sábháilte. Logáil isteach anois ar Dropbox le do chuntas: cuirfidh Mochi an fillteán roinnte leis féin.",
-  "fam.joined": "Fillteán roinnte curtha leis: {folder}"
+  "fam.joined": "Fillteán roinnte curtha leis: {folder}",
+  "phr.carezza": "Nach deas é ♡|Crónán~ ♪",
+  "phr.abbraccio": "Barróg mhór mhór ♡|Fáisc! ♡",
+  "phr.pausa": "An bhfuil aon rud eile uait? ✿|Táim anseo ♡",
+  "phr.nanna": "Néal beag codlata… zzz|Dúisigh mé uair ar bith ♡"
 }

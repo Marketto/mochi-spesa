@@ -628,5 +628,9 @@
   "fam.badEmail": "Ongeldig e-mailadres.",
   "fam.shareText": "Onze boodschappenlijst in Mochi Spesa: open de link en koppel Dropbox.",
   "fam.connectNow": "Instellingen opgeslagen. Log nu in bij Dropbox met je eigen account: Mochi voegt de gedeelde map zelf toe.",
-  "fam.joined": "Gedeelde map toegevoegd: {folder}"
+  "fam.joined": "Gedeelde map toegevoegd: {folder}",
+  "phr.carezza": "Wat fijn ♡|Spinnen~ ♪",
+  "phr.abbraccio": "Een hele grote knuffel ♡|Squish! ♡",
+  "phr.pausa": "Nog iets nodig? ✿|Ik ben hier ♡",
+  "phr.nanna": "Even een dutje… zzz|Maak me wakker wanneer je wilt ♡"
 }

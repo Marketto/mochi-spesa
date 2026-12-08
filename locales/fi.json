@@ -628,5 +628,9 @@
   "fam.badEmail": "Virheellinen sähköposti.",
   "fam.shareText": "Ostoslistamme Mochi Spesassa: avaa linkki ja yhdistä Dropbox.",
   "fam.connectNow": "Asetukset tallennettu. Kirjaudu nyt Dropboxiin omalla tililläsi: Mochi lisää jaetun kansion itse.",
-  "fam.joined": "Jaettu kansio lisätty: {folder}"
+  "fam.joined": "Jaettu kansio lisätty: {folder}",
+  "phr.carezza": "Ihanaa ♡|Kehräys~ ♪",
+  "phr.abbraccio": "Iso iso halaus ♡|Rutistus! ♡",
+  "phr.pausa": "Tarvitsetko vielä jotain? ✿|Olen tässä ♡",
+  "phr.nanna": "Otan pienet nokoset… zzz|Herätä minut milloin vain ♡"
 }

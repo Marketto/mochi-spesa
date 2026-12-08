@@ -628,5 +628,9 @@
   "fam.badEmail": "Nederīgs e-pasts.",
   "fam.shareText": "Mūsu iepirkumu saraksts Mochi Spesa: atver saiti un savieno Dropbox.",
   "fam.connectNow": "Iestatījumi saglabāti. Tagad pieslēdzies Dropbox ar savu kontu: Mochi pats pievienos kopīgoto mapi.",
-  "fam.joined": "Pievienota kopīgotā mape: {folder}"
+  "fam.joined": "Pievienota kopīgotā mape: {folder}",
+  "phr.carezza": "Cik jauki ♡|Murr murr~ ♪",
+  "phr.abbraccio": "Liels liels apskāviens ♡|Spied! ♡",
+  "phr.pausa": "Vajag vēl kaut ko? ✿|Es esmu šeit ♡",
+  "phr.nanna": "Nedaudz nosnaudīšos… zzz|Pamodini, kad vien gribi ♡"
 }

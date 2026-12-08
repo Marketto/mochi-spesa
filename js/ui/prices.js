@@ -81,7 +81,7 @@ export async function findBest(q, link = "") {
     renderBest(res);
   };
   const btn = $("#best-go"); btn.classList.add("loading"); btn.setAttribute("aria-busy", "true");
-  mochi.mood("wow", 0); mochi.say(frase("cerco"), 90000);
+  mochi.mood("think", 0); mochi.say(frase("cerco"), 90000);
   update();
   // 1. i miei prezzi (volantini letti, catene, inseriti a mano, ricerche passate)
   try {
@@ -107,8 +107,8 @@ export async function findBest(q, link = "") {
   if (run !== bestRun) return; // nel frattempo è partita un'altra ricerca: lo spinner è suo
   btn.classList.remove("loading"); btn.removeAttribute("aria-busy");
   update(); lsSet(BEST_KEY, { ...res, stato: { mine: res.stato.mine, op: res.stato.op, serp: res.stato.serp, web: res.stato.web } });
-  if (res.righe.length) { mochi.mood("happy", 2000); mochi.say(t("best.say", { store: res.righe[0].negozio, price: money(res.righe[0].prezzo, res.righe[0].src === "mine" ? undefined : searchCurrency()) })); }
-  else { mochi.mood("sleepy", 2000); mochi.say(frase("niente")); }
+  if (res.righe.length) { mochi.mood("joy", 2000); mochi.say(t("best.say", { store: res.righe[0].negozio, price: money(res.righe[0].prezzo, res.righe[0].src === "mine" ? undefined : searchCurrency()) })); }
+  else { mochi.mood("sad", 2000); mochi.say(frase("niente")); }
 }
 /** Catene da cercare: prima le preferite, poi le più diffuse nel raggio (da OpenStreetMap). */
 export async function chainsNear(s0) {
@@ -172,7 +172,7 @@ $("#best-out").addEventListener("click", e => {
     s.items[id] = { id, nome: r.nome.slice(0, 80), qta: "", cat: catOf(r.nome), fatto: false, da: me().nome,
       nota: t("deals.offerNote", { store: r.negozio || "", price: money(r.prezzo) }), negozio: r.negozio || "", prezzo: r.prezzo, ts: now, updatedAt: now };
   });
-  sparkles(b); toast(t("toast.addedList"), "list-add"); mochi.mood("happy"); mochi.say(frase("aggiunto"));
+  sparkles(b); toast(t("toast.addedList"), "list-add"); mochi.mood("joy"); mochi.say(frase("aggiunto"));
 });
 
 // ---------- VOLANTINI UFFICIALI DELLE CATENE (via ponte) ----------
@@ -293,7 +293,7 @@ $("#fl-file").addEventListener("change", async e => {
   const fino = String(q.form.get("fino") || "");
   const btn = $("#fl-btn"), prog = $("#fl-prog"), msg = $("#fl-msg");
   btn.disabled = true; btn.classList.add("loading"); prog.hidden = false; prog.removeAttribute("value");
-  mochi.mood("wow", 0); mochi.say(frase("guardo"), 120000);
+  mochi.mood("think", 0); mochi.say(frase("guardo"), 120000);
   let text = "";
   try {
     const parts = [];
@@ -305,13 +305,13 @@ $("#fl-file").addEventListener("change", async e => {
       }));
     }
     text = parts.join("\f"); // una "pagina" per file: l'estrazione con l'IA lavora pagina per pagina
-  } catch (err) { msg.textContent = t("fl.err"); toast(t("fl.err"), "warn"); mochi.mood("sleepy", 2000); return; }
+  } catch (err) { msg.textContent = t("fl.err"); toast(t("fl.err"), "warn"); mochi.mood("oops", 2000); return; }
   finally { btn.disabled = false; btn.classList.remove("loading"); prog.hidden = true; }
   const found = flyer.findProducts(text, flyerNames());
   msg.textContent = "";
   ingestFlyer(text, { negozio, validoFino: fino }).then(n => { if (n) { renderDb(); toast(t("db.saved", { n }), "store"); } }).catch(() => {});
-  if (!found.length) { msg.textContent = t("fl.none"); mochi.mood("sleepy", 2000); mochi.say(frase("niente")); return; }
-  mochi.mood("happy", 1500);
+  if (!found.length) { msg.textContent = t("fl.none"); mochi.mood("sad", 2000); mochi.say(frase("niente")); return; }
+  mochi.mood("joy", 1500);
   const r = await sheet({
     title: t("fl.foundTitle"), icon: "scan",
     body: `<p class="hint">${esc(t("fl.foundHint"))} ${ic("store")} <strong>${esc(negozio)}</strong></p><ul class="fl-found">${found.map((f, i) => `<li>
@@ -472,7 +472,7 @@ export async function openCompare() {
       const o = ops[+v]; if (o) s.items[it.id] = { ...it, negozio: o.negozio, prezzo: o.prezzo, updatedAt: now };
     }
   });
-  toast(t("cmp.applied"), "store"); mochi.mood("happy");
+  toast(t("cmp.applied"), "store"); mochi.mood("joy");
 }
 export async function runCompare() {
   const s0 = state.settings, btn = $("#compare");
@@ -494,7 +494,7 @@ export async function runCompare() {
     finally { btn.classList.remove("loading"); btn.removeAttribute("aria-busy"); }
     return;
   }
-  btn.classList.add("loading"); btn.setAttribute("aria-busy", "true"); mochi.mood("wow", 0); mochi.say(frase("cerco"), 90000);
+  btn.classList.add("loading"); btn.setAttribute("aria-busy", "true"); mochi.mood("think", 0); mochi.say(frase("cerco"), 90000);
   toast(t("cmp.searching"), "search");
   try {
     const luogo = zonaAI();
@@ -505,9 +505,9 @@ export async function runCompare() {
     // i volantini ufficiali letti sul telefono vincono sulle stime dell'IA per lo stesso negozio
     for (const r of res) { const p = prodotti.find(x => x.id === r.id); if (p) r.opzioni = mergeOptions([...savedOptions(p.nome), ...(r.opzioni || [])]); }
     mutate((s, now) => { s.confronto = { prodotti: res, fonte: "ai", updatedAt: now }; });
-    mochi.mood("happy", 2000); mochi.say(frase("offerta"));
+    mochi.mood("joy", 2000); mochi.say(frase("offerta"));
     openCompare();
-  } catch (err) { toast(err.message, "warn"); mochi.mood("sleepy", 2000); mochi.say(frase("errore")); }
+  } catch (err) { toast(err.message, "warn"); mochi.mood("oops", 2000); mochi.say(frase("errore")); }
   finally { btn.classList.remove("loading"); btn.removeAttribute("aria-busy"); }
 }
 $("#compare").addEventListener("click", () => state.confronto.updatedAt && Date.now() - state.confronto.updatedAt < 6 * 3600e3 &&
@@ -553,7 +553,7 @@ $("#offerte").addEventListener("click", e => {
     s.items[id] = { id, nome: x.prodotto, qta: "", cat: catOf((x.categoria || "") + " " + x.prodotto), fatto: false, da: me().nome,
       nota: t("deals.offerNote", { store: x.negozio || "", price: money(x.prezzo) }) + (x.validoFino ? " · " + t("deals.until", { date: x.validoFino }) : ""), ts: now, updatedAt: now };
   });
-  sparkles(b); toast(t("toast.addedList"), "list-add"); mochi.mood("happy"); mochi.say(frase("aggiunto"));
+  sparkles(b); toast(t("toast.addedList"), "list-add"); mochi.mood("joy"); mochi.say(frase("aggiunto"));
 });
 
 export let searching = null;
@@ -563,7 +563,7 @@ $("#cerca").addEventListener("click", async () => {
   const btn = $("#cerca");
   btn.classList.add("loading"); btn.setAttribute("aria-busy", "true");
   $("#off-info").textContent = t("deals.searching");
-  mochi.mood("wow", 0); mochi.say(frase("cerco"), 60000);
+  mochi.mood("think", 0); mochi.say(frase("cerco"), 60000);
   searching = new AbortController();
   try {
     await checkAway({ ask: true, modal: true });
@@ -584,12 +584,12 @@ $("#cerca").addEventListener("click", async () => {
     endSearch();
     mutate((st, now) => { st.offerte = { list: offerte, updatedAt: now }; });
     const top = offerte.filter(o => o.voto === "ottima").length;
-    mochi.mood("happy", 2500); mochi.say(frase(offerte.length ? "offerta" : "niente"));
+    mochi.mood("joy", 2500); mochi.say(frase(offerte.length ? "offerta" : "niente"));
     toast(!offerte.length ? t("deals.foundNone") : top ? t("deals.foundTop", { n: offerte.length, top }) : t("deals.found", { n: offerte.length }), top ? "star" : "search");
     if (top) confetti();
   } catch (err) {
     endSearch(); renderOfferte();
-    mochi.mood("sleepy", 2500); mochi.say(frase("errore"));
+    mochi.mood("oops", 2500); mochi.say(frase("errore"));
     $("#off-info").innerHTML = `${ic("warn")} ${esc(err.message)}`;
   }
 });
@@ -610,7 +610,7 @@ $("#val-calc").addEventListener("click", () => {
                 : `<p><span class="badge warn">${ic("warn")} ${esc(t("rate.dear"))}</span> ${esc(t("rate.dearText", { store: best.negozio, price: perUnit(best.prezzoUnit, unita), p }))}</p>`;
   } else h += `<p class="hint">${esc(t("rate.noCompare"))}</p>`;
   out.innerHTML = h + "</div>";
-  mochi.mood(best && pu <= best.prezzoUnit ? "happy" : "wow");
+  mochi.mood(best && pu <= best.prezzoUnit ? "joy" : "think");
 });
 $("#f-val").addEventListener("submit", async e => {
   e.preventDefault();
@@ -620,7 +620,7 @@ $("#f-val").addEventListener("submit", async e => {
   if (!webOk && !textOk) { out.innerHTML = `<p class="hint">${ic("key")} ${esc(t("ai.none"))}</p>`; return; }
   btn.classList.add("loading"); btn.setAttribute("aria-busy", "true"); btn.disabled = true;
   out.innerHTML = `<p class="hint">${esc(t("rate.checking"))}</p>`;
-  mochi.mood("wow", 0); mochi.say(frase("guardo"), 60000);
+  mochi.mood("think", 0); mochi.say(frase("guardo"), 60000);
   try {
     const storico = pricedb.search(v.testo).slice(0, 30).map(r => ({ p: r.nome, n: r.negozio, prezzo: r.prezzo, u: r.prezzoUnit, d: r.data }));
     let esito;
@@ -629,11 +629,11 @@ $("#f-val").addEventListener("submit", async e => {
     if (!esito) esito = await ai.valutaOffline({ ...v, storico, valuta: currency(), lingua: langName() });
     mutate((s, now) => { const id = uid(); s.valutazioni[id] = { id, ...v, esito, da: me().nome, ts: now, updatedAt: now }; });
     out.innerHTML = `<p class="hint">${ic("ok")} ${esc(t("rate.done"))}</p>`;
-    mochi.mood(esito.voto === "conveniente" ? "happy" : "wow", 2500);
+    mochi.mood(esito.voto === "conveniente" ? "joy" : "think", 2500);
     mochi.say(frase(esito.voto === "conveniente" ? "affare" : esito.voto === "caro" ? "caro" : "media"));
     document.querySelector("#valutazioni article")?.scrollIntoView({ behavior: motionOk() ? "smooth" : "auto", block: "nearest" });
   } catch (err) {
-    out.innerHTML = `<p class="hint">${ic("warn")} ${esc(err.message)}</p>`; mochi.mood("sleepy", 2500); mochi.say(frase("errore"));
+    out.innerHTML = `<p class="hint">${ic("warn")} ${esc(err.message)}</p>`; mochi.mood("oops", 2500); mochi.say(frase("errore"));
   } finally { btn.classList.remove("loading"); btn.removeAttribute("aria-busy"); btn.disabled = false; }
 });
 $("#valutazioni").addEventListener("click", e => {

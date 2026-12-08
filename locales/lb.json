@@ -628,5 +628,9 @@
   "fam.badEmail": "Ongëlteg E-Mail.",
   "fam.shareText": "Eis Akafslëscht am Mochi Spesa: maach de Link op a verbann Dropbox.",
   "fam.connectNow": "Astellunge gespäichert. Mell dech elo mat dengem Kont bei Dropbox un: Mochi setzt de gedeelten Dossier eleng derbäi.",
-  "fam.joined": "Gedeelten Dossier derbäigesat: {folder}"
+  "fam.joined": "Gedeelten Dossier derbäigesat: {folder}",
+  "phr.carezza": "Wéi schéin ♡|Schnurr schnurr~ ♪",
+  "phr.abbraccio": "Eng grouss grouss Ëmaarmung ♡|Knuddel! ♡",
+  "phr.pausa": "Brauchs de nach eppes? ✿|Ech sinn hei ♡",
+  "phr.nanna": "Ech maachen e Schlöfchen… zzz|Weck mech, wann s de wëlls ♡"
 }

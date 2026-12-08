@@ -628,5 +628,9 @@
   "fam.badEmail": "Neplatný e-mail.",
   "fam.shareText": "Náš nákupný zoznam v Mochi Spesa: otvor odkaz a pripoj Dropbox.",
   "fam.connectNow": "Nastavenia uložené. Teraz sa prihlás do Dropboxu svojím účtom: Mochi zdieľaný priečinok pridá sám.",
-  "fam.joined": "Zdieľaný priečinok pridaný: {folder}"
+  "fam.joined": "Zdieľaný priečinok pridaný: {folder}",
+  "phr.carezza": "To je príjemné ♡|Vrrr vrrr~ ♪",
+  "phr.abbraccio": "Veľké veľké objatie ♡|Muck! ♡",
+  "phr.pausa": "Potrebuješ ešte niečo? ✿|Som tu ♡",
+  "phr.nanna": "Dám si šlofíka… zzz|Zobuď ma, kedy chceš ♡"
 }

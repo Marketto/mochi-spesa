@@ -628,5 +628,9 @@
   "fam.badEmail": "Invalid email.",
   "fam.shareText": "Our shopping list on Mochi Spesa: open the link and connect Dropbox.",
   "fam.connectNow": "Settings saved. Now sign in to Dropbox with your account: Mochi will add the shared folder by itself.",
-  "fam.joined": "Shared folder added: {folder}"
+  "fam.joined": "Shared folder added: {folder}",
+  "phr.carezza": "That's nice ♡|Purr purr~ ♪",
+  "phr.abbraccio": "A big big hug ♡|Squish! ♡",
+  "phr.pausa": "Need anything else? ✿|I'm right here ♡",
+  "phr.nanna": "Taking a little nap… zzz|Wake me up anytime ♡"
 }

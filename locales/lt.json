@@ -628,5 +628,9 @@
   "fam.badEmail": "Neteisingas el. paštas.",
   "fam.shareText": "Mūsų pirkinių sąrašas Mochi Spesa: atidaryk nuorodą ir prijunk Dropbox.",
   "fam.connectNow": "Nustatymai išsaugoti. Dabar prisijunk prie Dropbox savo paskyra: Mochi pats pridės bendrinamą aplanką.",
-  "fam.joined": "Pridėtas bendrinamas aplankas: {folder}"
+  "fam.joined": "Pridėtas bendrinamas aplankas: {folder}",
+  "phr.carezza": "Kaip malonu ♡|Murr murr~ ♪",
+  "phr.abbraccio": "Didelis didelis apkabinimas ♡|Spust! ♡",
+  "phr.pausa": "Reikia dar ko nors? ✿|Aš čia ♡",
+  "phr.nanna": "Truputį nusnūsiu… zzz|Pažadink, kada nori ♡"
 }

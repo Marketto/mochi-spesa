@@ -628,5 +628,9 @@
   "fam.badEmail": "Érvénytelen e-mail.",
   "fam.shareText": "A bevásárlólistánk a Mochi Spesában: nyisd meg a linket, és kapcsold össze a Dropboxot.",
   "fam.connectNow": "Beállítások mentve. Most jelentkezz be a Dropboxba a saját fiókoddal: a Mochi magától hozzáadja a megosztott mappát.",
-  "fam.joined": "Megosztott mappa hozzáadva: {folder}"
+  "fam.joined": "Megosztott mappa hozzáadva: {folder}",
+  "phr.carezza": "De jó ♡|Dorombolás~ ♪",
+  "phr.abbraccio": "Egy nagy-nagy ölelés ♡|Szoritás! ♡",
+  "phr.pausa": "Kell még valami? ✿|Itt vagyok ♡",
+  "phr.nanna": "Szundítok egyet… zzz|Ébressz fel, amikor akarsz ♡"
 }

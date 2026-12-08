@@ -84,13 +84,13 @@ I prezzi arrivano da fonti web (volantini, siti delle catene, Amazon) e possono 
 
 ## 🎀 Icone: font “Mochi Icons”
 
-Tutti i pulsanti e le azioni hanno un'icona che dice cosa fanno: il cestino elimina, la scopa toglie i presi, il binocolo tiene d'occhio un prodotto e così via. Le icone sono un **font** fatto apposta per l'app (`fonts/mochi-icons.woff2`, circa 8 KB):
+Tutti i pulsanti e le azioni hanno un'icona che dice cosa fanno: il cestino elimina, la scopa toglie i presi, il binocolo tiene d'occhio un prodotto e così via. Le icone sono un **font** fatto apposta per l'app (`fonts/mochi-icons.woff2`, circa 16 KB):
 
-- base **[Phosphor Icons](https://phosphoricons.com)** (licenza MIT, vedi `fonts/LICENSE-phosphor.txt`), peso *bold* dalle forme morbide, con le varianti *fill* per la scheda attiva;
-- un glifo **originale di Mochi**, usato per “Chiedi a Mochi”, per i coriandoli e per le scintille;
+- **disegni originali** nello stile di Mochi (griglia 24, tratto 2 arrotondato), in `tools/icons/icons.mjs`, con le versioni piene per la scheda attiva;
+- un glifo **di Mochi** (coniglietto), usato per i coriandoli e per le scintille;
 - anteprima di tutte le icone in `fonts/anteprima.html`.
 
-Uso: `<i class="mi mi-delete" aria-hidden="true"></i>`, sempre insieme a un testo o a un `aria-label` sul pulsante. Per aggiungere o cambiare icone modifica la mappa in `tools/build-icons.mjs` e lancia:
+Uso: `<i class="mi mi-delete" aria-hidden="true"></i>`, sempre insieme a un testo o a un `aria-label` sul pulsante. Per aggiungere o cambiare icone modifica i disegni in `tools/icons/icons.mjs` e lancia:
 
 ```bash
 npm install && npm run icons
@@ -163,14 +163,14 @@ css/fonts.css         font serviti dal sito (tools/build-fonts.py)
 js/version.js         versione, novità e versione della policy
 locales/              42 file di traduzione
 css/icons.css         classi delle icone (generato)
-fonts/                font Mochi Icons, anteprima e licenza Phosphor
-tools/build-icons.mjs costruisce il font da Phosphor + glifo Mochi
+fonts/                font Mochi Icons e anteprima
+tools/build-icons.mjs costruisce il font dai disegni di tools/icons/icons.mjs
 sw.js                 funzionamento offline
 ```
 
 ## Licenza
 
-MIT. Mochi è un personaggio originale di questo progetto. Le icone derivano da Phosphor Icons (MIT).
+MIT. Mochi è un personaggio originale di questo progetto.
 
 ### Ponte per i volantini ufficiali (facoltativo, gratis)
 
