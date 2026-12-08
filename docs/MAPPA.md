@@ -89,5 +89,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `tests/store.test.mjs` | Test: node --test tests/*.test.mjs |  |
 | `tests/sw.test.mjs` | Il service worker deve mettere in cache tutti i moduli dell'app, altrimenti offline l'app non parte. |  |
 | `tests/syncformat.test.mjs` | stato com'era scritto dalla v1.9.0 (formato v1) |  |
-| `tests/tour.test.mjs` |  |  |
+| `tests/tastiera.test.mjs` | R21: tastiera solo quando serve. |  |
+| `tests/tour.test.mjs` | R13: il riquadro segue l'elemento; la scheda va sotto o sopra senza coprirlo (place dal modello di app-forge). |  |
 | `tests/vectors.test.mjs` | Vettori comuni del "Mochi Sync Format" (tests/vectors): gli stessi file li usano anche gli altri client. |  |
+| `tests/volantino-worker.test.mjs` | R17: il worker dei volantini risponde con l'avanzamento e poi con i prodotti trovati (come findProducts). |  |
