@@ -34,8 +34,12 @@ export const catId = c => (ORDER.includes(c) ? c : LEGACY[c] || "other");
 /** "2 kg mele" → { nome: "mele", qta: "2 kg" } */
 export function parseAdd(txt) {
   txt = txt.trim().replace(/\s+/g, " ");
-  const m = txt.match(/^(\d+[.,]?\d*\s*(?:kg|g|gr|l|lt|ml|pz|pcs|x|confezion\w*|pacc\w*|bottigli\w*|pack\w*|bottle\w*)?)\s+(.+)$/i);
-  return m ? { nome: m[2].trim(), qta: m[1].trim() } : { nome: txt, qta: "" };
+  const U = "(?:kg|g|gr|l|lt|ml|pz|pcs|x|confezion\\w*|pacc\\w*|bottigli\\w*|pack\\w*|bottle\\w*)";
+  const m = txt.match(new RegExp(`^(\\d+[.,]?\\d*\\s*${U}?)\\s+(.+)$`, "i"));
+  if (m) return { nome: m[2].trim(), qta: m[1].trim() };
+  // quantità in fondo: «Uova 6», «Banane 1 kg» (il nome deve avere almeno una lettera)
+  const e = txt.match(new RegExp(`^(.*\\p{L}.*?)\\s+(\\d+[.,]?\\d*\\s*${U}?)$`, "iu"));
+  return e ? { nome: e[1].trim(), qta: e[2].trim() } : { nome: txt, qta: "" };
 }
 // Converte solo i vecchi nomi della 1.0; valori sconosciuti (es. scritti da altri client) restano com'erano.
 export const legacyCat = c => LEGACY[c] || c;

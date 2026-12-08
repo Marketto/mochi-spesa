@@ -47,6 +47,9 @@ test("merge è idempotente e commutativo", () => {
 
 test("parseAdd e categorie", () => {
   assert.deepEqual(parseAdd("2 kg mele"), { nome: "mele", qta: "2 kg" });
+  assert.deepEqual(parseAdd("Uova 6"), { nome: "Uova", qta: "6" });
+  assert.deepEqual(parseAdd("Banane 1 kg"), { nome: "Banane", qta: "1 kg" });
+  assert.deepEqual(parseAdd("Mulino 7 cereali"), { nome: "Mulino 7 cereali", qta: "" });
   assert.deepEqual(parseAdd("latte"), { nome: "latte", qta: "" });
   assert.equal(catOf("detersivo lavatrice"), "clean");
   assert.equal(catOf("ammorbidente"), "clean");

@@ -209,9 +209,11 @@ export function renderPantry() {
   const byCat = document.querySelector('input[name="pgroup"]:checked')?.value === "cat";
   const oggi = new Date().toISOString().slice(0, 10), presto = new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
   const scad = d => d.scad ? `<span class="meta exp${d.scad < oggi ? " past" : d.scad <= presto ? " soon" : ""}">${ic("expiry")} ${esc(t("pantry.expires", { date: new Date(d.scad + "T12:00").toLocaleDateString(locale(), { dateStyle: "medium" }) }))}</span>` : "";
-  const row = (d, showPlace) => `<li class="item pantry-item">
-    <div class="item-row"><span class="txt"><span class="n">${esc(d.nome)}</span>${showPlace ? `<span class="meta">${ic("store-room")} ${esc(pantry.placeLabel(d, state.luoghi, nameOf))}</span>` : ""}${scad(d)}</span>
-    <button class="qty-btn" type="button" data-pedit="${esc(d.id)}" data-fk="pe${esc(d.id)}" aria-label="${esc(t("pantry.edit", { name: d.nome }))}">${d.qta ? esc(d.qta) : ic("edit")}</button>
+  // Prodotti vecchi con la quantità nel nome («Uova 6»): si mostra separata (si salva così alla prossima modifica)
+  const qn = d => d.qta ? { nome: d.nome, qta: d.qta } : parseAdd(d.nome);
+  const row = (d0, showPlace, { nome, qta } = qn(d0), d = { ...d0, nome, qta }) => `<li class="item pantry-item">
+    <div class="item-row"><span class="pq${d.qta ? "" : " dim"}" aria-hidden="true">${esc(d.qta || "1")}</span><span class="txt"><span class="n">${esc(d.nome)}</span>${showPlace ? `<span class="meta">${ic("store-room")} ${esc(pantry.placeLabel(d, state.luoghi, nameOf))}</span>` : ""}${scad(d)}</span>
+    <button class="qty-btn" type="button" data-pedit="${esc(d.id)}" data-fk="pe${esc(d.id)}" aria-label="${esc(t("pantry.edit", { name: (d.qta ? d.qta + " " : "") + d.nome }))}">${ic("edit")}</button>
     <button class="icon-btn" type="button" data-p2l="${esc(d.id)}" aria-label="${esc(t("pantry.toList", { name: d.nome }))}">${ic("list-add")}</button>
     <button class="icon-btn danger" type="button" data-pdel="${esc(d.id)}" aria-label="${esc(t("pantry.finished", { name: d.nome }))}">${ic("delete")}</button></div></li>`;
   let h = "";
@@ -294,7 +296,8 @@ $("#pantry").addEventListener("click", async e => {
   } else if (ed) editPantryItem(ed.dataset.pedit);
 });
 export async function editPantryItem(id) {
-  const d = state.dispensa[id]; if (!d) return;
+  const d0 = state.dispensa[id]; if (!d0) return;
+  const d = d0.qta ? d0 : { ...d0, ...parseAdd(d0.nome) }; // «Uova 6» → nome «Uova», quantità «6»
   const r = await sheet({
     title: t("pantry.edit", { name: d.nome }), icon: "edit",
     body: `<label for="pe-n">${esc(t("pantry.name"))}</label><input id="pe-n" name="nome" value="${esc(d.nome)}" maxlength="120">

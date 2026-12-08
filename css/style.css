@@ -387,6 +387,9 @@ details.adv[open] summary::after { transform: rotate(180deg); }
 .qty-btn { flex: none; min-width: 44px; min-height: 44px; padding: 4px 10px; border-radius: 99px; border: 2px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; }
 .qty-btn:hover { border-color: var(--pink); }
 .qty-btn .mi { color: var(--muted); }
+/* Dispensa: quantità davanti al prodotto (vuota = 1, più tenue) */
+.pq { flex: none; min-width: 58px; max-width: 34%; padding: 4px 8px; margin-inline-start: 6px; border-radius: 12px; background: var(--pink-soft); color: var(--ink); font-weight: 800; font-size: 15px; text-align: center; overflow-wrap: anywhere; line-height: 1.2; }
+.pq.dim { background: none; color: var(--muted); font-weight: 700; }
 .item .badges { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0; }
 .store-badge { background: var(--lav-soft); color: var(--lav); }
 .shop-badge { background: var(--mint-soft); color: var(--mint); }
