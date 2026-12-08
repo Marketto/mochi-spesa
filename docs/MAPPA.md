@@ -66,7 +66,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `tools/hooks/after-edit.mjs` | Hook di Claude Code (PostToolUse su Edit/Write): dopo una modifica parte il controllo giusto, nella cartella |  |
 | `tools/hooks/before-commit.mjs` | Hook di Claude Code (PreToolUse su Bash): prima di git commit o git push controlla i dati sensibili | `words`, `gitCalls`, `commitInfo` |
 | `tools/i18n-check.mjs` | R08: ogni lingua in locales/ ha le stesse chiavi e gli stessi segnaposto {…} di en.json. |  |
-| `tools/icona-app.mjs` | R04 Icona dell'app, sul modello di Ottoteca (l'icona più riuscita, misurata il 2026-12-07) con le scelte del | `ICONA`, `adatta`, `rifinitura`, `iconaSVG`, `togliEffetti`, `copre`, `diLato` |
+| `tools/icona-app.mjs` | R04 Icona dell'app, sul modello di Ottoteca (l'icona più riuscita, misurata il 2026-12-07) con le scelte del | `ICONA`, `CERCHIO`, `adatta`, `nelCerchio`, `rifinitura`, `iconaSVG`, `togliEffetti`, `copre`, `diLato` |
 | `tools/icons/icons.mjs` | R03: icone "Mochi Icons" (griglia 24, tratto 2 arrotondato, stile morbido come la mascotte). Unica fonte: | `ICONS` |
 | `tools/mappa.mjs` | docs/MAPPA.md: file → cosa fa → funzioni esportate. Serve agli agenti per leggere solo ciò che serve | `describe`, `buildMap` |
 | `tools/mascotte-check.mjs` | R01: controllo automatico della mascotte (kit come Hari e Otto). Errori = cose che rompono animazioni, stati o leggibilità. | `checkMascot` |

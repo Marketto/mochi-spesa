@@ -5,20 +5,47 @@
 // Rifinitura come Ottoteca: contorno d'inchiostro spesso attorno alla sagoma, ombra a bande sul lato destro,
 // lucido sul lato sinistro, ombra a terra. Funzioni pure: tools/icons.mjs misura l'ingombro nel browser.
 
-export const ICONA = { alt: 0.82, larMax: 0.86, rx: 0.22, maskAlt: 0.62, accessorio: 0.25, inchiostro: 0.016 };
+export const ICONA = { alt: 0.82, larMax: 0.86, rx: 0.22, maskAlt: 0.62, accessorio: 0.25, inchiostro: 0.016, margineCerchio: 1 };
+
+/**
+ * Raggio del cerchio sicuro, in frazioni del lato, per le icone che il telefono ritaglia (a cerchio, goccia, squircle):
+ * maskable = icona del manifest (PWA, cerchio dell'80%); adattiva = primo piano delle icone adattive di Android
+ * nativo (tela di 108 dp, se ne vedono 72, zona sicura di 66 dp). Una maskable usata come adattiva esce di 1,2 volte
+ * (SuriClean, 2026-12-08: orecchie e scopa tagliate).
+ */
+export const CERCHIO = { maskable: 0.4, adattiva: 33 / 108 };
 
 /**
  * Trasformazione che porta l'ingombro della mascotte {x, y, width, height} al centro dell'icona di lato `lato`.
  * occhi: x del punto tra gli occhi (unità del disegno). Mascotte frontale: si centra in orizzontale sugli occhi,
  * non sull'ingombro (una coda o un oggetto di lato non la spostano), senza uscire dal bordo (margine 4%).
  */
-export function adatta(box, lato = 120, { maskable = false, occhi } = {}) {
-  const k = Math.min((maskable ? ICONA.maskAlt : ICONA.alt) * lato / box.height, (maskable ? ICONA.maskAlt : ICONA.larMax) * lato / box.width);
-  let tx = lato / 2 - (occhi ?? box.x + box.width / 2) * k;
-  const m = 0.04 * lato, sx = box.x * k, dx = (box.x + box.width) * k;
-  tx = Math.min(Math.max(tx, m - sx), lato - m - dx);
-  const ty = lato / 2 - (box.y + box.height / 2) * k;
+export function adatta(box, lato = 120, { maskable = false, adattiva = false, occhi } = {}) {
+  const forma = adattiva ? "adattiva" : maskable ? "maskable" : null;
+  const alt = forma ? ICONA.maskAlt * CERCHIO[forma] / CERCHIO.maskable : ICONA.alt;
+  let k = Math.min(alt * lato / box.height, (forma ? alt : ICONA.larMax) * lato / box.width);
+  const posa = k => {
+    let tx = lato / 2 - (occhi ?? box.x + box.width / 2) * k;
+    const m = 0.04 * lato, sx = box.x * k, dx = (box.x + box.width) * k;
+    tx = Math.min(Math.max(tx, m - sx), lato - m - dx);
+    return { tx, ty: lato / 2 - (box.y + box.height / 2) * k };
+  };
+  let { tx, ty } = posa(k);
+  if (forma) {
+    // Tutto l'ingombro (angoli compresi: orecchie, accessorio) dentro il cerchio sicuro, con margine.
+    const R = CERCHIO[forma] * ICONA.margineCerchio * lato, c = lato / 2;
+    const d = Math.max(...[[box.x, box.y], [box.x + box.width, box.y], [box.x, box.y + box.height], [box.x + box.width, box.y + box.height]]
+      .map(([x, y]) => Math.hypot(x * k + tx - c, y * k + ty - c)));
+    if (d > R) { k *= R / d; ({ tx, ty } = posa(k)); }
+  }
   return { k, tx, ty, transform: `translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${k.toFixed(4)})` };
+}
+
+/** Ingombro {x, y, width, height} dentro il cerchio sicuro della forma? (per i controlli e i test) */
+export function nelCerchio(box, lato, forma, { k, tx, ty }) {
+  const R = CERCHIO[forma] * lato, c = lato / 2;
+  return [[box.x, box.y], [box.x + box.width, box.y], [box.x, box.y + box.height], [box.x + box.width, box.y + box.height]]
+    .every(([x, y]) => Math.hypot(x * k + tx - c, y * k + ty - c) <= R + 1e-6);
 }
 
 /** Filtro di rifinitura (contorno d'inchiostro, ombra a destra, lucido a sinistra), in unità dell'icona. */
@@ -37,9 +64,9 @@ export function rifinitura(id, inchiostro, lato = 120) {
  * SVG completo dell'icona. stops: tre tinte del gradiente; sfondo: markup già pronto (lo sfondo attuale dell'app);
  * inchiostro: colore del contorno (attiva la rifinitura); extra: markup in unità dell'icona sopra la mascotte (logo).
  */
-export function iconaSVG({ inner, box, stops, sfondo, inchiostro, extra = "", defs = "", maskable = false, lato = 120, occhi }) {
-  const { k, ty, transform } = adatta(box, lato, { maskable, occhi });
-  const rx = maskable ? 0 : Math.round(ICONA.rx * lato);
+export function iconaSVG({ inner, box, stops, sfondo, inchiostro, extra = "", defs = "", maskable = false, adattiva = false, lato = 120, occhi }) {
+  const { k, ty, transform } = adatta(box, lato, { maskable, adattiva, occhi });
+  const rx = maskable || adattiva ? 0 : Math.round(ICONA.rx * lato);
   const [a, b, c] = stops?.length === 3 ? stops : [stops?.[0], stops?.[0], stops?.[0]];
   const p = (x, y, r) => `<circle cx="${(x * lato).toFixed(1)}" cy="${(y * lato).toFixed(1)}" r="${(r * lato).toFixed(1)}"/>`;
   const fondo = sfondo || `<rect width="${lato}" height="${lato}" rx="${rx}" fill="url(#ibg)"/>`
