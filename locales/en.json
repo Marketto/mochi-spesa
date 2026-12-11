@@ -648,5 +648,13 @@
   "bg.state.yes": "I keep going and let you know at the end.",
   "bg.state.yes-no-notes": "I keep going, but notifications are blocked: I can't let you know.",
   "new.mascot": "Mochi is livelier: follows your finger, purrs, hugs you and has new expressions",
-  "new.background": "Long flyers keep going even if you switch apps or turn off the screen (if you want)"
+  "new.background": "Long flyers keep going even if you switch apps or turn off the screen (if you want)",
+  "pantry.search": "Search the pantry",
+  "pantry.searchPh": "Search the pantry…",
+  "pantry.found": "Found: {n}",
+  "pantry.noMatch": "No products matching “{q}” in the pantry.",
+  "pantry.addMore": "Add and continue",
+  "pantry.catAuto": "Automatic",
+  "pantry.addOk": "Add",
+  "new.pantrySearch": "Pantry: search your products; “+” opens a window with name, quantity, place and category"
 }

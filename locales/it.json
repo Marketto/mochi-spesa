@@ -648,5 +648,13 @@
   "bg.state.yes": "Continuo e ti avviso alla fine.",
   "bg.state.yes-no-notes": "Continuo, ma le notifiche sono bloccate: non posso avvisarti.",
   "new.mascot": "Mochi è più viva: segue il dito, fa le fusa, ti abbraccia e ha nuove espressioni",
-  "new.background": "I volantini lunghi continuano anche se cambi app o spegni lo schermo (se lo vuoi)"
+  "new.background": "I volantini lunghi continuano anche se cambi app o spegni lo schermo (se lo vuoi)",
+  "pantry.search": "Cerca nella dispensa",
+  "pantry.searchPh": "Cerca in dispensa…",
+  "pantry.found": "Trovati: {n}",
+  "pantry.noMatch": "Nessun prodotto con «{q}» in dispensa.",
+  "pantry.addMore": "Aggiungi e continua",
+  "pantry.catAuto": "Automatica",
+  "pantry.addOk": "Aggiungi",
+  "new.pantrySearch": "Dispensa: cerca i prodotti; il «+» apre una finestra con nome, quantità, posto e categoria"
 }

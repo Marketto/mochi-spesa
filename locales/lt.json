@@ -648,5 +648,13 @@
   "bg.state.yes": "Tęsiu ir pranešiu pabaigoje.",
   "bg.state.yes-no-notes": "Tęsiu, bet pranešimai užblokuoti: negaliu pranešti.",
   "new.mascot": "Mochi gyvesnė: seka pirštą, murkia, apkabina ir turi naujų išraiškų",
-  "new.background": "Ilgi lankstinukai tęsiasi, net jei pakeisi programėlę ar išjungsi ekraną (jei nori)"
+  "new.background": "Ilgi lankstinukai tęsiasi, net jei pakeisi programėlę ar išjungsi ekraną (jei nori)",
+  "pantry.search": "Ieškoti sandėliuke",
+  "pantry.searchPh": "Ieškoti sandėliuke…",
+  "pantry.found": "Rasta: {n}",
+  "pantry.noMatch": "Sandėliuke nėra produkto „{q}“.",
+  "pantry.addMore": "Pridėti ir tęsti",
+  "pantry.catAuto": "Automatiškai",
+  "pantry.addOk": "Pridėti",
+  "new.pantrySearch": "Sandėliukas: ieškok produktų; „+“ atidaro langą su pavadinimu, kiekiu, vieta ir kategorija"
 }

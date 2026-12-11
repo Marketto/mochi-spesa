@@ -648,5 +648,13 @@
   "bg.state.yes": "Nastavljam i javim na kraju.",
   "bg.state.yes-no-notes": "Nastavljam, ali obavještenja su blokirana: ne mogu ti javiti.",
   "new.mascot": "Mochi je živahnija: prati prst, prede, grli te i ima nove izraze",
-  "new.background": "Dugi letci nastavljaju i ako promijeniš aplikaciju ili ugasiš ekran (ako želiš)"
+  "new.background": "Dugi letci nastavljaju i ako promijeniš aplikaciju ili ugasiš ekran (ako želiš)",
+  "pantry.search": "Traži u ostavi",
+  "pantry.searchPh": "Traži u ostavi…",
+  "pantry.found": "Pronađeno: {n}",
+  "pantry.noMatch": "U ostavi nema proizvoda „{q}”.",
+  "pantry.addMore": "Dodaj i nastavi",
+  "pantry.catAuto": "Automatski",
+  "pantry.addOk": "Dodaj",
+  "new.pantrySearch": "Ostava: traži proizvode; „+” otvara prozor s nazivom, količinom, mjestom i kategorijom"
 }

@@ -648,5 +648,13 @@
   "bg.state.yes": "Continuo i t'aviso al final.",
   "bg.state.yes-no-notes": "Continuo, però les notificacions estan bloquejades: no puc avisar-te.",
   "new.mascot": "La Mochi és més viva: segueix el teu dit, fa ronc-ronc, t'abraça i té expressions noves",
-  "new.background": "Els fullets llargs continuen encara que canviïs d'app o apaguis la pantalla (si vols)"
+  "new.background": "Els fullets llargs continuen encara que canviïs d'app o apaguis la pantalla (si vols)",
+  "pantry.search": "Cerca al rebost",
+  "pantry.searchPh": "Cerca al rebost…",
+  "pantry.found": "Trobats: {n}",
+  "pantry.noMatch": "Cap producte amb «{q}» al rebost.",
+  "pantry.addMore": "Afegeix i continua",
+  "pantry.catAuto": "Automàtica",
+  "pantry.addOk": "Afegeix",
+  "new.pantrySearch": "Rebost: cerca els productes; el «+» obre una finestra amb nom, quantitat, lloc i categoria"
 }

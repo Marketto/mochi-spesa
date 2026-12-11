@@ -648,5 +648,13 @@
   "bg.state.yes": "Kontynuuję i dam znać na końcu.",
   "bg.state.yes-no-notes": "Kontynuuję, ale powiadomienia są zablokowane: nie mogę dać znać.",
   "new.mascot": "Mochi jest żywsza: śledzi palec, mruczy, przytula i ma nowe miny",
-  "new.background": "Długie gazetki czytają się dalej, nawet gdy zmienisz aplikację lub wyłączysz ekran (jeśli chcesz)"
+  "new.background": "Długie gazetki czytają się dalej, nawet gdy zmienisz aplikację lub wyłączysz ekran (jeśli chcesz)",
+  "pantry.search": "Szukaj w spiżarni",
+  "pantry.searchPh": "Szukaj w spiżarni…",
+  "pantry.found": "Znaleziono: {n}",
+  "pantry.noMatch": "Brak produktu „{q}” w spiżarni.",
+  "pantry.addMore": "Dodaj i kontynuuj",
+  "pantry.catAuto": "Automatycznie",
+  "pantry.addOk": "Dodaj",
+  "new.pantrySearch": "Spiżarnia: szukaj produktów; „+” otwiera okno z nazwą, ilością, miejscem i kategorią"
 }

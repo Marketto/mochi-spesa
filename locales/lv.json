@@ -648,5 +648,13 @@
   "bg.state.yes": "Turpinu un paziņošu beigās.",
   "bg.state.yes-no-notes": "Turpinu, bet paziņojumi ir bloķēti: nevaru paziņot.",
   "new.mascot": "Mochi ir dzīvīgāka: seko pirkstam, murrā, apskauj un viņai ir jaunas sejas izteiksmes",
-  "new.background": "Gari bukleti turpinās, pat ja pārslēdz lietotni vai izslēdz ekrānu (ja vēlies)"
+  "new.background": "Gari bukleti turpinās, pat ja pārslēdz lietotni vai izslēdz ekrānu (ja vēlies)",
+  "pantry.search": "Meklēt pieliekamajā",
+  "pantry.searchPh": "Meklēt pieliekamajā…",
+  "pantry.found": "Atrasti: {n}",
+  "pantry.noMatch": "Pieliekamajā nav produkta “{q}”.",
+  "pantry.addMore": "Pievienot un turpināt",
+  "pantry.catAuto": "Automātiski",
+  "pantry.addOk": "Pievienot",
+  "new.pantrySearch": "Pieliekamais: meklē produktus; “+” atver logu ar nosaukumu, daudzumu, vietu un kategoriju"
 }

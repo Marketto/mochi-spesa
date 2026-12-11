@@ -648,5 +648,13 @@
   "bg.state.yes": "继续，并在结束时通知你。",
   "bg.state.yes-no-notes": "继续，但通知被阻止：无法通知你。",
   "new.mascot": "Mochi 更生动了：会跟着手指看、呼噜、拥抱你，还有新表情",
-  "new.background": "长传单在切换应用或关闭屏幕时也能继续读取（如果你愿意）"
+  "new.background": "长传单在切换应用或关闭屏幕时也能继续读取（如果你愿意）",
+  "pantry.search": "搜索储藏室",
+  "pantry.searchPh": "搜索储藏室…",
+  "pantry.found": "找到：{n}",
+  "pantry.noMatch": "储藏室里没有“{q}”。",
+  "pantry.addMore": "添加并继续",
+  "pantry.catAuto": "自动",
+  "pantry.addOk": "添加",
+  "new.pantrySearch": "储藏室：搜索商品；“+”打开名称、数量、位置和类别窗口"
 }

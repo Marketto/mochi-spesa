@@ -201,13 +201,8 @@ export async function checkHome() {
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkHome(); });
 
 // ---------- SCHEDA DISPENSA ----------
-export function renderPantry() {
-  const sel = $("#pa-posto"), keep = sel.value || pantry.placeValue("credenza");
-  sel.innerHTML = placeOpts(keep);
-  const items = live(state.dispensa);
-  const box = $("#pantry");
-  if (!items.length) { box.innerHTML = `<div class="card empty">${ic("tab-pantry", "big-emoji")}<p><strong>${esc(t("pantry.emptyTitle"))}</strong><br>${esc(t("pantry.emptyText"))}</p></div>`; return; }
-  const byCat = document.querySelector('input[name="pgroup"]:checked')?.value === "cat";
+// Riga di un prodotto della dispensa (usata nell'elenco per posto, per categoria e nei risultati della ricerca).
+function rowOf(d0, showPlace) {
   const oggi = new Date().toISOString().slice(0, 10), presto = new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
   const scad = d => d.scad ? `<span class="meta exp${d.scad < oggi ? " past" : d.scad <= presto ? " soon" : ""}">${ic("expiry")} ${esc(t("pantry.expires", { date: new Date(d.scad + "T12:00").toLocaleDateString(locale(), { dateStyle: "medium" }) }))}</span>` : "";
   // Prodotti vecchi con la quantità nel nome («Uova 6»): si mostra separata (si salva così alla prossima modifica)
@@ -217,10 +212,27 @@ export function renderPantry() {
     <button class="qty-btn" type="button" data-pedit="${esc(d.id)}" data-fk="pe${esc(d.id)}" aria-label="${esc(t("pantry.edit", { name: (d.qta ? d.qta + " " : "") + d.nome }))}">${ic("edit")}</button>
     <button class="icon-btn" type="button" data-p2l="${esc(d.id)}" aria-label="${esc(t("pantry.toList", { name: d.nome }))}">${ic("list-add")}</button>
     <button class="icon-btn danger" type="button" data-pdel="${esc(d.id)}" aria-label="${esc(t("pantry.finished", { name: d.nome }))}">${ic("delete")}</button></div></li>`;
+  return row(d0, showPlace);
+}
+const cercaNorm = s => String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+
+export function renderPantry() {
+  const all = live(state.dispensa);
+  const q = cercaNorm($("#pa-cerca").value);
+  const items = q ? all.filter(d => cercaNorm(d.nome).includes(q)) : all;
+  const box = $("#pantry");
+  if (q) { // risultati della ricerca: un elenco unico, con il posto di ogni prodotto
+    box.innerHTML = items.length
+      ? `<p class="hint" role="status">${esc(t("pantry.found", { n: items.length }))}</p><div class="card"><ul class="items">${items.sort((a, b) => a.nome.localeCompare(b.nome)).map(d => rowOf(d, true)).join("")}</ul></div>`
+      : `<div class="card empty" role="status">${ic("search", "big-emoji")}<p>${esc(t("pantry.noMatch", { q: $("#pa-cerca").value.trim() }))}</p><button class="btn primary" type="button" data-padd>${ic("add")} <span>${esc(t("pantry.addBtn"))}</span></button></div>`;
+    return;
+  }
+  if (!items.length) { box.innerHTML = `<div class="card empty">${ic("tab-pantry", "big-emoji")}<p><strong>${esc(t("pantry.emptyTitle"))}</strong><br>${esc(t("pantry.emptyText"))}</p></div>`; return; }
+  const byCat = document.querySelector('input[name="pgroup"]:checked')?.value === "cat";
   let h = "";
   if (byCat) {
     const g = {}; for (const d of items) (g[catId(d.cat)] ||= []).push(d);
-    for (const c of ORDER) if (g[c]) h += `<section class="group" aria-labelledby="pc-${c}"><h2 id="pc-${c}">${ic(iconOf(c), "em")}${esc(t("cat." + c))}</h2><div class="card"><ul class="items">${g[c].sort((a, b) => a.nome.localeCompare(b.nome)).map(d => row(d, true)).join("")}</ul></div></section>`;
+    for (const c of ORDER) if (g[c]) h += `<section class="group" aria-labelledby="pc-${c}"><h2 id="pc-${c}">${ic(iconOf(c), "em")}${esc(t("cat." + c))}</h2><div class="card"><ul class="items">${g[c].sort((a, b) => a.nome.localeCompare(b.nome)).map(d => rowOf(d, true)).join("")}</ul></div></section>`;
   } else {
     let lvSeq = 0;
     for (const l of pantry.sortedPlaces(state.luoghi)) {
@@ -252,7 +264,7 @@ export function renderPantry() {
       }
       if (inL.length) {
         h += `<div class="card">`;
-        const sort = arr => arr.sort((a, b) => a.nome.localeCompare(b.nome)).map(d => row(d, false)).join("");
+        const sort = arr => arr.sort((a, b) => a.nome.localeCompare(b.nome)).map(d => rowOf(d, false)).join("");
         for (const r of racks) for (const lv of [...r.ripiani, ""]) {
           const ds = inLevel(r, lv); if (!ds.length) continue;
           h += `<h3 class="shelf" id="${idOf(r, lv)}" tabindex="-1">${ic("shelf")} ${esc([r.nome, lv].filter(Boolean).join(" › "))}</h3><ul class="items">${sort(ds)}</ul>`;
@@ -267,16 +279,45 @@ export function renderPantry() {
   box.innerHTML = h;
 }
 document.querySelectorAll('input[name="pgroup"]').forEach(r => r.addEventListener("change", renderPantry));
-$("#f-pantry").addEventListener("submit", e => {
-  e.preventDefault();
-  const v = $("#pa-nome").value.trim(); if (!v) return $("#pa-nome").focus();
-  const p = pantry.parsePlace($("#pa-posto").value);
-  const nuovi = v.split(/\s*[,;、，]\s*/).filter(Boolean).map(parseAdd);
-  mutate((s, now) => { for (const { nome, qta } of nuovi) { const id = uid(); s.dispensa[id] = { id, nome, qta, cat: catOf(nome), ...p, ts: now, updatedAt: now }; } });
-  $("#pa-nome").value = ""; $("#pa-nome").focus();
+let ultimoPosto = "";
+$("#pa-cerca").addEventListener("input", renderPantry);
+$("#pa-cerca").addEventListener("keydown", e => { if (e.key === "Escape" && e.target.value) { e.target.value = ""; renderPantry(); } });
+$("#pa-add").addEventListener("click", () => addPantryItem());
+
+/** Finestra «Aggiungi in dispensa»: nome (anche più prodotti separati da virgola), quantità, posto e categoria. */
+export async function addPantryItem(nomeIniziale = $("#pa-cerca").value.trim()) {
+  const posto = ultimoPosto || pantry.placeValue("credenza");
+  const r = await sheet({
+    title: t("pantry.addBtn"), icon: "tab-pantry",
+    body: `<label for="pn-n">${esc(t("pantry.name"))}</label><input id="pn-n" name="nome" value="${esc(nomeIniziale)}" maxlength="120" placeholder="${esc(t("pantry.addPh"))}" autocomplete="off">
+      <label for="pn-q">${esc(t("list.qty"))}</label>
+      <div class="stepper"><button class="btn ghost round" type="button" data-step="-1" aria-label="${esc(t("list.less"))}">${ic("minus")}</button>
+      <input id="pn-q" name="qta" placeholder="1" maxlength="30"><button class="btn ghost round" type="button" data-step="1" aria-label="${esc(t("list.more"))}">${ic("add")}</button></div>
+      <div class="chips quick">${["1", "2", "3", "6", "500 g", "1 kg", "1 l"].map(q => `<button class="chip-btn" type="button" data-set="${q}">${q}</button>`).join("")}</div>
+      <label for="pn-p">${esc(t("pantry.place"))}</label><select id="pn-p" name="posto">${placeOpts(posto)}</select>
+      <label for="pn-c">${esc(t("pantry.category"))}</label><select id="pn-c" name="cat"><option value="">${esc(t("pantry.catAuto"))}</option>${ORDER.map(c => `<option value="${c}">${esc(t("cat." + c))}</option>`).join("")}</select>`,
+    buttons: [{ value: "ok", label: t("pantry.addOk"), icon: "add", primary: true }, { value: "more", label: t("pantry.addMore"), icon: "list-add" }, { value: "", label: t("common.cancel"), icon: "close" }],
+    onOpen: d => {
+      d.querySelectorAll("[data-step]").forEach(b => b.onclick = () => { const i = d.querySelector("#pn-q"); i.value = pantry.stepQty(i.value, +b.dataset.step); });
+      d.querySelectorAll("[data-set]").forEach(b => b.onclick = () => { d.querySelector("#pn-q").value = b.dataset.set; });
+    },
+  });
+  if (r.value !== "ok" && r.value !== "more") return;
+  const v = String(r.form.get("nome") || "").trim();
+  if (!v) { if (r.value === "more") addPantryItem(""); return; }
+  const qta = String(r.form.get("qta") || "").trim(), cat = String(r.form.get("cat") || "");
+  ultimoPosto = String(r.form.get("posto") || "");
+  const p = pantry.parsePlace(ultimoPosto);
+  // più prodotti separati da virgola; la quantità scritta nel campo vale se ce n'è uno solo (o non è nel nome)
+  const nuovi = v.split(/\s*[,;、，]\s*/).filter(Boolean).map(parseAdd).map((x, _, a) => ({ ...x, qta: x.qta || (a.length === 1 ? qta : "") }));
+  if (cat && nuovi.length === 1) rememberCat(nuovi[0].nome, cat);
+  mutate((s, now) => { for (const { nome, qta } of nuovi) { const id = uid(); s.dispensa[id] = { id, nome, qta, cat: cat || catOf(nome), ...p, ts: now, updatedAt: now }; } });
+  if ($("#pa-cerca").value) { $("#pa-cerca").value = ""; renderPantry(); }
   toast(t("pantry.added", { n: nuovi.length, place: pantry.placeLabel(p, state.luoghi, nameOf) }), "store-room"); mochi.mood("joy");
-});
+  if (r.value === "more") addPantryItem("");
+}
 $("#pantry").addEventListener("click", async e => {
+  if (e.target.closest("[data-padd]")) return addPantryItem();
   const go = e.target.closest("[data-goto]");
   if (go) {
     const h3 = document.getElementById(go.dataset.goto); if (!h3) return;
@@ -289,7 +330,7 @@ $("#pantry").addEventListener("click", async e => {
     const prima = state.dispensa[del.dataset.pdel];
     mutate((s, now) => { s.dispensa[prima.id] = { ...prima, deleted: true, updatedAt: now }; });
     toast(t("pantry.gone", { name: prima.nome }), "delete", { label: t("common.undo"), run: () => mutate((s, now) => { s.dispensa[prima.id] = { ...prima, deleted: false, updatedAt: now }; }) });
-    $("#pa-nome").focus();
+    $("#pa-add").focus();
   } else if (tl) {
     const d = state.dispensa[tl.dataset.p2l];
     mutate((s, now) => { const id = uid(); s.items[id] = { id, nome: d.nome, qta: "", cat: catId(d.cat), fatto: false, da: me().nome, nota: "", ts: now, updatedAt: now }; });

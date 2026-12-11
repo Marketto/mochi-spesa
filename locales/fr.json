@@ -648,5 +648,13 @@
   "bg.state.yes": "Je continue et je te préviens à la fin.",
   "bg.state.yes-no-notes": "Je continue, mais les notifications sont bloquées : je ne peux pas te prévenir.",
   "new.mascot": "Mochi est plus vivante : elle suit ton doigt, ronronne, te fait des câlins et a de nouvelles expressions",
-  "new.background": "Les longs prospectus continuent même si tu changes d'app ou éteins l'écran (si tu veux)"
+  "new.background": "Les longs prospectus continuent même si tu changes d'app ou éteins l'écran (si tu veux)",
+  "pantry.search": "Chercher dans le garde-manger",
+  "pantry.searchPh": "Chercher dans le garde-manger…",
+  "pantry.found": "Trouvés : {n}",
+  "pantry.noMatch": "Aucun produit avec « {q} » dans le garde-manger.",
+  "pantry.addMore": "Ajouter et continuer",
+  "pantry.catAuto": "Automatique",
+  "pantry.addOk": "Ajouter",
+  "new.pantrySearch": "Garde-manger : cherche tes produits ; le « + » ouvre une fenêtre avec nom, quantité, endroit et catégorie"
 }

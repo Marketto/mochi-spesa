@@ -648,5 +648,13 @@
   "bg.state.yes": "계속하고 끝나면 알려 드려요.",
   "bg.state.yes-no-notes": "계속하지만 알림이 차단되어 알려 드릴 수 없어요.",
   "new.mascot": "모치가 더 생생해졌어요: 손가락을 따라보고, 골골거리고, 안아 주고, 새 표정도 있어요",
-  "new.background": "긴 전단지는 앱을 바꾸거나 화면을 꺼도 계속 읽어요(원하면)"
+  "new.background": "긴 전단지는 앱을 바꾸거나 화면을 꺼도 계속 읽어요(원하면)",
+  "pantry.search": "팬트리 검색",
+  "pantry.searchPh": "팬트리 검색…",
+  "pantry.found": "찾은 항목: {n}",
+  "pantry.noMatch": "팬트리에 ‘{q}’ 제품이 없어요.",
+  "pantry.addMore": "추가하고 계속",
+  "pantry.catAuto": "자동",
+  "pantry.addOk": "추가",
+  "new.pantrySearch": "팬트리: 제품 검색, ‘+’로 이름·수량·장소·카테고리 입력 창 열기"
 }

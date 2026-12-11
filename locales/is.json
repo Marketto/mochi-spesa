@@ -648,5 +648,13 @@
   "bg.state.yes": "Ég held áfram og læt vita í lokin.",
   "bg.state.yes-no-notes": "Ég held áfram en tilkynningar eru lokaðar: ég get ekki látið vita.",
   "new.mascot": "Mochi er líflegri: fylgir fingrinum, malar, knúsar þig og hefur nýja svipi",
-  "new.background": "Langir bæklingar halda áfram þótt þú skiptir um forrit eða slökkvir á skjánum (ef þú vilt)"
+  "new.background": "Langir bæklingar halda áfram þótt þú skiptir um forrit eða slökkvir á skjánum (ef þú vilt)",
+  "pantry.search": "Leita í búrinu",
+  "pantry.searchPh": "Leita í búrinu…",
+  "pantry.found": "Fundust: {n}",
+  "pantry.noMatch": "Engin vara með „{q}“ í búrinu.",
+  "pantry.addMore": "Bæta við og halda áfram",
+  "pantry.catAuto": "Sjálfvirkt",
+  "pantry.addOk": "Bæta við",
+  "new.pantrySearch": "Búr: leitaðu að vörum; „+“ opnar glugga með heiti, magni, stað og flokki"
 }

@@ -648,5 +648,13 @@
   "bg.state.yes": "Continúo e aviso ao final.",
   "bg.state.yes-no-notes": "Continúo, pero as notificacións están bloqueadas: non podo avisarte.",
   "new.mascot": "Mochi está máis viva: segue o teu dedo, ronronea, abrázate e ten novas expresións",
-  "new.background": "Os folletos longos continúan aínda que cambies de app ou apagues a pantalla (se queres)"
+  "new.background": "Os folletos longos continúan aínda que cambies de app ou apagues a pantalla (se queres)",
+  "pantry.search": "Buscar na despensa",
+  "pantry.searchPh": "Buscar na despensa…",
+  "pantry.found": "Atopados: {n}",
+  "pantry.noMatch": "Ningún produto con «{q}» na despensa.",
+  "pantry.addMore": "Engadir e continuar",
+  "pantry.catAuto": "Automática",
+  "pantry.addOk": "Engadir",
+  "new.pantrySearch": "Despensa: busca os produtos; o «+» abre unha xanela con nome, cantidade, lugar e categoría"
 }

@@ -76,13 +76,13 @@
 
   <!-- DISPENSA -->
   <section id="p-dispensa" role="tabpanel" aria-labelledby="t-dispensa" class="panel" hidden>
-    <form id="f-pantry" class="card pantry-add" autocomplete="off">
-      <label for="pa-nome" class="sr" data-i18n="pantry.addLabel"></label>
-      <input id="pa-nome" data-i18n-attr="placeholder:pantry.addPh" maxlength="120">
-      <label for="pa-posto" class="sr" data-i18n="pantry.place"></label>
-      <select id="pa-posto"></select>
-      <button class="btn primary round" type="submit" data-i18n-attr="aria-label:pantry.addBtn"><i class="mi mi-add" aria-hidden="true"></i></button>
-    </form>
+    <!-- Cerca nella dispensa; «+» apre la finestra per aggiungere (nome, quantità, posto, categoria) -->
+    <div class="card pantry-bar" role="search">
+      <i class="mi mi-search" aria-hidden="true"></i>
+      <label for="pa-cerca" class="sr" data-i18n="pantry.search"></label>
+      <input id="pa-cerca" type="search" data-i18n-attr="placeholder:pantry.searchPh" maxlength="60" autocomplete="off" enterkeyhint="search">
+      <button class="btn primary round" type="button" id="pa-add" data-i18n-attr="aria-label:pantry.addBtn"><i class="mi mi-add" aria-hidden="true"></i></button>
+    </div>
     <div class="row wrap gap pantry-tools">
       <fieldset class="seg compact">
         <legend data-i18n="pantry.groupBy"></legend>

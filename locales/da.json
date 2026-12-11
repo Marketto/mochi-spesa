@@ -648,5 +648,13 @@
   "bg.state.yes": "Jeg fortsætter og giver besked til sidst.",
   "bg.state.yes-no-notes": "Jeg fortsætter, men notifikationer er blokeret: jeg kan ikke give besked.",
   "new.mascot": "Mochi er mere levende: følger din finger, spinder, krammer dig og har nye ansigtsudtryk",
-  "new.background": "Lange tilbudsaviser fortsætter, selv om du skifter app eller slukker skærmen (hvis du vil)"
+  "new.background": "Lange tilbudsaviser fortsætter, selv om du skifter app eller slukker skærmen (hvis du vil)",
+  "pantry.search": "Søg i spisekammeret",
+  "pantry.searchPh": "Søg i spisekammeret…",
+  "pantry.found": "Fundet: {n}",
+  "pantry.noMatch": "Ingen vare med »{q}« i spisekammeret.",
+  "pantry.addMore": "Tilføj og fortsæt",
+  "pantry.catAuto": "Automatisk",
+  "pantry.addOk": "Tilføj",
+  "new.pantrySearch": "Spisekammer: søg i varerne; »+« åbner et vindue med navn, mængde, sted og kategori"
 }

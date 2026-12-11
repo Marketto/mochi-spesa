@@ -648,5 +648,13 @@
   "bg.state.yes": "Jag fortsätter och säger till på slutet.",
   "bg.state.yes-no-notes": "Jag fortsätter, men aviseringar är blockerade: jag kan inte säga till.",
   "new.mascot": "Mochi är livligare: följer fingret, spinner, kramar dig och har nya miner",
-  "new.background": "Långa reklamblad fortsätter även om du byter app eller släcker skärmen (om du vill)"
+  "new.background": "Långa reklamblad fortsätter även om du byter app eller släcker skärmen (om du vill)",
+  "pantry.search": "Sök i skafferiet",
+  "pantry.searchPh": "Sök i skafferiet…",
+  "pantry.found": "Hittade: {n}",
+  "pantry.noMatch": "Ingen produkt med ”{q}” i skafferiet.",
+  "pantry.addMore": "Lägg till och fortsätt",
+  "pantry.catAuto": "Automatisk",
+  "pantry.addOk": "Lägg till",
+  "new.pantrySearch": "Skafferi: sök produkter; ”+” öppnar ett fönster med namn, mängd, plats och kategori"
 }

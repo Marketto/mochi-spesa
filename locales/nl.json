@@ -648,5 +648,13 @@
   "bg.state.yes": "Ik ga door en laat het je aan het eind weten.",
   "bg.state.yes-no-notes": "Ik ga door, maar meldingen zijn geblokkeerd: ik kan je niet waarschuwen.",
   "new.mascot": "Mochi is levendiger: volgt je vinger, spint, knuffelt je en heeft nieuwe gezichtjes",
-  "new.background": "Lange folders gaan door, ook als je van app wisselt of het scherm uitzet (als je wilt)"
+  "new.background": "Lange folders gaan door, ook als je van app wisselt of het scherm uitzet (als je wilt)",
+  "pantry.search": "Zoeken in de voorraad",
+  "pantry.searchPh": "Zoeken in de voorraad…",
+  "pantry.found": "Gevonden: {n}",
+  "pantry.noMatch": "Geen product met ‘{q}’ in de voorraad.",
+  "pantry.addMore": "Toevoegen en doorgaan",
+  "pantry.catAuto": "Automatisch",
+  "pantry.addOk": "Toevoegen",
+  "new.pantrySearch": "Voorraad: zoek producten; ‘+’ opent een venster met naam, hoeveelheid, plek en categorie"
 }

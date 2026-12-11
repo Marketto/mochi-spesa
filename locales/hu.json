@@ -648,5 +648,13 @@
   "bg.state.yes": "Folytatom, és a végén szólok.",
   "bg.state.yes-no-notes": "Folytatom, de az értesítések le vannak tiltva: nem tudok szólni.",
   "new.mascot": "Mochi élénkebb lett: követi az ujjad, dorombol, megölel, és új arckifejezései vannak",
-  "new.background": "A hosszú szórólapok akkor is folytatódnak, ha alkalmazást váltasz vagy kikapcsolod a képernyőt (ha szeretnéd)"
+  "new.background": "A hosszú szórólapok akkor is folytatódnak, ha alkalmazást váltasz vagy kikapcsolod a képernyőt (ha szeretnéd)",
+  "pantry.search": "Keresés a kamrában",
+  "pantry.searchPh": "Keresés a kamrában…",
+  "pantry.found": "Találatok: {n}",
+  "pantry.noMatch": "Nincs „{q}” termék a kamrában.",
+  "pantry.addMore": "Hozzáadás és tovább",
+  "pantry.catAuto": "Automatikus",
+  "pantry.addOk": "Hozzáadás",
+  "new.pantrySearch": "Kamra: termékek keresése; a „+” ablakot nyit névvel, mennyiséggel, hellyel és kategóriával"
 }

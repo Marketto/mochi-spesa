@@ -648,5 +648,13 @@
   "bg.state.yes": "Ich mache weiter und sage dir am Ende Bescheid.",
   "bg.state.yes-no-notes": "Ich mache weiter, aber Mitteilungen sind blockiert: ich kann dich nicht benachrichtigen.",
   "new.mascot": "Mochi ist lebendiger: folgt deinem Finger, schnurrt, umarmt dich und hat neue Gesichter",
-  "new.background": "Lange Prospekte laufen weiter, auch wenn du die App wechselst oder den Bildschirm ausschaltest (wenn du willst)"
+  "new.background": "Lange Prospekte laufen weiter, auch wenn du die App wechselst oder den Bildschirm ausschaltest (wenn du willst)",
+  "pantry.search": "Im Vorrat suchen",
+  "pantry.searchPh": "Im Vorrat suchen…",
+  "pantry.found": "Gefunden: {n}",
+  "pantry.noMatch": "Kein Produkt mit „{q}“ im Vorrat.",
+  "pantry.addMore": "Hinzufügen und weiter",
+  "pantry.catAuto": "Automatisch",
+  "pantry.addOk": "Hinzufügen",
+  "new.pantrySearch": "Vorrat: Produkte suchen; „+“ öffnet ein Fenster mit Name, Menge, Ort und Kategorie"
 }

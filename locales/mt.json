@@ -648,5 +648,13 @@
   "bg.state.yes": "Inkompli u ngħidlek fl-aħħar.",
   "bg.state.yes-no-notes": "Inkompli, iżda n-notifiki huma mblukkati: ma nistax ngħidlek.",
   "new.mascot": "Mochi hi aktar ħajja: issegwi subgħajk, tagħmel purr, tgħannqek u għandha espressjonijiet ġodda",
-  "new.background": "Il-fuljetti twal ikomplu anke jekk taqleb app jew titfi l-iskrin (jekk trid)"
+  "new.background": "Il-fuljetti twal ikomplu anke jekk taqleb app jew titfi l-iskrin (jekk trid)",
+  "pantry.search": "Fittex fil-pantry",
+  "pantry.searchPh": "Fittex fil-pantry…",
+  "pantry.found": "Instabu: {n}",
+  "pantry.noMatch": "L-ebda prodott b'“{q}” fil-pantry.",
+  "pantry.addMore": "Żid u kompli",
+  "pantry.catAuto": "Awtomatika",
+  "pantry.addOk": "Żid",
+  "new.pantrySearch": "Pantry: fittex il-prodotti; “+” jiftaħ tieqa b'isem, kwantità, post u kategorija"
 }

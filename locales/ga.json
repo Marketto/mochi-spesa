@@ -648,5 +648,13 @@
   "bg.state.yes": "Leanaim ar aghaidh agus inseoidh mé duit ag an deireadh.",
   "bg.state.yes-no-notes": "Leanaim ar aghaidh, ach tá fógraí blocáilte: ní féidir liom insint duit.",
   "new.mascot": "Tá Mochi níos beoga: leanann sí do mhéar, déanann crónán, tugann barróg duit agus tá gnúiseanna nua aici",
-  "new.background": "Leanann bileoga fada ar aghaidh fiú má athraíonn tú aip nó má mhúchann tú an scáileán (más mian leat)"
+  "new.background": "Leanann bileoga fada ar aghaidh fiú má athraíonn tú aip nó má mhúchann tú an scáileán (más mian leat)",
+  "pantry.search": "Cuardaigh an pantrach",
+  "pantry.searchPh": "Cuardaigh an pantrach…",
+  "pantry.found": "Aimsithe: {n}",
+  "pantry.noMatch": "Níl aon táirge le “{q}” sa phantrach.",
+  "pantry.addMore": "Cuir leis agus lean ar aghaidh",
+  "pantry.catAuto": "Uathoibríoch",
+  "pantry.addOk": "Cuir leis",
+  "new.pantrySearch": "Pantrach: cuardaigh táirgí; osclaíonn “+” fuinneog le hainm, cainníocht, áit agus catagóir"
 }

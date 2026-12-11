@@ -648,5 +648,13 @@
   "bg.state.yes": "Pokračuji a na konci dám vědět.",
   "bg.state.yes-no-notes": "Pokračuji, ale oznámení jsou blokovaná: nemůžu dát vědět.",
   "new.mascot": "Mochi je živější: sleduje prst, přede, objímá a má nové výrazy",
-  "new.background": "Dlouhé letáky pokračují, i když přepneš aplikaci nebo vypneš obrazovku (pokud chceš)"
+  "new.background": "Dlouhé letáky pokračují, i když přepneš aplikaci nebo vypneš obrazovku (pokud chceš)",
+  "pantry.search": "Hledat ve spíži",
+  "pantry.searchPh": "Hledat ve spíži…",
+  "pantry.found": "Nalezeno: {n}",
+  "pantry.noMatch": "Ve spíži není nic s „{q}“.",
+  "pantry.addMore": "Přidat a pokračovat",
+  "pantry.catAuto": "Automaticky",
+  "pantry.addOk": "Přidat",
+  "new.pantrySearch": "Spíž: hledání produktů; „+“ otevře okno s názvem, množstvím, místem a kategorií"
 }

@@ -648,5 +648,13 @@
   "bg.state.yes": "Nadaljujem in ti sporočim na koncu.",
   "bg.state.yes-no-notes": "Nadaljujem, a obvestila so blokirana: ne morem ti sporočiti.",
   "new.mascot": "Mochi je bolj živahna: sledi prstu, prede, te objame in ima nove izraze",
-  "new.background": "Dolgi letaki se nadaljujejo, tudi če zamenjaš aplikacijo ali ugasneš zaslon (če želiš)"
+  "new.background": "Dolgi letaki se nadaljujejo, tudi če zamenjaš aplikacijo ali ugasneš zaslon (če želiš)",
+  "pantry.search": "Išči v shrambi",
+  "pantry.searchPh": "Išči v shrambi…",
+  "pantry.found": "Najdeno: {n}",
+  "pantry.noMatch": "V shrambi ni izdelka »{q}«.",
+  "pantry.addMore": "Dodaj in nadaljuj",
+  "pantry.catAuto": "Samodejno",
+  "pantry.addOk": "Dodaj",
+  "new.pantrySearch": "Shramba: išči izdelke; »+« odpre okno z imenom, količino, mestom in kategorijo"
 }

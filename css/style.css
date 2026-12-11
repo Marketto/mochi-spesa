@@ -410,8 +410,9 @@ details.adv[open] summary::after { transform: rotate(180deg); }
 .putaway li { display: grid; gap: 4px; }
 .putaway label { margin: 0 4px; }
 /* ---------- dispensa ---------- */
-.pantry-add { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding: 8px; }
-.pantry-add input { grid-column: 1 / -1; }
+.pantry-bar { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 16px; }
+.pantry-bar > .mi { color: var(--muted); font-size: 20px; }
+.pantry-bar input { flex: 1; min-width: 0; border: 0; background: none; box-shadow: none; padding: 10px 4px; }
 .pantry-tools { justify-content: space-between; align-items: flex-end; margin: 4px 0 0; }
 fieldset.seg.compact { margin: 0; }
 fieldset.seg.compact label { margin-bottom: 0; }

@@ -648,5 +648,13 @@
   "bg.state.yes": "Continui și te anunț la final.",
   "bg.state.yes-no-notes": "Continui, dar notificările sunt blocate: nu te pot anunța.",
   "new.mascot": "Mochi e mai vie: îți urmărește degetul, toarce, te îmbrățișează și are expresii noi",
-  "new.background": "Pliantele lungi continuă chiar dacă schimbi aplicația sau stingi ecranul (dacă vrei)"
+  "new.background": "Pliantele lungi continuă chiar dacă schimbi aplicația sau stingi ecranul (dacă vrei)",
+  "pantry.search": "Caută în cămară",
+  "pantry.searchPh": "Caută în cămară…",
+  "pantry.found": "Găsite: {n}",
+  "pantry.noMatch": "Niciun produs cu „{q}” în cămară.",
+  "pantry.addMore": "Adaugă și continuă",
+  "pantry.catAuto": "Automată",
+  "pantry.addOk": "Adaugă",
+  "new.pantrySearch": "Cămară: caută produsele; „+” deschide o fereastră cu nume, cantitate, loc și categorie"
 }

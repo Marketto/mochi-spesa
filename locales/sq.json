@@ -648,5 +648,13 @@
   "bg.state.yes": "Vazhdoj dhe të njoftoj në fund.",
   "bg.state.yes-no-notes": "Vazhdoj, por njoftimet janë të bllokuara: nuk mund të të njoftoj.",
   "new.mascot": "Mochi është më e gjallë: ndjek gishtin, gërhet si mace, të përqafon dhe ka shprehje të reja",
-  "new.background": "Fletushkat e gjata vazhdojnë edhe nëse ndryshon aplikacion ose fik ekranin (nëse do)"
+  "new.background": "Fletushkat e gjata vazhdojnë edhe nëse ndryshon aplikacion ose fik ekranin (nëse do)",
+  "pantry.search": "Kërko në qilar",
+  "pantry.searchPh": "Kërko në qilar…",
+  "pantry.found": "U gjetën: {n}",
+  "pantry.noMatch": "Asnjë produkt me «{q}» në qilar.",
+  "pantry.addMore": "Shto dhe vazhdo",
+  "pantry.catAuto": "Automatike",
+  "pantry.addOk": "Shto",
+  "new.pantrySearch": "Qilari: kërko produktet; «+» hap një dritare me emër, sasi, vend dhe kategori"
 }

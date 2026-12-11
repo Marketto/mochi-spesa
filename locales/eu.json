@@ -648,5 +648,13 @@
   "bg.state.yes": "Jarraitzen dut eta amaieran abisatuko dizut.",
   "bg.state.yes-no-notes": "Jarraitzen dut, baina jakinarazpenak blokeatuta daude: ezin dizut abisatu.",
   "new.mascot": "Mochi biziagoa da: hatza jarraitzen du, urrumaka egiten du, besarkatzen zaitu eta aurpegiera berriak ditu",
-  "new.background": "Liburuxka luzeek jarraitu egiten dute aplikazioz aldatu edo pantaila itzali arren (nahi baduzu)"
+  "new.background": "Liburuxka luzeek jarraitu egiten dute aplikazioz aldatu edo pantaila itzali arren (nahi baduzu)",
+  "pantry.search": "Bilatu jakitokian",
+  "pantry.searchPh": "Bilatu jakitokian…",
+  "pantry.found": "Aurkituta: {n}",
+  "pantry.noMatch": "Ez dago «{q}» produkturik jakitokian.",
+  "pantry.addMore": "Gehitu eta jarraitu",
+  "pantry.catAuto": "Automatikoa",
+  "pantry.addOk": "Gehitu",
+  "new.pantrySearch": "Jakitokia: bilatu produktuak; «+»-k izena, kantitatea, lekua eta kategoria dituen leihoa irekitzen du"
 }

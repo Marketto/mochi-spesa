@@ -648,5 +648,13 @@
   "bg.state.yes": "Jatkan ja kerron lopuksi.",
   "bg.state.yes-no-notes": "Jatkan, mutta ilmoitukset on estetty: en voi kertoa.",
   "new.mascot": "Mochi on eloisampi: seuraa sormea, kehrää, halaa ja sillä on uusia ilmeitä",
-  "new.background": "Pitkät mainokset jatkuvat, vaikka vaihtaisit sovellusta tai sammuttaisit näytön (jos haluat)"
+  "new.background": "Pitkät mainokset jatkuvat, vaikka vaihtaisit sovellusta tai sammuttaisit näytön (jos haluat)",
+  "pantry.search": "Hae ruokakomerosta",
+  "pantry.searchPh": "Hae ruokakomerosta…",
+  "pantry.found": "Löytyi: {n}",
+  "pantry.noMatch": "Ruokakomerossa ei ole tuotetta ”{q}”.",
+  "pantry.addMore": "Lisää ja jatka",
+  "pantry.catAuto": "Automaattinen",
+  "pantry.addOk": "Lisää",
+  "new.pantrySearch": "Ruokakomero: hae tuotteita; ”+” avaa ikkunan nimelle, määrälle, paikalle ja luokalle"
 }

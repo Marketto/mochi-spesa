@@ -648,5 +648,13 @@
   "bg.state.yes": "Ech maachen weider a soen der um Enn Bescheed.",
   "bg.state.yes-no-notes": "Ech maachen weider, mee d'Notifikatioune si blockéiert: ech kann der net Bescheed soen.",
   "new.mascot": "Mochi ass méi lieweg: suivéiert däi Fanger, schnurrt, ëmaarmt dech an huet nei Gesiichter",
-  "new.background": "Laang Prospekter lafen weider, och wann s du d'App wiessels oder den Ecran ausmaachs (wann s de wëlls)"
+  "new.background": "Laang Prospekter lafen weider, och wann s du d'App wiessels oder den Ecran ausmaachs (wann s de wëlls)",
+  "pantry.search": "Am Virrot sichen",
+  "pantry.searchPh": "Am Virrot sichen…",
+  "pantry.found": "Fonnt: {n}",
+  "pantry.noMatch": "Kee Produit mat „{q}“ am Virrot.",
+  "pantry.addMore": "Derbäisetzen a weider",
+  "pantry.catAuto": "Automatesch",
+  "pantry.addOk": "Derbäisetzen",
+  "new.pantrySearch": "Virrot: Produiten sichen; „+“ mécht eng Fënster mat Numm, Quantitéit, Plaz a Kategorie op"
 }

@@ -648,5 +648,13 @@
   "bg.state.yes": "Devam ederim ve sonunda haber veririm.",
   "bg.state.yes-no-notes": "Devam ederim ama bildirimler engelli: haber veremem.",
   "new.mascot": "Mochi daha canlı: parmağını takip ediyor, mırlıyor, sarılıyor ve yeni ifadeleri var",
-  "new.background": "Uzun broşürler uygulama değiştirsen ya da ekranı kapatsan da devam eder (istersen)"
+  "new.background": "Uzun broşürler uygulama değiştirsen ya da ekranı kapatsan da devam eder (istersen)",
+  "pantry.search": "Kilerde ara",
+  "pantry.searchPh": "Kilerde ara…",
+  "pantry.found": "Bulunan: {n}",
+  "pantry.noMatch": "Kilerde “{q}” ile ürün yok.",
+  "pantry.addMore": "Ekle ve devam et",
+  "pantry.catAuto": "Otomatik",
+  "pantry.addOk": "Ekle",
+  "new.pantrySearch": "Kiler: ürünleri ara; “+” ad, miktar, yer ve kategori penceresini açar"
 }

@@ -648,5 +648,13 @@
   "bg.state.yes": "Pokračujem a na konci dám vedieť.",
   "bg.state.yes-no-notes": "Pokračujem, ale upozornenia sú zablokované: nemôžem dať vedieť.",
   "new.mascot": "Mochi je živšia: sleduje prst, pradie, objíma a má nové výrazy",
-  "new.background": "Dlhé letáky pokračujú, aj keď prepneš aplikáciu alebo vypneš obrazovku (ak chceš)"
+  "new.background": "Dlhé letáky pokračujú, aj keď prepneš aplikáciu alebo vypneš obrazovku (ak chceš)",
+  "pantry.search": "Hľadať v špajzi",
+  "pantry.searchPh": "Hľadať v špajzi…",
+  "pantry.found": "Nájdené: {n}",
+  "pantry.noMatch": "V špajzi nie je nič s „{q}“.",
+  "pantry.addMore": "Pridať a pokračovať",
+  "pantry.catAuto": "Automaticky",
+  "pantry.addOk": "Pridať",
+  "new.pantrySearch": "Špajza: hľadanie produktov; „+“ otvorí okno s názvom, množstvom, miestom a kategóriou"
 }

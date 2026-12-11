@@ -648,5 +648,13 @@
   "bg.state.yes": "続けて、終わったらお知らせします。",
   "bg.state.yes-no-notes": "続けますが、通知がブロックされているのでお知らせできません。",
   "new.mascot": "モチがもっと生き生き：指を目で追い、ごろごろ鳴いて、ぎゅっと抱きしめ、新しい表情も",
-  "new.background": "長いチラシも、アプリを切り替えたり画面を消したりしても読み取りを続けます（希望すれば）"
+  "new.background": "長いチラシも、アプリを切り替えたり画面を消したりしても読み取りを続けます（希望すれば）",
+  "pantry.search": "パントリーを検索",
+  "pantry.searchPh": "パントリーを検索…",
+  "pantry.found": "見つかった件数: {n}",
+  "pantry.noMatch": "パントリーに「{q}」はありません。",
+  "pantry.addMore": "追加して続ける",
+  "pantry.catAuto": "自動",
+  "pantry.addOk": "追加",
+  "new.pantrySearch": "パントリー：商品を検索。「＋」で名前・数量・場所・カテゴリーを入力"
 }

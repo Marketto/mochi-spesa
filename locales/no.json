@@ -648,5 +648,13 @@
   "bg.state.yes": "Jeg fortsetter og sier fra til slutt.",
   "bg.state.yes-no-notes": "Jeg fortsetter, men varsler er blokkert: jeg kan ikke si fra.",
   "new.mascot": "Mochi er mer levende: følger fingeren din, maler, klemmer deg og har nye ansiktsuttrykk",
-  "new.background": "Lange kundeaviser fortsetter selv om du bytter app eller slår av skjermen (hvis du vil)"
+  "new.background": "Lange kundeaviser fortsetter selv om du bytter app eller slår av skjermen (hvis du vil)",
+  "pantry.search": "Søk i spiskammeret",
+  "pantry.searchPh": "Søk i spiskammeret…",
+  "pantry.found": "Funnet: {n}",
+  "pantry.noMatch": "Ingen vare med «{q}» i spiskammeret.",
+  "pantry.addMore": "Legg til og fortsett",
+  "pantry.catAuto": "Automatisk",
+  "pantry.addOk": "Legg til",
+  "new.pantrySearch": "Spiskammer: søk i varene; «+» åpner et vindu med navn, mengde, sted og kategori"
 }

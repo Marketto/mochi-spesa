@@ -648,5 +648,13 @@
   "bg.state.yes": "Jätkan ja annan lõpus teada.",
   "bg.state.yes-no-notes": "Jätkan, aga teavitused on blokeeritud: ei saa teada anda.",
   "new.mascot": "Mochi on elavam: jälgib sõrme, nurrub, kallistab ja tal on uued ilmed",
-  "new.background": "Pikad reklaamlehed jätkuvad ka siis, kui vahetad rakendust või lülitad ekraani välja (kui soovid)"
+  "new.background": "Pikad reklaamlehed jätkuvad ka siis, kui vahetad rakendust või lülitad ekraani välja (kui soovid)",
+  "pantry.search": "Otsi sahvrist",
+  "pantry.searchPh": "Otsi sahvrist…",
+  "pantry.found": "Leitud: {n}",
+  "pantry.noMatch": "Sahvris pole toodet „{q}“.",
+  "pantry.addMore": "Lisa ja jätka",
+  "pantry.catAuto": "Automaatne",
+  "pantry.addOk": "Lisa",
+  "new.pantrySearch": "Sahver: otsi tooteid; „+“ avab akna nime, koguse, koha ja kategooriaga"
 }
