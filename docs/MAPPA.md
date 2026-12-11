@@ -71,6 +71,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `tools/mappa.mjs` | docs/MAPPA.md: file → cosa fa → funzioni esportate. Serve agli agenti per leggere solo ciò che serve | `describe`, `buildMap` |
 | `tools/mascotte-check.mjs` | R01: controllo automatico della mascotte (kit come Hari e Otto). Errori = cose che rompono animazioni, stati o leggibilità. | `checkMascot` |
 | `tools/privacy-check.mjs` | Blocca commit e pubblicazione se nei file tracciati finiscono dati sensibili. |  |
+| `tools/test-reporter.mjs` | Reporter compatto per node --test: costa pochi token agli agenti che leggono l'output di npm test. |  |
 | `tools/ui-audit.mjs` | Controllo dell'interfaccia con Playwright + axe-core (WCAG 2.2 AA). |  |
 | `tests/ai.test.mjs` | Router IA: scelta del modello per tag, ripiego, pause e chiavi. |  |
 | `tests/amazon.test.mjs` |  |  |

@@ -3,9 +3,23 @@
 PWA senza build (moduli ES "vanilla"), pubblicata su GitHub Pages da `main`.
 Rispondi all'utente in italiano, con tono semplice.
 
+## Router
+Skill e agenti arrivano dal plugin app-forge (`app-forge:<nome>`); le regole di quest'app vincono.
+
+| Se la richiesta parla di… | Skill | Agente | Modello · effort |
+|---|---|---|---|
+| funzione nuova, modifica dell'interfaccia, alternative grafiche | `proposte` | `architetto` / `ui-kawaii` | opus · high |
+| mascotte, icone, «l'icona taglia Mochi» | `mascotte-e-icone`, `verifica-mascotte` | `ui-kawaii` | sonnet · medium |
+| testi e lingue (qui con `tools/add-keys.py`) | `traduzioni` | `traduttore` | sonnet · low |
+| bug, errore, «non funziona» | `indaga-bug` | — | sonnet · medium |
+| IA, sync Dropbox, ponte Cloudflare, formato dei dati | — | `architetto` | opus · high |
+| privacy e condizioni | `legale`, `verifica-testi` | `verificatore-testi` | opus · high |
+| «funziona?», prima del commit | `verifica` | `collaudatore` | haiku · low |
+| versione, pubblicazione (vedi «A ogni rilascio») | `rilascio` | `rilascio` | haiku · low |
+
 ## Comandi
 - Test: `npm test` (test, traduzioni, dati sensibili, percorsi nei documenti, mappa del codice): deve passare prima di ogni commit.
-- Prima di leggere il codice: `docs/MAPPA.md` (file → cosa fa → funzioni; si rigenera con `npm run mappa`).
+- Prima di leggere il codice: `docs/MAPPA.md` (file → cosa fa → funzioni; si rigenera con `npm run mappa`), poi `grep -n` e leggi solo le righe utili. Non leggere `vendor/` né `tools/archivio/`.
 - Controlli automatici (R20): hook git in `.githooks/` (attivi dopo `npm install`) e hook di Claude Code in `.claude/settings.json` (`tools/hooks/`).
 - Controllo interfaccia: `npm ci` poi `npm run ui` (Playwright + axe; `CHROMIUM_PATH=/usr/bin/google-chrome` se il browser di Playwright manca). Gira anche nel deploy.
 - Dati personali nel repo: `node tools/privacy-check.mjs` (gira anche nel deploy).

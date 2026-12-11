@@ -1,6 +1,8 @@
 {
   "permissions": {
     "deny": [
+      "Read(vendor/**)",
+      "Read(tools/archivio/**)",
       "Read(./.env*)",
       "Read(./config.local.js)",
       "Bash(git push --force*)",

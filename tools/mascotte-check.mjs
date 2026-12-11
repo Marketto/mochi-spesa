@@ -9,7 +9,8 @@ const MOODS = ALL.filter(m => m !== "happy"); // happy è il disegno di base
 /** Problemi della mascotte: [] se va bene. full = SVG completo, mini = versione per 48 px, colors = COLORS di mascot.js. */
 export function checkMascot(full, mini, colors = {}) {
   const bad = [];
-  for (const [k, v] of Object.entries(colors)) if (v && !v.startsWith("__") && !isColor(v)) bad.push(`colore «${k}» non valido (${v}): usa #rgb o #rrggbb`);
+  // iconBg può avere tre tinte separate da virgola (gradiente dello sfondo dell'icona, skill mascotte-e-icone).
+  for (const [k, v] of Object.entries(colors)) if (v && !v.startsWith("__") && !String(v).split(",").every(c => isColor(c.trim()))) bad.push(`colore «${k}» non valido (${v}): usa #rgb o #rrggbb`);
   const cls = svg => new Set([...svg.matchAll(/class="([^"]+)"/g)].flatMap(m => m[1].split(/\s+/)));
   const c = cls(full);
   for (const g of GROUPS) if (!c.has(g)) bad.push(`manca il gruppo animabile .${g}`);
