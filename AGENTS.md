@@ -46,3 +46,4 @@ Skill e agenti arrivano dal plugin app-forge (`app-forge:<nome>`); le regole di 
 - IA: catalogo in `js/ai/providers.js`, scelta del modello in `js/ai/router.js`, prompt in `js/ai/tasks.js`.
 - Ponte Cloudflare (`worker/`): solo siti ufficiali; l'elenco `OFFICIAL_DOMAINS` deve restare uguale a `OFFICIAL` in `js/chains.js` (test).
 - Fonti esterne: solo API pubbliche o siti ufficiali. Mochi non legge in automatico gli aggregatori di volantini (DoveConviene, PromoQui…): può solo citarli all'IA, che li consulta durante la ricerca web come farebbe una persona, e linkarli.
+- **Pulizia**: file temporanei, report, schermate e copie di prova li cancella a fine attività chi li ha creati (agente, skill, strumento, test), quando non servono più; restano solo gli archivi voluti (es. `docs/proposte/`).
