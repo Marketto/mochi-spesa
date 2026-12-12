@@ -85,6 +85,7 @@ poi `grep -n` sul file giusto e leggi solo le righe utili. Non leggere `vendor/`
 | `tests/openprices.test.mjs` |  |  |
 | `tests/pantry.test.mjs` | Test della dispensa: node --test tests/*.test.mjs |  |
 | `tests/pricedb.test.mjs` |  |  |
+| `tests/rescue.test.mjs` | R22: il salvagente dell'avvio conferma dentro il suo pannello, mai con confirm() del browser. |  |
 | `tests/serp.test.mjs` | paese dalla posizione; la lingua decide solo la lingua dei risultati |  |
 | `tests/shops.test.mjs` |  |  |
 | `tests/store.test.mjs` | Test: node --test tests/*.test.mjs |  |
