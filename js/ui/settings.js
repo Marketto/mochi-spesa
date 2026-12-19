@@ -292,6 +292,7 @@ async function invite(c, email) {
       try { sessionStorage.setItem(PENDING, JSON.stringify({ email })); } catch {}
       toast(t("fam.scope"), "cloud"); await dbx.startAuth(c.k || BUILT_KEY || dbxCfg().appKey, dbx.SHARE_SCOPE); return;
     }
+    if (e.code === "noscope") { $("#dbx-msg").textContent = t("fam.noScope"); toast(t("fam.noScope"), "warn"); return; }
     const why = e.summary || e.message || "";
     $("#dbx-msg").textContent = t("fam.fail", { why }); toast(t("fam.fail", { why }), "warn"); return;
   }

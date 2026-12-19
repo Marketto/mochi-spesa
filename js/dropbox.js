@@ -118,8 +118,14 @@ export async function upload(path, data, rev) {
 // ---------- CONDIVISIONE DELLA CARTELLA (famiglia) ----------
 const jcall = async (ep, body) => {
   const r = await call("https://api.dropboxapi.com/2/" + ep, { "Content-Type": "application/json" }, JSON.stringify(body));
-  let j = {}; try { j = await r.json(); } catch {}
-  if (!r.ok) throw Object.assign(new Error(j.error_summary || "HTTP " + r.status), { code: "api", summary: j.error_summary || "" });
+  const raw = await r.text().catch(() => "");
+  let j = {}; try { j = JSON.parse(raw); } catch {}
+  if (!r.ok) {
+    // 400 in testo semplice: l'app Dropbox non ha i permessi di condivisione attivi nella App Console
+    if (/required scope|not permitted to access this endpoint/i.test(raw)) throw Object.assign(new Error("app scope"), { code: "noscope" });
+    const summary = j.error_summary || raw.slice(0, 120).trim();
+    throw Object.assign(new Error(summary || "HTTP " + r.status), { code: "api", summary });
+  }
   return j;
 };
 const wait = ms => new Promise(r => setTimeout(r, ms));
