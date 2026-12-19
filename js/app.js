@@ -302,35 +302,49 @@ export function renderInstall() {
   $("#inst-later").addEventListener("click", () => { lsSet("mochi.installLater", Date.now()); renderInstall(); $("#add-nome").focus(); });
 }
 
+// ---------- link della famiglia (#setup=…) ----------
+/** Legge e toglie dall'indirizzo il link di configurazione (app key, percorso, lingua, cartella condivisa). */
+function readSetup() {
+  const m = location.hash.match(/^#setup=(.+)$/);
+  if (!m) return null;
+  let setup = null;
+  try { setup = JSON.parse(decodeURIComponent(escape(atob(m[1])))); } catch {}
+  history.replaceState(null, "", dbx.redirectUri() + "#imp");
+  return setup;
+}
+/** Il link può arrivare da chiunque: si chiede conferma mostrando dove verrebbe salvata la lista.
+ *  Restituisce true se si sta andando su Dropbox. */
+async function applySetup(setup) {
+  const cfg = { appKey: String(setup.k || ""), path: normPath(setup.p), ...(typeof setup.f === "string" && /^[\w:-]{1,40}$/.test(setup.f) ? { sf: setup.f } : {}) }; // appKey vuota se la chiave è già nel sito
+  const cur = lsGet(DBX_CFG_KEY, null);
+  // già configurata uguale: si va avanti lo stesso se il link porta la cartella condivisa (prima volta col nuovo invito)
+  const same = cur && cur.path === cfg.path && (cur.appKey || "") === cfg.appKey && !cfg.sf;
+  if (same) { toast(t("dbx.configReceived"), "send-love"); return false; }
+  if (!await confirmDlg(t("dbx.setupConfirm", { path: cfg.path, key: cfg.appKey ? "…" + cfg.appKey.slice(-4) : t("dbx.setupKeyBuilt") }), t("dbx.setupUse"), "cloud-ok")) return false;
+  // arrivato da un link: se il file non c'è nel suo Dropbox non se ne crea uno nuovo (sarebbe una lista vuota a parte)
+  lsSet(DBX_CFG_KEY, { ...cfg, fromLink: true });
+  // con la cartella condivisa serve anche il permesso di condivisione, per aggiungerla da sola al suo Dropbox
+  if ((cfg.sf || !dbx.isConnected()) && await confirmDlg(t(cfg.sf ? "fam.connectNow" : "dbx.connectNow", { folder: folderOf(cfg.path) }), t("dbx.connect"), "cloud")) {
+    toast(t("dbx.redirecting"), "cloud"); await dbx.startAuth(cfg.appKey || BUILT_KEY, cfg.sf ? dbx.SHARE_SCOPE : ""); return true;
+  }
+  toast(t("dbx.configReceived"), "send-love");
+  return false;
+}
+// App già aperta (anche installata): il link cambia solo la parte dopo «#», la pagina non si ricarica.
+addEventListener("hashchange", async () => {
+  const s = readSetup(); if (!s) return;
+  try { if (!await applySetup(s)) { fillSettings(); sync(); } } catch (e) { toast(e.message, "warn"); }
+});
+
 // ---------- avvio ----------
 (async function start() {
   applyAnim();
-  // Link di configurazione condiviso: #setup=… (app key, percorso, lingua)
-  const m = location.hash.match(/^#setup=(.+)$/);
-  let setup = null;
-  if (m) {
-    try { setup = JSON.parse(decodeURIComponent(escape(atob(m[1])))); } catch {}
-    history.replaceState(null, "", dbx.redirectUri() + "#imp");
-    if (setup?.l && Object.hasOwn(LANGS, setup.l) && !me().lang) setMe({ lang: setup.l });
-  }
+  const setup = readSetup();
+  if (setup?.l && Object.hasOwn(LANGS, setup.l) && !me().lang) setMe({ lang: setup.l });
   window.__mlog?.("lingua: " + detect(me().lang));
   await setLang(detect(me().lang));
   window.__mlog?.("testi pronti");
-  // il link può arrivare da chiunque: si chiede conferma mostrando dove verrebbe salvata la lista
-  if (setup) {
-    const cfg = { appKey: String(setup.k || ""), path: normPath(setup.p), ...(typeof setup.f === "string" && /^[\w:-]{1,40}$/.test(setup.f) ? { sf: setup.f } : {}) }; // appKey vuota se la chiave è già nel sito
-    const cur = lsGet(DBX_CFG_KEY, null);
-    const same = cur && cur.path === cfg.path && (cur.appKey || "") === cfg.appKey;
-    if (!same && await confirmDlg(t("dbx.setupConfirm", { path: cfg.path, key: cfg.appKey ? "…" + cfg.appKey.slice(-4) : t("dbx.setupKeyBuilt") }), t("dbx.setupUse"), "cloud-ok")) {
-      // arrivato da un link: se il file non c'è nel suo Dropbox non se ne crea uno nuovo (sarebbe una lista vuota a parte)
-      lsSet(DBX_CFG_KEY, { ...cfg, fromLink: true });
-      // con la cartella condivisa serve anche il permesso di condivisione, per aggiungerla da sola al suo Dropbox
-      if ((cfg.sf || !dbx.isConnected()) && await confirmDlg(t(cfg.sf ? "fam.connectNow" : "dbx.connectNow", { folder: folderOf(cfg.path) }), t("dbx.connect"), "cloud")) {
-        toast(t("dbx.redirecting"), "cloud"); await dbx.startAuth(cfg.appKey || BUILT_KEY, cfg.sf ? dbx.SHARE_SCOPE : ""); return;
-      }
-      toast(t("dbx.configReceived"), "send-love");
-    }
-  }
+  if (setup && await applySetup(setup)) return; // si va su Dropbox per collegarsi
   try { if (await dbx.handleRedirect()) { toast(t("dbx.connected"), "cloud-ok"); mochi.mood("joy", 2500); mochi.say(frase("connesso")); resumeInvite().catch(e => toast(e.message, "warn")); } }
   catch (e) { toast(e.message, "warn"); }
 
